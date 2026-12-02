@@ -2,7 +2,7 @@
 # Variant  : ip
 # Format   : Loon
 # Policy   : KR
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -19,6 +19,7 @@ IP-CIDR,101.101.128.0/17,KR,no-resolve
 IP-CIDR,101.202.0.0/16,KR,no-resolve
 IP-CIDR,101.235.0.0/16,KR,no-resolve
 IP-CIDR,101.250.0.0/16,KR,no-resolve
+IP-CIDR,101.44.212.0/22,KR,no-resolve
 IP-CIDR,101.53.64.0/19,KR,no-resolve
 IP-CIDR,101.55.0.0/17,KR,no-resolve
 IP-CIDR,101.79.0.0/16,KR,no-resolve
@@ -58,7 +59,6 @@ IP-CIDR,103.139.216.0/23,KR,no-resolve
 IP-CIDR,103.139.84.0/23,KR,no-resolve
 IP-CIDR,103.140.12.0/23,KR,no-resolve
 IP-CIDR,103.140.208.0/22,KR,no-resolve
-IP-CIDR,103.140.220.0/23,KR,no-resolve
 IP-CIDR,103.141.18.0/23,KR,no-resolve
 IP-CIDR,103.141.190.0/23,KR,no-resolve
 IP-CIDR,103.143.176.0/23,KR,no-resolve
@@ -368,7 +368,16 @@ IP-CIDR,117.58.128.0/20,KR,no-resolve
 IP-CIDR,118.103.192.0/19,KR,no-resolve
 IP-CIDR,118.107.160.0/20,KR,no-resolve
 IP-CIDR,118.127.192.0/18,KR,no-resolve
-IP-CIDR,118.128.0.0/14,KR,no-resolve
+IP-CIDR,118.128.0.0/16,KR,no-resolve
+IP-CIDR,118.129.0.0/18,KR,no-resolve
+IP-CIDR,118.129.128.0/17,KR,no-resolve
+IP-CIDR,118.129.64.0/21,KR,no-resolve
+IP-CIDR,118.129.72.0/24,KR,no-resolve
+IP-CIDR,118.129.74.0/23,KR,no-resolve
+IP-CIDR,118.129.76.0/22,KR,no-resolve
+IP-CIDR,118.129.80.0/20,KR,no-resolve
+IP-CIDR,118.129.96.0/19,KR,no-resolve
+IP-CIDR,118.130.0.0/15,KR,no-resolve
 IP-CIDR,118.139.192.0/18,KR,no-resolve
 IP-CIDR,118.176.0.0/16,KR,no-resolve
 IP-CIDR,118.216.0.0/13,KR,no-resolve
@@ -547,6 +556,8 @@ IP-CIDR,14.32.0.0/11,KR,no-resolve
 IP-CIDR,14.4.0.0/14,KR,no-resolve
 IP-CIDR,14.64.0.0/11,KR,no-resolve
 IP-CIDR,141.223.0.0/16,KR,no-resolve
+IP-CIDR,141.229.86.0/23,KR,no-resolve
+IP-CIDR,141.229.88.0/23,KR,no-resolve
 IP-CIDR,143.248.0.0/16,KR,no-resolve
 IP-CIDR,144.48.100.0/22,KR,no-resolve
 IP-CIDR,144.48.40.0/21,KR,no-resolve
@@ -555,8 +566,12 @@ IP-CIDR,146.88.84.0/22,KR,no-resolve
 IP-CIDR,147.43.0.0/16,KR,no-resolve
 IP-CIDR,147.46.0.0/15,KR,no-resolve
 IP-CIDR,147.6.0.0/16,KR,no-resolve
+IP-CIDR,149.129.0.0/20,KR,no-resolve
 IP-CIDR,150.107.68.0/22,KR,no-resolve
 IP-CIDR,150.107.80.0/21,KR,no-resolve
+IP-CIDR,150.109.208.0/20,KR,no-resolve
+IP-CIDR,150.109.224.0/19,KR,no-resolve
+IP-CIDR,150.109.80.0/21,KR,no-resolve
 IP-CIDR,150.129.224.0/22,KR,no-resolve
 IP-CIDR,150.150.0.0/16,KR,no-resolve
 IP-CIDR,150.183.0.0/16,KR,no-resolve
@@ -853,7 +868,18 @@ IP-CIDR,211.44.64.0/19,KR,no-resolve
 IP-CIDR,211.44.96.0/22,KR,no-resolve
 IP-CIDR,211.45.0.0/16,KR,no-resolve
 IP-CIDR,211.46.0.0/15,KR,no-resolve
-IP-CIDR,211.48.0.0/12,KR,no-resolve
+IP-CIDR,211.48.0.0/13,KR,no-resolve
+IP-CIDR,211.56.0.0/18,KR,no-resolve
+IP-CIDR,211.56.100.0/24,KR,no-resolve
+IP-CIDR,211.56.102.0/23,KR,no-resolve
+IP-CIDR,211.56.104.0/21,KR,no-resolve
+IP-CIDR,211.56.112.0/20,KR,no-resolve
+IP-CIDR,211.56.128.0/17,KR,no-resolve
+IP-CIDR,211.56.64.0/19,KR,no-resolve
+IP-CIDR,211.56.96.0/22,KR,no-resolve
+IP-CIDR,211.57.0.0/16,KR,no-resolve
+IP-CIDR,211.58.0.0/15,KR,no-resolve
+IP-CIDR,211.60.0.0/14,KR,no-resolve
 IP-CIDR,218.101.128.0/17,KR,no-resolve
 IP-CIDR,218.144.0.0/12,KR,no-resolve
 IP-CIDR,218.209.0.0/16,KR,no-resolve
@@ -929,6 +955,14 @@ IP-CIDR,42.16.0.0/12,KR,no-resolve
 IP-CIDR,42.32.0.0/12,KR,no-resolve
 IP-CIDR,42.8.0.0/13,KR,no-resolve
 IP-CIDR,42.82.0.0/16,KR,no-resolve
+IP-CIDR,43.108.0.0/17,KR,no-resolve
+IP-CIDR,43.128.128.0/19,KR,no-resolve
+IP-CIDR,43.131.224.0/19,KR,no-resolve
+IP-CIDR,43.133.224.0/19,KR,no-resolve
+IP-CIDR,43.133.64.0/19,KR,no-resolve
+IP-CIDR,43.155.128.0/17,KR,no-resolve
+IP-CIDR,43.164.128.0/18,KR,no-resolve
+IP-CIDR,43.166.0.0/18,KR,no-resolve
 IP-CIDR,43.224.104.0/22,KR,no-resolve
 IP-CIDR,43.227.116.0/22,KR,no-resolve
 IP-CIDR,43.227.120.0/22,KR,no-resolve
@@ -951,6 +985,7 @@ IP-CIDR,43.251.28.0/22,KR,no-resolve
 IP-CIDR,43.251.68.0/22,KR,no-resolve
 IP-CIDR,43.254.244.0/22,KR,no-resolve
 IP-CIDR,43.255.248.0/21,KR,no-resolve
+IP-CIDR,43.92.128.0/17,KR,no-resolve
 IP-CIDR,45.112.112.0/21,KR,no-resolve
 IP-CIDR,45.112.152.0/21,KR,no-resolve
 IP-CIDR,45.112.160.0/21,KR,no-resolve
@@ -977,7 +1012,9 @@ IP-CIDR,45.64.140.0/22,KR,no-resolve
 IP-CIDR,45.64.144.0/22,KR,no-resolve
 IP-CIDR,45.64.152.0/22,KR,no-resolve
 IP-CIDR,45.64.172.0/22,KR,no-resolve
-IP-CIDR,47.80.0.0/19,KR,no-resolve
+IP-CIDR,47.80.0.0/18,KR,no-resolve
+IP-CIDR,47.80.128.0/17,KR,no-resolve
+IP-CIDR,47.87.224.0/22,KR,no-resolve
 IP-CIDR,49.1.0.0/16,KR,no-resolve
 IP-CIDR,49.128.192.0/19,KR,no-resolve
 IP-CIDR,49.142.0.0/16,KR,no-resolve
@@ -1058,6 +1095,8 @@ IP-CIDR,61.80.0.0/14,KR,no-resolve
 IP-CIDR,61.84.0.0/15,KR,no-resolve
 IP-CIDR,61.96.0.0/12,KR,no-resolve
 IP-CIDR,64.188.32.0/20,KR,no-resolve
+IP-CIDR,8.213.128.0/19,KR,no-resolve
+IP-CIDR,8.220.192.0/18,KR,no-resolve
 IP-CIDR,91.240.89.0/24,KR,no-resolve
 IP-CIDR6,2001:220::/32,KR,no-resolve
 IP-CIDR6,2001:230::/32,KR,no-resolve
@@ -1085,7 +1124,6 @@ IP-CIDR6,2001:dcc::/32,KR,no-resolve
 IP-CIDR6,2001:dd8:17::/48,KR,no-resolve
 IP-CIDR6,2001:de8:e000::/48,KR,no-resolve
 IP-CIDR6,2001:df0:32c0::/48,KR,no-resolve
-IP-CIDR6,2001:df0:d580::/48,KR,no-resolve
 IP-CIDR6,2001:df0:e540::/48,KR,no-resolve
 IP-CIDR6,2001:df1:6c80::/48,KR,no-resolve
 IP-CIDR6,2001:df4:f780::/48,KR,no-resolve

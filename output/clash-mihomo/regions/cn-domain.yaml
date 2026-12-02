@@ -1,7 +1,7 @@
 # RuleNova — China Mainland
 # Variant: domain
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 payload:
   - 002t.cn
   - 021east.com
@@ -75,12 +75,13 @@ payload:
   - 222.ceo
   - 2345.com
   - 2345cdn.net
+  - 25pp.com
   - 263.com
+  - 263.net
   - 2b2c.cn
   - 2b2c.com
   - 300.cn
   - 3000.com
-  - 313.com
   - 315e.cn
   - 32.cn
   - 3304399.net
@@ -88,7 +89,6 @@ payload:
   - 3454.com
   - 35.cn
   - 35.com
-  - 3533.com
   - 360.cn
   - 360.com
   - 360.net
@@ -157,8 +157,10 @@ payload:
   - 58.com
   - 58cdn.com.cn
   - 58che.com
+  - 58wos.com.cn
   - 5any.com
   - 5fen.com
+  - 5moban.com
   - 5thhospital.com
   - 6.cn
   - 618xz.com
@@ -180,6 +182,7 @@ payload:
   - 7x24cc.com
   - 800hr.com
   - 81.cn
+  - 8264.com
   - 8378888.com
   - 838413.com
   - 843777.com
@@ -192,6 +195,7 @@ payload:
   - 91job.org.cn
   - 91wan.com
   - 9377.cn
+  - 9377.com
   - 9377s.com
   - 95306.cn
   - 95508.com
@@ -217,6 +221,7 @@ payload:
   - a5.cn
   - a6air.com
   - a9vg.com
+  - aabb.com
   - aaic.com.cn
   - aastocks.com.cn
   - abb.com.cn
@@ -262,7 +267,6 @@ payload:
   - alicdn.com
   - alicdngslb.com
   - alidns.com
-  - aliexpress.com
   - alikunlun.com
   - alimama.com
   - alinotes.cn
@@ -381,6 +385,7 @@ payload:
   - baosteel.com
   - baoyan.com
   - barrons.com.cn
+  - bbnjxiamen.cn
   - bbtnews.com.cn
   - bcebos.com
   - bceg.com.cn
@@ -402,13 +407,13 @@ payload:
   - beschannels.com
   - bestv.com.cn
   - bhhjamc.com
+  - bianminwang.com
   - bida24.com
   - bidcenter.com.cn
   - biliapi.com
   - biliapi.net
   - bilibili.com
   - bilibili.net
-  - bilibili.tv
   - bilicomic.com
   - bilicomics.com
   - biligame.com
@@ -488,8 +493,10 @@ payload:
   - bytecdn.cn
   - bytedance.net
   - byteimg.com
+  - c-ctrip.com
   - c114.com.cn
   - c5game.com
+  - ca-pgc.org
   - cacdtsc.cn
   - cace-ns.org.cn
   - cachet.com.cn
@@ -503,6 +510,7 @@ payload:
   - cainiao.com
   - caissa.com.cn
   - caixin.com
+  - caixindata.com
   - caixininsight.com
   - cakegrowth.cn
   - calb-tech.com
@@ -516,7 +524,6 @@ payload:
   - caocao.com.cn
   - caocaoglobal.com
   - caocaokeji.cn
-  - capdata.com.cn
   - capitalonline.com.cn
   - capitalonline.net
   - cargofe.com.cn
@@ -592,7 +599,6 @@ payload:
   - cffex.com.cn
   - cffexdt.com.cn
   - cfgc.cn
-  - cfhpc.org
   - cfis.cn
   - cflac.org.cn
   - cfmmc.com
@@ -640,6 +646,7 @@ payload:
   - childrenshospital.org.cn
   - china-greenfund.com
   - china-hxwj.com
+  - china-hzz.com
   - china-invs.cn
   - china-look.com.cn
   - china-online.com.cn
@@ -665,7 +672,6 @@ payload:
   - chinafeiheir.com
   - chinafilm.com
   - chinagate.cn
-  - chinahighlights.com
   - chinahlj.cn
   - chinahr.com
   - chinahtz.com
@@ -680,9 +686,11 @@ payload:
   - chinanews.com.cn
   - chinansc.cn
   - chinansecpa.cn
+  - chinaopticsvalley.com
   - chinaott.com
   - chinapay.com
   - chinasilk.com
+  - chinasme.cn
   - chinaso.com
   - chinastock.com.cn
   - chinastory.cn
@@ -776,6 +784,7 @@ payload:
   - cnfol.com
   - cngold.com.cn
   - cngongji.cn
+  - cnhcty.com
   - cnhnb.com
   - cnht.com.cn
   - cnhubei.com
@@ -869,11 +878,14 @@ payload:
   - cspc.com.cn
   - cssc.net.cn
   - cssn.cn
+  - csstoday.cn
+  - csstoday.net
   - cstcloud.cn
   - cstcloud.org
   - cstnet.cn
   - cstnet.net.cn
   - ctdf.org.cn
+  - ctfdam.com
   - ctfmall.com
   - ctfund.com
   - ctgtravel.com.cn
@@ -895,6 +907,7 @@ payload:
   - cydf.org.cn
   - cyts.cn
   - cyts.com
+  - cytsbiz.com
   - czbank.com
   - czbank.com.cn
   - czcb.com.cn
@@ -968,6 +981,7 @@ payload:
   - dingtalkapps.com
   - diqua.com
   - directhr.cn
+  - discuz.vip
   - ditan.org.cn
   - diyiyou.com
   - djistatic.com
@@ -983,7 +997,6 @@ payload:
   - dnsmsn.com
   - dnspod.cn
   - dnspod.com
-  - dnsv1.com
   - doc88.com
   - docer.com
   - docin.com
@@ -1154,7 +1167,6 @@ payload:
   - fh21.com.cn
   - fhxww.cn
   - fhyx.com
-  - fhyx.hk
   - fiberhome.com
   - fidelity.com.cn
   - findlaw.cn
@@ -1196,8 +1208,8 @@ payload:
   - forgame.com.cn
   - fossilchina.cn
   - fotile.com
-  - fotileglobal.com
   - founderff.com
+  - founderfx.cn
   - foundersc.com
   - foxitsoftware.cn
   - foxmail.com
@@ -1292,7 +1304,6 @@ payload:
   - ghzq.com.cn
   - gic.org.cn
   - gifshow.com
-  - gitcafe.com
   - gitcode.com
   - gitee-ai.com
   - gitee.cn
@@ -1324,6 +1335,8 @@ payload:
   - gov.cn
   - govwza.cn
   - gowinamc.com
+  - gowuxi.com
+  - gozhangye.com.cn
   - gphqw.cn
   - gpugeek.com
   - grandomics.com
@@ -1375,6 +1388,7 @@ payload:
   - haidii.com
   - haidilao.com
   - haier.com
+  - hairuibo.com
   - haiwainet.cn
   - handpay.com.cn
   - hanfuxin.com
@@ -1400,6 +1414,7 @@ payload:
   - hbbank.com.cn
   - hbmsyx.cn
   - hc-cdn.cn
+  - hcmiraefund.com
   - hczq.com
   - hdslb.com
   - hdxu.cn
@@ -1413,6 +1428,7 @@ payload:
   - henanxuexi.com
   - hengdian.com
   - hengshannews.com.cn
+  - hengshuitaotong.com
   - hengyuefund.com
   - herborist.com.cn
   - hexaamc.com
@@ -1422,13 +1438,13 @@ payload:
   - hffunds.cn
   - hftfund.com
   - hhhcq.cn
+  - hhtravel.com
   - hiapk.com
   - hicend.com.cn
   - hichina.com
   - hicloud.com
   - hicn.cn
   - higer.com.cn
-  - highlightstravel.com
   - hikvision.com
   - himd.com
   - hinews.cn
@@ -1438,11 +1454,12 @@ payload:
   - hjsilk.com.cn
   - hjsxw.cn
   - hkbchina.com
-  - hkctadmission.edu.hk
   - hkstv.hk
   - hljnews.cn
   - hlunet.cn
   - hlxxww.cn
+  - hm-chitiao.com
+  - hmtpty.com
   - hn12377.cn
   - hnchasing.com
   - hndaily.cn
@@ -1474,6 +1491,7 @@ payload:
   - hotata.com
   - hotjob.cn
   - howxm.com
+  - hprc.org.cn
   - hps.com.cn
   - hqrw.com.cn
   - hrnews.cn
@@ -1588,7 +1606,6 @@ payload:
   - ip138.com
   - ipanda.com
   - ipmchina.net
-  - iq.com
   - iqilu.com
   - iqiyi.com
   - iqiyipic.com
@@ -1615,7 +1632,6 @@ payload:
   - ixzzcgl.com
   - iytcdn.com
   - jac.com.cn
-  - japanhighlights.com
   - jd.com
   - jdb.cn
   - jdcdn.com
@@ -1663,6 +1679,7 @@ payload:
   - jrj.com.cn
   - jrjimg.cn
   - jrjzq.com.cn
+  - js.design
   - jsbank.com.cn
   - jschina.com.cn
   - jsfund.cn
@@ -1701,7 +1718,6 @@ payload:
   - kaipuyun.cn
   - kaiserkraft.cn
   - kaiwentuoyy.com
-  - kalebooster.com
   - kankanews.com
   - kans.cn
   - kanzhun.com
@@ -1709,6 +1725,7 @@ payload:
   - kazakcnr.com
   - kdocs.cn
   - ke.com
+  - keanwork.com
   - kedacom.com
   - kedaifu.cn
   - kedaifu.com
@@ -1801,6 +1818,7 @@ payload:
   - lianghui.org.cn
   - lianjia.com
   - licaike.com
+  - liebiao.com
   - liepin.com
   - lifetimes.cn
   - linezing.com
@@ -1813,6 +1831,7 @@ payload:
   - link263.cc
   - linktech.cn
   - linlinews.cn
+  - linovel.net
   - lionfund.com.cn
   - lipton.com.cn
   - littleswan.com
@@ -1870,6 +1889,7 @@ payload:
   - maimai.cn
   - maitaowang.com
   - makoya.cn
+  - males120.com
   - mama.cn
   - manhuagui.com
   - manhuatai.com
@@ -1935,6 +1955,8 @@ payload:
   - mingyafunds.com
   - mingyihui.net
   - mini1.cn
+  - minimax.cn
+  - minimaxi.com
   - mipay.com
   - mipush.com
   - missevan.com
@@ -1996,8 +2018,6 @@ payload:
   - myzaker.com
   - n.cn
   - n4a.cn
-  - nameslink.com
-  - nandu.com
   - nanfangdailypress.com
   - nanhuafunds.com
   - naura.com.cn
@@ -2008,6 +2028,7 @@ payload:
   - nbd.com.cn
   - nbk1560-chn.com.cn
   - ncfund.com.cn
+  - ncpssd.cn
   - ncsc.org.cn
   - ncss.cn
   - ndwww.cn
@@ -2063,6 +2084,8 @@ payload:
   - nsfocus.com
   - nsfocus.com.cn
   - nt-gt.com
+  - nthttx.com
+  - nttfty.com
   - nuke666.cn
   - numpy.org.cn
   - nuodefund.com
@@ -2097,15 +2120,17 @@ payload:
   - orient-fund.com
   - oschina.cn
   - oschina.net
+  - osfipin.com
   - othink.cn
   - ottcn.com
+  - ourtour.com
   - ovi.com.cn
   - ow.mk
+  - oxwork.cn
   - p5w.net
   - pa18.com
   - pagoda.com.cn
   - paic.com.cn
-  - paike-site.cc
   - pak.com.cn
   - panasonic.cn
   - panasonic.com.cn
@@ -2318,9 +2343,9 @@ payload:
   - rosefinchfund.com
   - rossini.com.cn
   - rsdown.cn
+  - rszdh.cn
   - rtfund.com
   - ruidaamc.com
-  - ruijie.co.jp
   - ruijie.com.cn
   - ruli.com
   - runchina.org.cn
@@ -2359,9 +2384,12 @@ payload:
   - schneider-electric.com.cn
   - scholarin.cn
   - schroders.cn
+  - scia.com.cn
+  - sciencenet.cn
   - sciengine.com
   - scimedia.cn
   - scjx.cn
+  - scoedu.cn
   - scol.com.cn
   - scph.cn
   - scpiyao.org.cn
@@ -2381,6 +2409,7 @@ payload:
   - sebastianprofessional.cn
   - sebc.com.cn
   - secmep.cn
+  - segmentfault.com
   - semir.com
   - seniorweb.cn
   - sensecore.cn
@@ -2474,6 +2503,7 @@ payload:
   - sjszjlt.cn
   - skccsystems.cn
   - sklccc.com.cn
+  - sklib.cn
   - skycn.com
   - sm.cn
   - smartedu.cn
@@ -2503,6 +2533,7 @@ payload:
   - sooce.cn
   - sootoo.com
   - soso.com
+  - souche.com
   - soufun.com
   - soufunimg.com
   - southacademic.com
@@ -2577,6 +2608,7 @@ payload:
   - sznews.com
   - szse.cn
   - szte.com
+  - szzkb.com
   - tagtic.cn
   - taihainet.com
   - taikang.com
@@ -2639,10 +2671,10 @@ payload:
   - tfzq.com
   - tfzqam.com
   - tgbus.com
-  - thailandhighlights.com
   - thecorner.com.cn
   - thecover.cn
   - theorychina.org
+  - theorychina.org.cn
   - thepaper.cn
   - thfund.com.cn
   - three-squirrels.com
@@ -2657,11 +2689,11 @@ payload:
   - tiaojie.net.cn
   - tibet.cn
   - tibetcnr.com
-  - tibetology.ac.cn
   - tidenews.com.cn
   - tieba.com
   - tieguanyin.com.cn
   - tiexue.net
+  - tieyou.com
   - tineco.com
   - tiseagles.cn
   - tiseagles.com
@@ -2748,6 +2780,7 @@ payload:
   - uweb.net.cn
   - uxin.com
   - uycnr.com
+  - uzai.com
   - vancl.com
   - vanke.com
   - vbdata.cn
@@ -2835,7 +2868,6 @@ payload:
   - west95582.com
   - westlakeomics.com
   - westleadfund.com
-  - wetv.vip
   - wey.com.cn
   - wezhan.cn
   - wfnews.com.cn
@@ -2897,6 +2929,7 @@ payload:
   - xialv.com
   - xiami.com
   - xiancity.cn
+  - xiangxizhou.net.cn
   - xianzhaiwang.cn
   - xiaoai.com
   - xiaoduxz.com
@@ -3067,8 +3100,10 @@ payload:
   - yzz.cn
   - z5k.com.cn
   - zaoqianglanbao.com
+  - zaticdn.com
   - zbbank.com.cn
   - zbom.com
+  - zbstatic5.com
   - zcool.com.cn
   - zdlh.com
   - zdmimg.com
@@ -3150,6 +3185,7 @@ payload:
   - zxnet.com.cn
   - zxsun.cn
   - zxwyouxi.com
+  - zxxk.com
   - zynews.cn
   - zysy.org.cn
   - zzidc.com

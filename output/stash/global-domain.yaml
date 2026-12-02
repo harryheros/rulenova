@@ -1,7 +1,7 @@
 # RuleNova — Global: nearby regions (HK/TW/MO/JP/KR/SG)
 # Variant: domain
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 payload:
   - 100.com.tw
   - 104.com.tw
@@ -19,9 +19,9 @@ payload:
   - 2023rokpisummit.kr
   - 2026wbc.jp
   - 2028ulsanexpo.or.kr
-  - 25pp.com
-  - 263.net
   - 29sfilm.com
+  - 313.com
+  - 3533.com
   - 3dmgame.hk
   - 3hk.hk
   - 4gamer.net
@@ -32,7 +32,6 @@ payload:
   - 591.com.tw
   - 7-11.com.tw
   - 7-eleven.com.tw
-  - 8264.com
   - 8591.com.tw
   - 8891.com.tw
   - 8world.com
@@ -40,7 +39,6 @@ payload:
   - 99.co
   - 9939.com
   - 9ku.com
-  - aabb.com
   - aastocks.com
   - ableservice.or.kr
   - abllife.co.kr
@@ -56,11 +54,13 @@ payload:
   - affcensus.go.kr
   - afreecatv.com
   - agoda.com
+  - agromarket.kr
   - aidlab.hk
   - airport.kr
   - airregi.jp
   - akmall.com
   - aladin.co.kr
+  - ali213.hk
   - alibabacloud.com
   - alio.go.kr
   - alioplus.go.kr
@@ -99,18 +99,17 @@ payload:
   - bastillepost.com
   - bcc.com.tw
   - bcm.com.mo
+  - beautyindaegu.com
   - benhouse-net.co.jp
   - better.go.kr
   - bettrfinance.com
   - bgdc.co.kr
   - bgnmh.go.kr
   - bhc.co.kr
-  - bianminwang.com
   - biccamera.com
   - bigbigchannel.com.hk
   - biggo.com.tw
   - bikeseoul.com
-  - biohyalux.com
   - bitgaram.go.kr
   - bitown.or.kr
   - bizinfo.go.kr
@@ -128,17 +127,18 @@ payload:
   - broadwaymacau.com.mo
   - bs4.jp
   - bucheon.go.kr
+  - buk.daegu.kr
+  - bukgucouncil.daegu.kr
   - bunjang.co.kr
   - bus.go.kr
   - busan.go.kr
   - businesstoday.com.tw
   - businessweekly.com.tw
-  - c-ctrip.com
   - caa.go.jp
-  - caixindata.com
   - canon.jp
   - cao.go.jp
   - capcom.co.jp
+  - capdata.com.cn
   - car365.go.kr
   - carnivalcinemas.sg
   - carousell.com
@@ -156,6 +156,7 @@ payload:
   - cct.go.kr
   - cem-macau.com
   - census.go.kr
+  - cfhpc.org
   - cgv.co.kr
   - chando.com
   - changiairport.com
@@ -215,6 +216,7 @@ payload:
   - contentsfeed.com
   - coop.go.kr
   - cotaiwaterjet.com
+  - counterscam112.go.kr
   - coupang.com
   - coupangplay.com
   - courts.go.jp
@@ -240,10 +242,18 @@ payload:
   - cyberctm.com
   - daangn.com
   - daegu.go.kr
+  - daegucidcp.kr
+  - daegucitytour.com
+  - daegumc.co.kr
   - daejeon.go.kr
+  - dafco.or.kr
   - dahsing.com
   - daiso-sangyo.co.jp
   - daitda.or.kr
+  - dalseo.daegu.kr
+  - dalseocouncil.daegu.kr
+  - dalseong.daegu.kr
+  - dalseong.go.kr
   - danawa.com
   - dapa.go.kr
   - data.go.kr
@@ -260,9 +270,18 @@ payload:
   - debates.go.kr
   - debc.or.kr
   - denwa-relay-service.jp
+  - dge.go.kr
+  - dgfc.or.kr
+  - dgfca.or.kr
+  - dghealth.or.kr
   - dgmif.re.kr
+  - dgparking.or.kr
+  - dgs.go.kr
+  - dgscouncil.go.kr
+  - dgwater.go.kr
   - digital.go.jp
   - dimbuy.com
+  - dip.or.kr
   - directel.com.mo
   - directel.mo
   - discuss.com.hk
@@ -271,8 +290,10 @@ payload:
   - dmzcamp131.or.kr
   - dobong.go.kr
   - docomo.ne.jp
+  - dong.daegu.kr
   - donga.com
   - donggu.kr
+  - donggucl.daegu.kr
   - dongjak.go.kr
   - doosan-tesna.com
   - doosan.com
@@ -280,9 +301,14 @@ payload:
   - doosanmagazine.com
   - dothome.co.kr
   - douxie.com
+  - dpfc.or.kr
+  - dpi.re.kr
   - dps.org.hk
   - dragonfly.fm
   - drecom.jp
+  - dtro.or.kr
+  - dudc.or.kr
+  - dww.kr
   - e-can.com.tw
   - e-gen.or.kr
   - e-gov.go.jp
@@ -292,6 +318,7 @@ payload:
   - e-ninbai.jp
   - e-policy.or.kr
   - e7play.com.tw
+  - eais.go.kr
   - easycard.com.tw
   - easylaw.go.kr
   - easytravel.com.tw
@@ -314,6 +341,7 @@ payload:
   - emic.com.tw
   - energy.or.kr
   - env.go.jp
+  - enviagro.go.kr
   - eoc.org.hk
   - ep.go.kr
   - epeople.go.kr
@@ -328,8 +356,10 @@ payload:
   - etri.re.kr
   - ettoday.net
   - eum.go.kr
+  - ev.or.kr
   - evaluation.go.kr
   - ex.co.kr
+  - exco.co.kr
   - exmoo.com
   - expomikke.jp
   - export119.go.kr
@@ -341,10 +371,12 @@ payload:
   - feebee.com.tw
   - fetnet.net
   - fez.go.kr
+  - fhyx.hk
   - find853.com
   - finnq.com
   - fira.or.kr
   - firstbank.com.tw
+  - floodmap.go.kr
   - flymeos.com
   - foodpanda.com.tw
   - foodpanda.sg
@@ -370,6 +402,7 @@ payload:
   - gallup.co.kr
   - gama.or.kr
   - gamer.com.tw
+  - gamersky.hk
   - gangbuk.go.kr
   - gangdong.go.kr
   - ganghwa.go.kr
@@ -421,6 +454,7 @@ payload:
   - gimpo.go.kr
   - giro.or.kr
   - gis-heritage.go.kr
+  - gis.go.kr
   - giupsos.or.kr
   - give.go.kr
   - gj50plus.or.kr
@@ -448,6 +482,7 @@ payload:
   - gmcc.co.kr
   - gmhc.kr
   - gmr.or.kr
+  - gojobs.go.kr
   - golf-jalan.net
   - gongyoungshop.kr
   - goodprice.go.kr
@@ -474,6 +509,7 @@ payload:
   - gtp.or.kr
   - gtrans.or.kr
   - gunpo.go.kr
+  - gunwi.go.kr
   - guri.go.kr
   - guro.go.kr
   - gurunavi.com
@@ -486,6 +522,7 @@ payload:
   - gwangjujob.org
   - gwangjusports.org
   - gwangsan.go.kr
+  - gwcouncil.kr
   - gwd.go.kr
   - gwff.kr
   - gxrcu.com
@@ -528,7 +565,6 @@ payload:
   - hatena.ne.jp
   - hbrkorea.com
   - hcinnovation.co.kr
-  - hcmiraefund.com
   - hct.com.tw
   - headhunt.com.tw
   - headlinefinance.hk
@@ -539,7 +575,6 @@ payload:
   - heritage.go.kr
   - hgbus.co.kr
   - hgc.com.hk
-  - hhtravel.com
   - hi-life.com.tw
   - hikorea.go.kr
   - hiks.or.kr
@@ -562,6 +597,7 @@ payload:
   - hkcsl-5g.com
   - hkcsl.com
   - hkct.edu.hk
+  - hkctadmission.edu.hk
   - hkdnr.hk
   - hkeaa.edu.hk
   - hkelectric.com
@@ -650,6 +686,7 @@ payload:
   - innovation.go.kr
   - insiseol.or.kr
   - interpark.com
+  - investkorea.org
   - investseoul.kr
   - ipm.edu.mo
   - ips.go.kr
@@ -681,6 +718,7 @@ payload:
   - jeonnam.go.kr
   - jetro.go.jp
   - jftc.go.jp
+  - jiankang.com
   - jiazhao.com
   - jinji.go.jp
   - jis.go.kr
@@ -708,13 +746,14 @@ payload:
   - jr-odekake.net
   - jreast.co.jp
   - jrkyushu.co.jp
-  - js.design
   - jst.go.jp
   - jtb.co.jp
   - jtbc.co.kr
   - jtbgaiarec.co.jp
   - juminegov.go.kr
+  - jung.daegu.kr
   - junggu.seoul.kr
+  - junggucouncil.daegu.kr
   - jungnang.go.kr
   - jype.com
   - jytsdkj.com
@@ -729,6 +768,7 @@ payload:
   - kakaocdn.net
   - kakaot.com
   - kakaotalk.com
+  - kalebooster.com
   - kantei.go.jp
   - kapid.org
   - kasa.go.kr
@@ -881,27 +921,28 @@ payload:
   - lgbr.co.kr
   - lge.co.kr
   - lguplus.com
+  - lh.or.kr
   - liangdiansiwang.com
   - library.kr
   - librarygo.kr
-  - liebiao.com
   - lihkg.com
   - lin.ee
   - line.me
   - linebank.com.tw
   - link-forest.jp
-  - linovel.net
   - liontravel.com
   - livedoor.jp
   - lllcard.kr
   - ln.edu.hk
   - loasis.co.kr
+  - localdata.kr
   - lofin365.go.kr
   - logger.co.kr
   - loginside.co.kr
   - lolipop.jp
   - londonermacao.com
   - longtermcare.or.kr
+  - longzhu.com
   - lotte.co.kr
   - lotte.com
   - lotteeatz.com
@@ -931,7 +972,6 @@ payload:
   - mainichi-kotoba.jp
   - mainichi.jp
   - makeshop.co.kr
-  - males120.com
   - malltail.com
   - mapo.go.kr
   - marmot-cloud.com
@@ -946,6 +986,7 @@ payload:
   - mcst.go.kr
   - mediatek.com
   - medical.or.kr
+  - medicitydaegu.com
   - megabank.com.tw
   - megabox.co.kr
   - megadata.co.kr
@@ -966,8 +1007,6 @@ payload:
   - mif.com.mo
   - mingdong.com
   - mingpao.com
-  - minimax.cn
-  - minimaxi.com
   - minimumwage.go.kr
   - missfresh.net
   - mitsubishielectric.co.jp
@@ -981,6 +1020,7 @@ payload:
   - mnd.go.kr
   - mobile01.com
   - mod.go.jp
+  - modooground.com
   - mods.go.kr
   - moe.go.kr
   - moef.go.kr
@@ -1033,8 +1073,10 @@ payload:
   - nagoya-u.ac.jp
   - najumh.go.kr
   - nakanohito.jp
+  - nam.daegu.kr
   - namdong.go.kr
   - nameschina.com
+  - nameslink.com
   - namu.wiki
   - naqs.go.kr
   - narastat.kr
@@ -1055,6 +1097,7 @@ payload:
   - nec.co.jp
   - nec.go.kr
   - neca.re.kr
+  - neigbuy.com
   - nesdc.go.kr
   - netmarble.com
   - new6.art
@@ -1064,6 +1107,7 @@ payload:
   - nexon.com
   - nfa.go.kr
   - ngacn.cc
+  - ngii.go.kr
   - nhbank.com
   - nhis.or.kr
   - nhk.or.jp
@@ -1134,14 +1178,12 @@ payload:
   - osaka-u.ac.jp
   - osan.go.kr
   - oschk.org
-  - osfipin.com
   - osmb.go.kr
   - otsukastone.co.jp
   - paju.go.kr
   - panasonic.jp
   - paopaoche.net
   - parisianmacao.com
-  - park24.co.jp
   - pasoken.or.jp
   - pasthistory.go.kr
   - pccw.com
@@ -1154,6 +1196,7 @@ payload:
   - pipc.go.kr
   - pixnet.net
   - placehold.jp
+  - plainkorean.kr
   - platformchinaplp.mo
   - pmda.go.jp
   - pocheon.go.kr
@@ -1183,6 +1226,7 @@ payload:
   - pts.org.tw
   - ptt.cc
   - ptt2.cc
+  - purmee.kr
   - pyeongtaek.go.kr
   - qbaobei.com
   - qiuyi.cn
@@ -1210,6 +1254,7 @@ payload:
   - rsc-web.jp
   - rthk.hk
   - rti.org.tw
+  - ruijie.co.jp
   - ruliweb.com
   - ruten.com.tw
   - ryokoyomiuri.co.jp
@@ -1241,6 +1286,7 @@ payload:
   - sba.kr
   - sba.seoul.kr
   - sbigroup.co.jp
+  - sbiz.or.kr
   - sbs.co.kr
   - sbstransit.com.sg
   - sc.com
@@ -1253,11 +1299,9 @@ payload:
   - securecore.co.jp
   - seec.or.kr
   - sega.co.jp
-  - segmentfault.com
   - sejong.go.kr
   - sejongpac.or.kr
   - seniorro.or.kr
-  - sensemartgo.com
   - sentosa.com.sg
   - seocho.go.kr
   - seohae.go.kr
@@ -1353,7 +1397,6 @@ payload:
   - sorokdo.go.kr
   - sos1379.go.kr
   - sotong.go.kr
-  - souche.com
   - soumu.go.jp
   - spatic.go.kr
   - spgroup.com.sg
@@ -1377,8 +1420,12 @@ payload:
   - stpaul.org.hk
   - straitstimes.com
   - streetdirectory.com
+  - study.daegu.kr
+  - suido-pro.kanagawa.jp
   - suntory.co.jp
   - superatm.tw
+  - surveys.kr
+  - suseong.kr
   - sutd.edu.sg
   - suumo.jp
   - suwanenergy.co.kr
@@ -1420,9 +1467,9 @@ payload:
   - three.com.hk
   - three.com.mo
   - thsrc.com.tw
+  - tibetology.ac.cn
   - tibetpermit.com
   - tibettour.com
-  - tieyou.com
   - timesbiz.jp
   - timescar.jp
   - timesclub.jp
@@ -1459,9 +1506,10 @@ payload:
   - tsmc.com
   - tssco.com.tw
   - tstartel.com
+  - ttg.co.kr
+  - ttp.org
   - ttv.com.tw
   - ttvshopping.com.tw
-  - tulaoshi.com
   - tungwah.org.hk
   - tvb.com
   - tvbs.com.tw
@@ -1523,7 +1571,6 @@ payload:
   - usw.or.kr
   - utp.or.kr
   - uwants.com
-  - uzai.com
   - v-blood-red.games
   - venetianmacao.com
   - visitkorea.or.kr
@@ -1536,6 +1583,7 @@ payload:
   - wa.or.kr
   - wadiz.kr
   - wagmap.jp
+  - wakool.net
   - walkerland.com.tw
   - waseda.jp
   - watsons.com.hk
@@ -1658,9 +1706,8 @@ payload:
   - yungching.com.tw
   - za.group
   - zaobao.com.sg
+  - zatech.com
   - zeus.go.kr
   - zexy.net
-  - zinemoa.co.kr
   - zozo.jp
-  - zxxk.com
   - zz123.com

@@ -1,7 +1,7 @@
 # RuleNova — Taiwan
 # Variant: combined
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 payload:
   - DOMAIN-SUFFIX,100.com.tw
   - DOMAIN-SUFFIX,104.com.tw
@@ -193,6 +193,7 @@ payload:
   - DOMAIN-SUFFIX,udn.com.tw
   - DOMAIN-SUFFIX,udngroup.com
   - DOMAIN-SUFFIX,udngroup.com.tw
+  - DOMAIN-SUFFIX,wakool.net
   - DOMAIN-SUFFIX,walkerland.com.tw
   - DOMAIN-SUFFIX,watsons.com.tw
   - DOMAIN-SUFFIX,yahoo.com.tw

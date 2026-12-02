@@ -1,7 +1,7 @@
 # RuleNova — Japan
 # Variant  : domain
 # Format   : Surge RULE-SET
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -29,6 +29,7 @@ DOMAIN-SUFFIX,cao.go.jp
 DOMAIN-SUFFIX,capcom.co.jp
 DOMAIN-SUFFIX,carsensor.net
 DOMAIN-SUFFIX,cas.go.jp
+DOMAIN-SUFFIX,cfhpc.org
 DOMAIN-SUFFIX,chuden.co.jp
 DOMAIN-SUFFIX,chukoji.co.jp
 DOMAIN-SUFFIX,chunichi-shakaijigyo.jp
@@ -171,7 +172,6 @@ DOMAIN-SUFFIX,oricon.co.jp
 DOMAIN-SUFFIX,osaka-u.ac.jp
 DOMAIN-SUFFIX,otsukastone.co.jp
 DOMAIN-SUFFIX,panasonic.jp
-DOMAIN-SUFFIX,park24.co.jp
 DOMAIN-SUFFIX,pasoken.or.jp
 DOMAIN-SUFFIX,placehold.jp
 DOMAIN-SUFFIX,pmda.go.jp
@@ -193,6 +193,7 @@ DOMAIN-SUFFIX,retailadconsortium.jp
 DOMAIN-SUFFIX,riken.jp
 DOMAIN-SUFFIX,rikunabi.com
 DOMAIN-SUFFIX,rsc-web.jp
+DOMAIN-SUFFIX,ruijie.co.jp
 DOMAIN-SUFFIX,ryokoyomiuri.co.jp
 DOMAIN-SUFFIX,s-artstage.com
 DOMAIN-SUFFIX,sagawa-exp.co.jp
@@ -214,6 +215,7 @@ DOMAIN-SUFFIX,soumu.go.jp
 DOMAIN-SUFFIX,sponichi.co.jp
 DOMAIN-SUFFIX,square-enix.co.jp
 DOMAIN-SUFFIX,st-hatena.com
+DOMAIN-SUFFIX,suido-pro.kanagawa.jp
 DOMAIN-SUFFIX,suntory.co.jp
 DOMAIN-SUFFIX,suumo.jp
 DOMAIN-SUFFIX,tabelog.com

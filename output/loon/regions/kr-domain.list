@@ -2,7 +2,7 @@
 # Variant  : domain
 # Format   : Loon
 # Policy   : KR
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,acc.go.kr,KR
 DOMAIN-SUFFIX,acrc.go.kr,KR
 DOMAIN-SUFFIX,affcensus.go.kr,KR
 DOMAIN-SUFFIX,afreecatv.com,KR
+DOMAIN-SUFFIX,agromarket.kr,KR
 DOMAIN-SUFFIX,airport.kr,KR
 DOMAIN-SUFFIX,akmall.com,KR
 DOMAIN-SUFFIX,aladin.co.kr,KR
@@ -36,6 +37,7 @@ DOMAIN-SUFFIX,baemin.com,KR
 DOMAIN-SUFFIX,bai.go.kr,KR
 DOMAIN-SUFFIX,band.us,KR
 DOMAIN-SUFFIX,banksalad.com,KR
+DOMAIN-SUFFIX,beautyindaegu.com,KR
 DOMAIN-SUFFIX,better.go.kr,KR
 DOMAIN-SUFFIX,bgdc.co.kr,KR
 DOMAIN-SUFFIX,bgnmh.go.kr,KR
@@ -48,6 +50,8 @@ DOMAIN-SUFFIX,boho.or.kr,KR
 DOMAIN-SUFFIX,bojo.go.kr,KR
 DOMAIN-SUFFIX,bokjiro.go.kr,KR
 DOMAIN-SUFFIX,bucheon.go.kr,KR
+DOMAIN-SUFFIX,buk.daegu.kr,KR
+DOMAIN-SUFFIX,bukgucouncil.daegu.kr,KR
 DOMAIN-SUFFIX,bunjang.co.kr,KR
 DOMAIN-SUFFIX,bus.go.kr,KR
 DOMAIN-SUFFIX,busan.go.kr,KR
@@ -80,6 +84,7 @@ DOMAIN-SUFFIX,comwel.or.kr,KR
 DOMAIN-SUFFIX,consumer.go.kr,KR
 DOMAIN-SUFFIX,contentsfeed.com,KR
 DOMAIN-SUFFIX,coop.go.kr,KR
+DOMAIN-SUFFIX,counterscam112.go.kr,KR
 DOMAIN-SUFFIX,coupang.com,KR
 DOMAIN-SUFFIX,coupangplay.com,KR
 DOMAIN-SUFFIX,crms.go.kr,KR
@@ -88,8 +93,16 @@ DOMAIN-SUFFIX,curlysue.co.kr,KR
 DOMAIN-SUFFIX,customs.go.kr,KR
 DOMAIN-SUFFIX,daangn.com,KR
 DOMAIN-SUFFIX,daegu.go.kr,KR
+DOMAIN-SUFFIX,daegucidcp.kr,KR
+DOMAIN-SUFFIX,daegucitytour.com,KR
+DOMAIN-SUFFIX,daegumc.co.kr,KR
 DOMAIN-SUFFIX,daejeon.go.kr,KR
+DOMAIN-SUFFIX,dafco.or.kr,KR
 DOMAIN-SUFFIX,daitda.or.kr,KR
+DOMAIN-SUFFIX,dalseo.daegu.kr,KR
+DOMAIN-SUFFIX,dalseocouncil.daegu.kr,KR
+DOMAIN-SUFFIX,dalseong.daegu.kr,KR
+DOMAIN-SUFFIX,dalseong.go.kr,KR
 DOMAIN-SUFFIX,danawa.com,KR
 DOMAIN-SUFFIX,dapa.go.kr,KR
 DOMAIN-SUFFIX,data.go.kr,KR
@@ -102,23 +115,40 @@ DOMAIN-SUFFIX,ddm.go.kr,KR
 DOMAIN-SUFFIX,ddp.or.kr,KR
 DOMAIN-SUFFIX,debates.go.kr,KR
 DOMAIN-SUFFIX,debc.or.kr,KR
+DOMAIN-SUFFIX,dge.go.kr,KR
+DOMAIN-SUFFIX,dgfc.or.kr,KR
+DOMAIN-SUFFIX,dgfca.or.kr,KR
+DOMAIN-SUFFIX,dghealth.or.kr,KR
 DOMAIN-SUFFIX,dgmif.re.kr,KR
+DOMAIN-SUFFIX,dgparking.or.kr,KR
+DOMAIN-SUFFIX,dgs.go.kr,KR
+DOMAIN-SUFFIX,dgscouncil.go.kr,KR
+DOMAIN-SUFFIX,dgwater.go.kr,KR
+DOMAIN-SUFFIX,dip.or.kr,KR
 DOMAIN-SUFFIX,dmgj.kr,KR
 DOMAIN-SUFFIX,dmzcamp131.or.kr,KR
 DOMAIN-SUFFIX,dobong.go.kr,KR
+DOMAIN-SUFFIX,dong.daegu.kr,KR
 DOMAIN-SUFFIX,donga.com,KR
 DOMAIN-SUFFIX,donggu.kr,KR
+DOMAIN-SUFFIX,donggucl.daegu.kr,KR
 DOMAIN-SUFFIX,dongjak.go.kr,KR
 DOMAIN-SUFFIX,doosan-tesna.com,KR
 DOMAIN-SUFFIX,doosan.com,KR
 DOMAIN-SUFFIX,doosaninvest.com,KR
 DOMAIN-SUFFIX,doosanmagazine.com,KR
 DOMAIN-SUFFIX,dothome.co.kr,KR
+DOMAIN-SUFFIX,dpfc.or.kr,KR
+DOMAIN-SUFFIX,dpi.re.kr,KR
+DOMAIN-SUFFIX,dtro.or.kr,KR
+DOMAIN-SUFFIX,dudc.or.kr,KR
+DOMAIN-SUFFIX,dww.kr,KR
 DOMAIN-SUFFIX,e-gen.or.kr,KR
 DOMAIN-SUFFIX,e-health.go.kr,KR
 DOMAIN-SUFFIX,e-himart.co.kr,KR
 DOMAIN-SUFFIX,e-inteco.co.kr,KR
 DOMAIN-SUFFIX,e-policy.or.kr,KR
+DOMAIN-SUFFIX,eais.go.kr,KR
 DOMAIN-SUFFIX,easylaw.go.kr,KR
 DOMAIN-SUFFIX,ebs.co.kr,KR
 DOMAIN-SUFFIX,ecensus.go.kr,KR
@@ -134,17 +164,21 @@ DOMAIN-SUFFIX,ehistory.go.kr,KR
 DOMAIN-SUFFIX,einfomax.co.kr,KR
 DOMAIN-SUFFIX,elis.go.kr,KR
 DOMAIN-SUFFIX,energy.or.kr,KR
+DOMAIN-SUFFIX,enviagro.go.kr,KR
 DOMAIN-SUFFIX,ep.go.kr,KR
 DOMAIN-SUFFIX,epeople.go.kr,KR
 DOMAIN-SUFFIX,eseoul.go.kr,KR
 DOMAIN-SUFFIX,etri.re.kr,KR
 DOMAIN-SUFFIX,eum.go.kr,KR
+DOMAIN-SUFFIX,ev.or.kr,KR
 DOMAIN-SUFFIX,evaluation.go.kr,KR
 DOMAIN-SUFFIX,ex.co.kr,KR
+DOMAIN-SUFFIX,exco.co.kr,KR
 DOMAIN-SUFFIX,export119.go.kr,KR
 DOMAIN-SUFFIX,fez.go.kr,KR
 DOMAIN-SUFFIX,finnq.com,KR
 DOMAIN-SUFFIX,fira.or.kr,KR
+DOMAIN-SUFFIX,floodmap.go.kr,KR
 DOMAIN-SUFFIX,foodsafetykorea.go.kr,KR
 DOMAIN-SUFFIX,forest.go.kr,KR
 DOMAIN-SUFFIX,fsc.go.kr,KR
@@ -201,6 +235,7 @@ DOMAIN-SUFFIX,gill.or.kr,KR
 DOMAIN-SUFFIX,gimpo.go.kr,KR
 DOMAIN-SUFFIX,giro.or.kr,KR
 DOMAIN-SUFFIX,gis-heritage.go.kr,KR
+DOMAIN-SUFFIX,gis.go.kr,KR
 DOMAIN-SUFFIX,giupsos.or.kr,KR
 DOMAIN-SUFFIX,give.go.kr,KR
 DOMAIN-SUFFIX,gj50plus.or.kr,KR
@@ -226,6 +261,7 @@ DOMAIN-SUFFIX,gmarket.com,KR
 DOMAIN-SUFFIX,gmcc.co.kr,KR
 DOMAIN-SUFFIX,gmhc.kr,KR
 DOMAIN-SUFFIX,gmr.or.kr,KR
+DOMAIN-SUFFIX,gojobs.go.kr,KR
 DOMAIN-SUFFIX,gongyoungshop.kr,KR
 DOMAIN-SUFFIX,goodprice.go.kr,KR
 DOMAIN-SUFFIX,gosi.go.kr,KR
@@ -245,6 +281,7 @@ DOMAIN-SUFFIX,gtci.or.kr,KR
 DOMAIN-SUFFIX,gtp.or.kr,KR
 DOMAIN-SUFFIX,gtrans.or.kr,KR
 DOMAIN-SUFFIX,gunpo.go.kr,KR
+DOMAIN-SUFFIX,gunwi.go.kr,KR
 DOMAIN-SUFFIX,guri.go.kr,KR
 DOMAIN-SUFFIX,guro.go.kr,KR
 DOMAIN-SUFFIX,gwanak.go.kr,KR
@@ -256,6 +293,7 @@ DOMAIN-SUFFIX,gwangjucfc.kr,KR
 DOMAIN-SUFFIX,gwangjujob.org,KR
 DOMAIN-SUFFIX,gwangjusports.org,KR
 DOMAIN-SUFFIX,gwangsan.go.kr,KR
+DOMAIN-SUFFIX,gwcouncil.kr,KR
 DOMAIN-SUFFIX,gwd.go.kr,KR
 DOMAIN-SUFFIX,gwff.kr,KR
 DOMAIN-SUFFIX,gyeongnam.go.kr,KR
@@ -347,6 +385,7 @@ DOMAIN-SUFFIX,industryland.or.kr,KR
 DOMAIN-SUFFIX,innovation.go.kr,KR
 DOMAIN-SUFFIX,insiseol.or.kr,KR
 DOMAIN-SUFFIX,interpark.com,KR
+DOMAIN-SUFFIX,investkorea.org,KR
 DOMAIN-SUFFIX,investseoul.kr,KR
 DOMAIN-SUFFIX,ips.go.kr,KR
 DOMAIN-SUFFIX,ismartcity.co.kr,KR
@@ -369,7 +408,9 @@ DOMAIN-SUFFIX,jongno.go.kr,KR
 DOMAIN-SUFFIX,joongang.co.kr,KR
 DOMAIN-SUFFIX,jtbc.co.kr,KR
 DOMAIN-SUFFIX,juminegov.go.kr,KR
+DOMAIN-SUFFIX,jung.daegu.kr,KR
 DOMAIN-SUFFIX,junggu.seoul.kr,KR
+DOMAIN-SUFFIX,junggucouncil.daegu.kr,KR
 DOMAIN-SUFFIX,jungnang.go.kr,KR
 DOMAIN-SUFFIX,jype.com,KR
 DOMAIN-SUFFIX,k-his.or.kr,KR
@@ -512,10 +553,12 @@ DOMAIN-SUFFIX,lg.co.kr,KR
 DOMAIN-SUFFIX,lgbr.co.kr,KR
 DOMAIN-SUFFIX,lge.co.kr,KR
 DOMAIN-SUFFIX,lguplus.com,KR
+DOMAIN-SUFFIX,lh.or.kr,KR
 DOMAIN-SUFFIX,library.kr,KR
 DOMAIN-SUFFIX,librarygo.kr,KR
 DOMAIN-SUFFIX,lllcard.kr,KR
 DOMAIN-SUFFIX,loasis.co.kr,KR
+DOMAIN-SUFFIX,localdata.kr,KR
 DOMAIN-SUFFIX,lofin365.go.kr,KR
 DOMAIN-SUFFIX,logger.co.kr,KR
 DOMAIN-SUFFIX,loginside.co.kr,KR
@@ -536,6 +579,7 @@ DOMAIN-SUFFIX,mcee.go.kr,KR
 DOMAIN-SUFFIX,mci1.co.kr,KR
 DOMAIN-SUFFIX,mcst.go.kr,KR
 DOMAIN-SUFFIX,medical.or.kr,KR
+DOMAIN-SUFFIX,medicitydaegu.com,KR
 DOMAIN-SUFFIX,megabox.co.kr,KR
 DOMAIN-SUFFIX,megadata.co.kr,KR
 DOMAIN-SUFFIX,melon.co.kr,KR
@@ -547,6 +591,7 @@ DOMAIN-SUFFIX,mk.co.kr,KR
 DOMAIN-SUFFIX,mkhealth.co.kr,KR
 DOMAIN-SUFFIX,mma.go.kr,KR
 DOMAIN-SUFFIX,mnd.go.kr,KR
+DOMAIN-SUFFIX,modooground.com,KR
 DOMAIN-SUFFIX,mods.go.kr,KR
 DOMAIN-SUFFIX,moe.go.kr,KR
 DOMAIN-SUFFIX,moef.go.kr,KR
@@ -577,6 +622,7 @@ DOMAIN-SUFFIX,myangel.co.kr,KR
 DOMAIN-SUFFIX,na.go.kr,KR
 DOMAIN-SUFFIX,naacc.go.kr,KR
 DOMAIN-SUFFIX,najumh.go.kr,KR
+DOMAIN-SUFFIX,nam.daegu.kr,KR
 DOMAIN-SUFFIX,namdong.go.kr,KR
 DOMAIN-SUFFIX,namu.wiki,KR
 DOMAIN-SUFFIX,naqs.go.kr,KR
@@ -597,6 +643,7 @@ DOMAIN-SUFFIX,nesdc.go.kr,KR
 DOMAIN-SUFFIX,netmarble.com,KR
 DOMAIN-SUFFIX,nexon.com,KR
 DOMAIN-SUFFIX,nfa.go.kr,KR
+DOMAIN-SUFFIX,ngii.go.kr,KR
 DOMAIN-SUFFIX,nhbank.com,KR
 DOMAIN-SUFFIX,nhis.or.kr,KR
 DOMAIN-SUFFIX,nibp.kr,KR
@@ -629,6 +676,7 @@ DOMAIN-SUFFIX,paju.go.kr,KR
 DOMAIN-SUFFIX,pasthistory.go.kr,KR
 DOMAIN-SUFFIX,pharm114.or.kr,KR
 DOMAIN-SUFFIX,pipc.go.kr,KR
+DOMAIN-SUFFIX,plainkorean.kr,KR
 DOMAIN-SUFFIX,pocheon.go.kr,KR
 DOMAIN-SUFFIX,police.go.kr,KR
 DOMAIN-SUFFIX,posco.co.kr,KR
@@ -640,6 +688,7 @@ DOMAIN-SUFFIX,privacy.go.kr,KR
 DOMAIN-SUFFIX,psg.or.kr,KR
 DOMAIN-SUFFIX,pss.go.kr,KR
 DOMAIN-SUFFIX,pstatic.net,KR
+DOMAIN-SUFFIX,purmee.kr,KR
 DOMAIN-SUFFIX,pyeongtaek.go.kr,KR
 DOMAIN-SUFFIX,rda.go.kr,KR
 DOMAIN-SUFFIX,reb.or.kr,KR
@@ -662,6 +711,7 @@ DOMAIN-SUFFIX,saramin.co.kr,KR
 DOMAIN-SUFFIX,sb.go.kr,KR
 DOMAIN-SUFFIX,sba.kr,KR
 DOMAIN-SUFFIX,sba.seoul.kr,KR
+DOMAIN-SUFFIX,sbiz.or.kr,KR
 DOMAIN-SUFFIX,sbs.co.kr,KR
 DOMAIN-SUFFIX,sciencestation.or.kr,KR
 DOMAIN-SUFFIX,scourt.go.kr,KR
@@ -740,6 +790,9 @@ DOMAIN-SUFFIX,ssis.or.kr,KR
 DOMAIN-SUFFIX,startup-plus.kr,KR
 DOMAIN-SUFFIX,stj.or.kr,KR
 DOMAIN-SUFFIX,sto.or.kr,KR
+DOMAIN-SUFFIX,study.daegu.kr,KR
+DOMAIN-SUFFIX,surveys.kr,KR
+DOMAIN-SUFFIX,suseong.kr,KR
 DOMAIN-SUFFIX,suwanenergy.co.kr,KR
 DOMAIN-SUFFIX,suwon.go.kr,KR
 DOMAIN-SUFFIX,swr.or.kr,KR
@@ -752,6 +805,8 @@ DOMAIN-SUFFIX,tmon.co.kr,KR
 DOMAIN-SUFFIX,tmoney.co.kr,KR
 DOMAIN-SUFFIX,toast.com,KR
 DOMAIN-SUFFIX,toss.im,KR
+DOMAIN-SUFFIX,ttg.co.kr,KR
+DOMAIN-SUFFIX,ttp.org,KR
 DOMAIN-SUFFIX,tving.com,KR
 DOMAIN-SUFFIX,tvn.co.kr,KR
 DOMAIN-SUFFIX,ubpi.or.kr,KR
@@ -837,4 +892,3 @@ DOMAIN-SUFFIX,yonsei.ac.kr,KR
 DOMAIN-SUFFIX,youthculturepass.or.kr,KR
 DOMAIN-SUFFIX,yp21.go.kr,KR
 DOMAIN-SUFFIX,zeus.go.kr,KR
-DOMAIN-SUFFIX,zinemoa.co.kr,KR

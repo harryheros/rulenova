@@ -1,7 +1,7 @@
 # RuleNova — South Korea
 # Variant: domain
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 payload:
   - 110.go.kr
   - 11st.co.kr
@@ -18,6 +18,7 @@ payload:
   - acrc.go.kr
   - affcensus.go.kr
   - afreecatv.com
+  - agromarket.kr
   - airport.kr
   - akmall.com
   - aladin.co.kr
@@ -33,6 +34,7 @@ payload:
   - bai.go.kr
   - band.us
   - banksalad.com
+  - beautyindaegu.com
   - better.go.kr
   - bgdc.co.kr
   - bgnmh.go.kr
@@ -45,6 +47,8 @@ payload:
   - bojo.go.kr
   - bokjiro.go.kr
   - bucheon.go.kr
+  - buk.daegu.kr
+  - bukgucouncil.daegu.kr
   - bunjang.co.kr
   - bus.go.kr
   - busan.go.kr
@@ -77,6 +81,7 @@ payload:
   - consumer.go.kr
   - contentsfeed.com
   - coop.go.kr
+  - counterscam112.go.kr
   - coupang.com
   - coupangplay.com
   - crms.go.kr
@@ -85,8 +90,16 @@ payload:
   - customs.go.kr
   - daangn.com
   - daegu.go.kr
+  - daegucidcp.kr
+  - daegucitytour.com
+  - daegumc.co.kr
   - daejeon.go.kr
+  - dafco.or.kr
   - daitda.or.kr
+  - dalseo.daegu.kr
+  - dalseocouncil.daegu.kr
+  - dalseong.daegu.kr
+  - dalseong.go.kr
   - danawa.com
   - dapa.go.kr
   - data.go.kr
@@ -99,23 +112,40 @@ payload:
   - ddp.or.kr
   - debates.go.kr
   - debc.or.kr
+  - dge.go.kr
+  - dgfc.or.kr
+  - dgfca.or.kr
+  - dghealth.or.kr
   - dgmif.re.kr
+  - dgparking.or.kr
+  - dgs.go.kr
+  - dgscouncil.go.kr
+  - dgwater.go.kr
+  - dip.or.kr
   - dmgj.kr
   - dmzcamp131.or.kr
   - dobong.go.kr
+  - dong.daegu.kr
   - donga.com
   - donggu.kr
+  - donggucl.daegu.kr
   - dongjak.go.kr
   - doosan-tesna.com
   - doosan.com
   - doosaninvest.com
   - doosanmagazine.com
   - dothome.co.kr
+  - dpfc.or.kr
+  - dpi.re.kr
+  - dtro.or.kr
+  - dudc.or.kr
+  - dww.kr
   - e-gen.or.kr
   - e-health.go.kr
   - e-himart.co.kr
   - e-inteco.co.kr
   - e-policy.or.kr
+  - eais.go.kr
   - easylaw.go.kr
   - ebs.co.kr
   - ecensus.go.kr
@@ -131,17 +161,21 @@ payload:
   - einfomax.co.kr
   - elis.go.kr
   - energy.or.kr
+  - enviagro.go.kr
   - ep.go.kr
   - epeople.go.kr
   - eseoul.go.kr
   - etri.re.kr
   - eum.go.kr
+  - ev.or.kr
   - evaluation.go.kr
   - ex.co.kr
+  - exco.co.kr
   - export119.go.kr
   - fez.go.kr
   - finnq.com
   - fira.or.kr
+  - floodmap.go.kr
   - foodsafetykorea.go.kr
   - forest.go.kr
   - fsc.go.kr
@@ -198,6 +232,7 @@ payload:
   - gimpo.go.kr
   - giro.or.kr
   - gis-heritage.go.kr
+  - gis.go.kr
   - giupsos.or.kr
   - give.go.kr
   - gj50plus.or.kr
@@ -223,6 +258,7 @@ payload:
   - gmcc.co.kr
   - gmhc.kr
   - gmr.or.kr
+  - gojobs.go.kr
   - gongyoungshop.kr
   - goodprice.go.kr
   - gosi.go.kr
@@ -242,6 +278,7 @@ payload:
   - gtp.or.kr
   - gtrans.or.kr
   - gunpo.go.kr
+  - gunwi.go.kr
   - guri.go.kr
   - guro.go.kr
   - gwanak.go.kr
@@ -253,6 +290,7 @@ payload:
   - gwangjujob.org
   - gwangjusports.org
   - gwangsan.go.kr
+  - gwcouncil.kr
   - gwd.go.kr
   - gwff.kr
   - gyeongnam.go.kr
@@ -344,6 +382,7 @@ payload:
   - innovation.go.kr
   - insiseol.or.kr
   - interpark.com
+  - investkorea.org
   - investseoul.kr
   - ips.go.kr
   - ismartcity.co.kr
@@ -366,7 +405,9 @@ payload:
   - joongang.co.kr
   - jtbc.co.kr
   - juminegov.go.kr
+  - jung.daegu.kr
   - junggu.seoul.kr
+  - junggucouncil.daegu.kr
   - jungnang.go.kr
   - jype.com
   - k-his.or.kr
@@ -509,10 +550,12 @@ payload:
   - lgbr.co.kr
   - lge.co.kr
   - lguplus.com
+  - lh.or.kr
   - library.kr
   - librarygo.kr
   - lllcard.kr
   - loasis.co.kr
+  - localdata.kr
   - lofin365.go.kr
   - logger.co.kr
   - loginside.co.kr
@@ -533,6 +576,7 @@ payload:
   - mci1.co.kr
   - mcst.go.kr
   - medical.or.kr
+  - medicitydaegu.com
   - megabox.co.kr
   - megadata.co.kr
   - melon.co.kr
@@ -544,6 +588,7 @@ payload:
   - mkhealth.co.kr
   - mma.go.kr
   - mnd.go.kr
+  - modooground.com
   - mods.go.kr
   - moe.go.kr
   - moef.go.kr
@@ -574,6 +619,7 @@ payload:
   - na.go.kr
   - naacc.go.kr
   - najumh.go.kr
+  - nam.daegu.kr
   - namdong.go.kr
   - namu.wiki
   - naqs.go.kr
@@ -594,6 +640,7 @@ payload:
   - netmarble.com
   - nexon.com
   - nfa.go.kr
+  - ngii.go.kr
   - nhbank.com
   - nhis.or.kr
   - nibp.kr
@@ -626,6 +673,7 @@ payload:
   - pasthistory.go.kr
   - pharm114.or.kr
   - pipc.go.kr
+  - plainkorean.kr
   - pocheon.go.kr
   - police.go.kr
   - posco.co.kr
@@ -637,6 +685,7 @@ payload:
   - psg.or.kr
   - pss.go.kr
   - pstatic.net
+  - purmee.kr
   - pyeongtaek.go.kr
   - rda.go.kr
   - reb.or.kr
@@ -659,6 +708,7 @@ payload:
   - sb.go.kr
   - sba.kr
   - sba.seoul.kr
+  - sbiz.or.kr
   - sbs.co.kr
   - sciencestation.or.kr
   - scourt.go.kr
@@ -737,6 +787,9 @@ payload:
   - startup-plus.kr
   - stj.or.kr
   - sto.or.kr
+  - study.daegu.kr
+  - surveys.kr
+  - suseong.kr
   - suwanenergy.co.kr
   - suwon.go.kr
   - swr.or.kr
@@ -749,6 +802,8 @@ payload:
   - tmoney.co.kr
   - toast.com
   - toss.im
+  - ttg.co.kr
+  - ttp.org
   - tving.com
   - tvn.co.kr
   - ubpi.or.kr
@@ -834,4 +889,3 @@ payload:
   - youthculturepass.or.kr
   - yp21.go.kr
   - zeus.go.kr
-  - zinemoa.co.kr

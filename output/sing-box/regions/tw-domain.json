@@ -4,8 +4,8 @@
     "label": "Taiwan",
     "variant": "domain",
     "suggested_policy": "TW",
-    "generated": "2026-11-23T17:42:35Z",
-    "domains": 204,
+    "generated": "2026-12-02T15:23:36Z",
+    "domains": 205,
     "cidrs": 0,
     "source": "https://github.com/harryheros/rulenova"
   },
@@ -202,6 +202,7 @@
         "udn.com.tw",
         "udngroup.com",
         "udngroup.com.tw",
+        "wakool.net",
         "walkerland.com.tw",
         "watsons.com.tw",
         "yahoo.com.tw",

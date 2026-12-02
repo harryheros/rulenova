@@ -1,27 +1,19 @@
 # RuleNova — Singapore
 # Variant  : domain
 # Format   : Surge RULE-SET
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
-DOMAIN-SUFFIX,25pp.com
-DOMAIN-SUFFIX,263.net
-DOMAIN-SUFFIX,8264.com
 DOMAIN-SUFFIX,8world.com
 DOMAIN-SUFFIX,99.co
 DOMAIN-SUFFIX,9939.com
-DOMAIN-SUFFIX,aabb.com
 DOMAIN-SUFFIX,agoda.com
 DOMAIN-SUFFIX,alibabacloud.com
 DOMAIN-SUFFIX,ant-intl.com
 DOMAIN-SUFFIX,antom.com
 DOMAIN-SUFFIX,bettrfinance.com
-DOMAIN-SUFFIX,bianminwang.com
-DOMAIN-SUFFIX,biohyalux.com
 DOMAIN-SUFFIX,boloniglobal.com
-DOMAIN-SUFFIX,c-ctrip.com
-DOMAIN-SUFFIX,caixindata.com
 DOMAIN-SUFFIX,carnivalcinemas.sg
 DOMAIN-SUFFIX,carousell.com
 DOMAIN-SUFFIX,carousell.sg
@@ -32,8 +24,6 @@ DOMAIN-SUFFIX,coldstorage.com.sg
 DOMAIN-SUFFIX,comfortdelgro.com
 DOMAIN-SUFFIX,ctsho.com
 DOMAIN-SUFFIX,dbs.com.sg
-DOMAIN-SUFFIX,douxie.com
-DOMAIN-SUFFIX,dps.org.hk
 DOMAIN-SUFFIX,fairprice.com.sg
 DOMAIN-SUFFIX,foodpanda.sg
 DOMAIN-SUFFIX,garena.tw
@@ -41,43 +31,26 @@ DOMAIN-SUFFIX,gov.sg
 DOMAIN-SUFFIX,grab.com
 DOMAIN-SUFFIX,gxrcu.com
 DOMAIN-SUFFIX,hangseng.com.cn
-DOMAIN-SUFFIX,hcmiraefund.com
-DOMAIN-SUFFIX,hhtravel.com
-DOMAIN-SUFFIX,hkcd.com
 DOMAIN-SUFFIX,hsbcjt.cn
 DOMAIN-SUFFIX,huatian.net
 DOMAIN-SUFFIX,incinemas.com.sg
 DOMAIN-SUFFIX,innity.com
 DOMAIN-SUFFIX,jobstreet.com.sg
-DOMAIN-SUFFIX,js.design
-DOMAIN-SUFFIX,kboxgame.com
-DOMAIN-SUFFIX,kuai8.com
+DOMAIN-SUFFIX,kalebooster.com
 DOMAIN-SUFFIX,lazada.sg
-DOMAIN-SUFFIX,liebiao.com
-DOMAIN-SUFFIX,linovel.net
 DOMAIN-SUFFIX,londonermacao.com
 DOMAIN-SUFFIX,m1.com.sg
-DOMAIN-SUFFIX,males120.com
 DOMAIN-SUFFIX,marmot-cloud.com
 DOMAIN-SUFFIX,mingdong.com
-DOMAIN-SUFFIX,minimax.cn
-DOMAIN-SUFFIX,minimaxi.com
-DOMAIN-SUFFIX,moomoo.com
 DOMAIN-SUFFIX,mothership.sg
-DOMAIN-SUFFIX,mz6.net
 DOMAIN-SUFFIX,nameschina.com
-DOMAIN-SUFFIX,ngacn.cc
 DOMAIN-SUFFIX,ntu.edu.sg
 DOMAIN-SUFFIX,nus.edu.sg
 DOMAIN-SUFFIX,ocbc.com
 DOMAIN-SUFFIX,ocbc.com.cn
 DOMAIN-SUFFIX,ocbc.com.my
 DOMAIN-SUFFIX,ocbc.com.sg
-DOMAIN-SUFFIX,onnoon.com
-DOMAIN-SUFFIX,openatom.org
 DOMAIN-SUFFIX,oschk.org
-DOMAIN-SUFFIX,osfipin.com
-DOMAIN-SUFFIX,paopaoche.net
 DOMAIN-SUFFIX,parisianmacao.com
 DOMAIN-SUFFIX,posb.com.sg
 DOMAIN-SUFFIX,propertyguru.com.sg
@@ -88,8 +61,6 @@ DOMAIN-SUFFIX,sandsmacao.com
 DOMAIN-SUFFIX,sandsresortsmacao.com
 DOMAIN-SUFFIX,sandsrewards.com
 DOMAIN-SUFFIX,sbstransit.com.sg
-DOMAIN-SUFFIX,segmentfault.com
-DOMAIN-SUFFIX,sensemartgo.com
 DOMAIN-SUFFIX,sentosa.com.sg
 DOMAIN-SUFFIX,sgix.sg
 DOMAIN-SUFFIX,sgnic.sg
@@ -103,29 +74,23 @@ DOMAIN-SUFFIX,singtel.com
 DOMAIN-SUFFIX,sistic.com.sg
 DOMAIN-SUFFIX,smrt.com.sg
 DOMAIN-SUFFIX,smu.edu.sg
-DOMAIN-SUFFIX,souche.com
 DOMAIN-SUFFIX,spgroup.com.sg
 DOMAIN-SUFFIX,sphdigital.com.sg
 DOMAIN-SUFFIX,starhub.com
 DOMAIN-SUFFIX,straitstimes.com
 DOMAIN-SUFFIX,streetdirectory.com
 DOMAIN-SUFFIX,sutd.edu.sg
-DOMAIN-SUFFIX,szfw.org
 DOMAIN-SUFFIX,tailg.com
 DOMAIN-SUFFIX,tencentcloud.com
 DOMAIN-SUFFIX,theplazamacao.com
+DOMAIN-SUFFIX,tibetology.ac.cn
 DOMAIN-SUFFIX,tibetpermit.com
 DOMAIN-SUFFIX,tibettour.com
-DOMAIN-SUFFIX,tieyou.com
 DOMAIN-SUFFIX,todayonline.com
 DOMAIN-SUFFIX,trip.com
 DOMAIN-SUFFIX,uob.com.sg
-DOMAIN-SUFFIX,uzai.com
 DOMAIN-SUFFIX,visitsingapore.com
 DOMAIN-SUFFIX,vivoglobal.com
 DOMAIN-SUFFIX,wingontravel.com
-DOMAIN-SUFFIX,wse.org
 DOMAIN-SUFFIX,xiecheng.com
 DOMAIN-SUFFIX,zaobao.com.sg
-DOMAIN-SUFFIX,zxxk.com
-DOMAIN-SUFFIX,zz123.com

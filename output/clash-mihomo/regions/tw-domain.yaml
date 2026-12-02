@@ -1,7 +1,7 @@
 # RuleNova — Taiwan
 # Variant: domain
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 payload:
   - 100.com.tw
   - 104.com.tw
@@ -193,6 +193,7 @@ payload:
   - udn.com.tw
   - udngroup.com
   - udngroup.com.tw
+  - wakool.net
   - walkerland.com.tw
   - watsons.com.tw
   - yahoo.com.tw

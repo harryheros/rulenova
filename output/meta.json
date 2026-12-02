@@ -2,7 +2,7 @@
   "schema_version": "2.1",
   "project": "rulenova",
   "version": "2.3.0",
-  "generated_at": "2026-11-23T17:42:35Z",
+  "generated_at": "2026-12-02T15:23:36Z",
   "policy_names": {
     "china": "China",
     "global": "Global",
@@ -25,17 +25,17 @@
   ],
   "regions": {
     "CN": {
-      "domains": 3153,
-      "cidrs": 5607,
-      "cidrs6": 2038
+      "domains": 3189,
+      "cidrs": 5525,
+      "cidrs6": 2037
     },
     "HK": {
-      "domains": 166,
-      "cidrs": 2580,
-      "cidrs6": 924
+      "domains": 191,
+      "cidrs": 2752,
+      "cidrs6": 925
     },
     "TW": {
-      "domains": 204,
+      "domains": 205,
       "cidrs": 764,
       "cidrs6": 319
     },
@@ -45,24 +45,24 @@
       "cidrs6": 11
     },
     "JP": {
-      "domains": 277,
-      "cidrs": 3239,
+      "domains": 279,
+      "cidrs": 3269,
       "cidrs6": 669
     },
     "KR": {
-      "domains": 832,
-      "cidrs": 1053,
-      "cidrs6": 142
+      "domains": 886,
+      "cidrs": 1092,
+      "cidrs6": 141
     },
     "SG": {
-      "domains": 124,
-      "cidrs": 1666,
-      "cidrs6": 484
+      "domains": 89,
+      "cidrs": 1833,
+      "cidrs6": 485
     },
     "GLOBAL": {
-      "domains": 1661,
-      "cidrs": 9333,
-      "cidrs6": 2549
+      "domains": 1708,
+      "cidrs": 9741,
+      "cidrs6": 2550
     }
   },
   "global_regions": [

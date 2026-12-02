@@ -1,7 +1,7 @@
 # RuleNova — Taiwan
 # Variant  : combined
 # Format   : Surge RULE-SET
-# Generated: 2026-11-23T17:42:35Z
+# Generated: 2026-12-02T15:23:36Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -195,6 +195,7 @@ DOMAIN-SUFFIX,udn.com
 DOMAIN-SUFFIX,udn.com.tw
 DOMAIN-SUFFIX,udngroup.com
 DOMAIN-SUFFIX,udngroup.com.tw
+DOMAIN-SUFFIX,wakool.net
 DOMAIN-SUFFIX,walkerland.com.tw
 DOMAIN-SUFFIX,watsons.com.tw
 DOMAIN-SUFFIX,yahoo.com.tw

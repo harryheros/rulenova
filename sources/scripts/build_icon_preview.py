@@ -15,7 +15,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 ICONS = ROOT / "icons"
-CELL, GAP, COLS = 96, 16, 8
+CELL, GAP, COLS = 96, 16, 12
 
 
 def build(style: str) -> Path:

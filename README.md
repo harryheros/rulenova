@@ -123,10 +123,10 @@ filter_remote=https://raw.githubusercontent.com/harryheros/rulenova/main/output/
 
 ## Extras
 
-- **Icons**: 16 original policy-group icons in solid and transparent styles — [`icons/`](icons/README.md).
+- **Icons**: 69 original policy-group icons in an iridescent crystal style, on a tile or transparent — [`icons/`](icons/README.md).
 - **Quantumult X tools**: GeoCheck (node location check) and RuleNova Parser (rule and module conversion) — [`extras/`](extras/README.md).
 
-<img src="icons/preview-solid.png" alt="RuleNova icons" width="440">
+<img src="icons/preview-solid.png" alt="RuleNova icons" width="600">
 
 ## Updates and data
 

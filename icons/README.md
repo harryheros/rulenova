@@ -1,8 +1,8 @@
 # RuleNova icons
 
-69 original icons in an iridescent crystal style, in two variants, for policy groups and other places where a network client shows a custom icon.
+69 original icons in a glossy style with bold outlines, drawn to stay clear at the small size a client shows them. Two variants, for policy groups and other places where a network client shows a custom icon.
 
-**Solid** — on a rounded blue tile
+**Solid** — on a frosted glass tile; the tile is semi-transparent, so it takes on the colour behind it (light in light mode, dark in dark mode)
 
 ![Solid icons](preview-solid.png)
 
@@ -69,8 +69,8 @@ The icons released with 2.3.0 (`blue-compass`, `amber-sun` and the others) were 
 | <img src="solid/layers.png" width="48" alt="layers solid"> | <img src="transparent/layers.png" width="48" alt="layers transparent"> | `layers` |
 | <img src="solid/lighthouse.png" width="48" alt="lighthouse solid"> | <img src="transparent/lighthouse.png" width="48" alt="lighthouse transparent"> | `lighthouse` |
 | <img src="solid/lightning.png" width="48" alt="lightning solid"> | <img src="transparent/lightning.png" width="48" alt="lightning transparent"> | `lightning` |
+| <img src="solid/lotus-green.png" width="48" alt="lotus-green solid"> | <img src="transparent/lotus-green.png" width="48" alt="lotus-green transparent"> | `lotus-green` |
 | <img src="solid/lotus-pink.png" width="48" alt="lotus-pink solid"> | <img src="transparent/lotus-pink.png" width="48" alt="lotus-pink transparent"> | `lotus-pink` |
-| <img src="solid/lotus-violet.png" width="48" alt="lotus-violet solid"> | <img src="transparent/lotus-violet.png" width="48" alt="lotus-violet transparent"> | `lotus-violet` |
 | <img src="solid/magnifying-glass.png" width="48" alt="magnifying-glass solid"> | <img src="transparent/magnifying-glass.png" width="48" alt="magnifying-glass transparent"> | `magnifying-glass` |
 | <img src="solid/mail.png" width="48" alt="mail solid"> | <img src="transparent/mail.png" width="48" alt="mail transparent"> | `mail` |
 | <img src="solid/map.png" width="48" alt="map solid"> | <img src="transparent/map.png" width="48" alt="map transparent"> | `map` |

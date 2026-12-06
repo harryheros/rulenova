@@ -2,7 +2,7 @@
 
 69 original icons in a glossy style with bold outlines, drawn to stay clear at the small size a client shows them. Two variants, for policy groups and other places where a network client shows a custom icon.
 
-**Solid** — on a frosted glass tile; the tile is semi-transparent, so it takes on the colour behind it (light in light mode, dark in dark mode)
+**Solid** — on a frosted glass tile: a semi-transparent light-blue fill with a grey rim, so the tile shows on both light and dark backgrounds
 
 ![Solid icons](preview-solid.png)
 

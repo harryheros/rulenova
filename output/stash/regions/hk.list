@@ -1,7 +1,7 @@
 # RuleNova — Hong Kong
 # Variant  : combined
 # Format   : Clash/Mihomo/Stash text
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,3dmgame.hk
 DOMAIN-SUFFIX,3hk.hk
 DOMAIN-SUFFIX,57616.com
 DOMAIN-SUFFIX,9ku.com
+DOMAIN-SUFFIX,aalau.org
 DOMAIN-SUFFIX,aastocks.com
 DOMAIN-SUFFIX,academy-shopline.hk
 DOMAIN-SUFFIX,aidlab.hk
@@ -23,17 +24,21 @@ DOMAIN-SUFFIX,asia.ccb.com
 DOMAIN-SUFFIX,aswatson.com
 DOMAIN-SUFFIX,baby-kingdom.com
 DOMAIN-SUFFIX,bastillepost.com
+DOMAIN-SUFFIX,beijingclubhouse.com
 DOMAIN-SUFFIX,bigbigchannel.com.hk
 DOMAIN-SUFFIX,bochk.com
 DOMAIN-SUFFIX,broadwaymacau.com.mo
 DOMAIN-SUFFIX,capdata.com.cn
 DOMAIN-SUFFIX,cathaypacific.com
 DOMAIN-SUFFIX,checi.cn
+DOMAIN-SUFFIX,chinadventuretours.com
 DOMAIN-SUFFIX,chiq.com
+DOMAIN-SUFFIX,citahub.com
 DOMAIN-SUFFIX,citibank.com.hk
 DOMAIN-SUFFIX,cityu.edu.hk
 DOMAIN-SUFFIX,clp.com.hk
 DOMAIN-SUFFIX,cnmp3.com
+DOMAIN-SUFFIX,cpzs.org
 DOMAIN-SUFFIX,crhk.com.hk
 DOMAIN-SUFFIX,csl.com.hk
 DOMAIN-SUFFIX,ctfe.com
@@ -44,6 +49,7 @@ DOMAIN-SUFFIX,cuhkmc.hk
 DOMAIN-SUFFIX,cxexpress.com
 DOMAIN-SUFFIX,dahsing.com
 DOMAIN-SUFFIX,dbs.com.hk
+DOMAIN-SUFFIX,ddzhen-ao.com
 DOMAIN-SUFFIX,dimbuy.com
 DOMAIN-SUFFIX,directel.mo
 DOMAIN-SUFFIX,discuss.com.hk
@@ -52,6 +58,7 @@ DOMAIN-SUFFIX,dps.org.hk
 DOMAIN-SUFFIX,dragonfly.fm
 DOMAIN-SUFFIX,eduhk.hk
 DOMAIN-SUFFIX,eoc.org.hk
+DOMAIN-SUFFIX,erb.org
 DOMAIN-SUFFIX,esurfingcloud.com
 DOMAIN-SUFFIX,fhyx.hk
 DOMAIN-SUFFIX,find853.com
@@ -60,7 +67,9 @@ DOMAIN-SUFFIX,fortress.com.hk
 DOMAIN-SUFFIX,fwd.com.hk
 DOMAIN-SUFFIX,gamersky.hk
 DOMAIN-SUFFIX,gcc.edu.hk
+DOMAIN-SUFFIX,globalnews-union.com
 DOMAIN-SUFFIX,gov.hk
+DOMAIN-SUFFIX,gratia.edu.hk
 DOMAIN-SUFFIX,ha.org.hk
 DOMAIN-SUFFIX,hangseng.com
 DOMAIN-SUFFIX,headlinefinance.hk
@@ -75,6 +84,7 @@ DOMAIN-SUFFIX,hkbn.net
 DOMAIN-SUFFIX,hkbu.edu.hk
 DOMAIN-SUFFIX,hkcd.com
 DOMAIN-SUFFIX,hkcd.com.hk
+DOMAIN-SUFFIX,hkcna.hk
 DOMAIN-SUFFIX,hkcsl-5g.com
 DOMAIN-SUFFIX,hkcsl.com
 DOMAIN-SUFFIX,hkct.edu.hk
@@ -95,6 +105,7 @@ DOMAIN-SUFFIX,hkolympic.org
 DOMAIN-SUFFIX,hksh-hospital.com
 DOMAIN-SUFFIX,hkstp.org
 DOMAIN-SUFFIX,hksyu.edu
+DOMAIN-SUFFIX,hkt.ai
 DOMAIN-SUFFIX,hkt.com
 DOMAIN-SUFFIX,hktv.com.hk
 DOMAIN-SUFFIX,hktvmall.com
@@ -103,19 +114,22 @@ DOMAIN-SUFFIX,hongkongairlines.com
 DOMAIN-SUFFIX,hongkongdaily.net
 DOMAIN-SUFFIX,hongkongpost.hk
 DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hunchunnet.com
 DOMAIN-SUFFIX,huoche.net
 DOMAIN-SUFFIX,hxblzt.com
+DOMAIN-SUFFIX,icac.hk
 DOMAIN-SUFFIX,icac.org.hk
 DOMAIN-SUFFIX,jardines.com
 DOMAIN-SUFFIX,jd.hk
 DOMAIN-SUFFIX,jdonline.com.hk
 DOMAIN-SUFFIX,jiankang.com
-DOMAIN-SUFFIX,jiazhao.com
 DOMAIN-SUFFIX,job853.com
 DOMAIN-SUFFIX,jobsdb.com
+DOMAIN-SUFFIX,jun2020.com
 DOMAIN-SUFFIX,jytsdkj.com
 DOMAIN-SUFFIX,kboxgame.com
 DOMAIN-SUFFIX,klook.com
+DOMAIN-SUFFIX,kongziyjy.org
 DOMAIN-SUFFIX,kuai8.com
 DOMAIN-SUFFIX,kudostat.com
 DOMAIN-SUFFIX,liangdiansiwang.com
@@ -125,7 +139,6 @@ DOMAIN-SUFFIX,longzhu.com
 DOMAIN-SUFFIX,ltldgroup.com
 DOMAIN-SUFFIX,mclcinema.com
 DOMAIN-SUFFIX,mingpao.com
-DOMAIN-SUFFIX,missfresh.net
 DOMAIN-SUFFIX,moomoo.com
 DOMAIN-SUFFIX,mtr.com.hk
 DOMAIN-SUFFIX,mz6.net
@@ -137,6 +150,7 @@ DOMAIN-SUFFIX,ngacn.cc
 DOMAIN-SUFFIX,nowtv.now.com
 DOMAIN-SUFFIX,oceanpark.com.hk
 DOMAIN-SUFFIX,octopus.com.hk
+DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,on.cc
 DOMAIN-SUFFIX,onnoon.com
 DOMAIN-SUFFIX,openatom.org
@@ -144,16 +158,16 @@ DOMAIN-SUFFIX,openrice.com
 DOMAIN-SUFFIX,paopaoche.net
 DOMAIN-SUFFIX,pccw.com
 DOMAIN-SUFFIX,polyu.edu.hk
-DOMAIN-SUFFIX,qbaobei.com
+DOMAIN-SUFFIX,qianggen.com
 DOMAIN-SUFFIX,qiuyi.cn
 DOMAIN-SUFFIX,rthk.hk
-DOMAIN-SUFFIX,sandingtv.com
 DOMAIN-SUFFIX,sc.com
 DOMAIN-SUFFIX,scmp.com
 DOMAIN-SUFFIX,sfc.hk
 DOMAIN-SUFFIX,sfu.edu.hk
 DOMAIN-SUFFIX,singtao.com
 DOMAIN-SUFFIX,smartone.com
+DOMAIN-SUFFIX,snowbeer.cn
 DOMAIN-SUFFIX,snsnb.com
 DOMAIN-SUFFIX,starworldmacau.com
 DOMAIN-SUFFIX,staticfile.org
@@ -163,6 +177,7 @@ DOMAIN-SUFFIX,stpaul.org.hk
 DOMAIN-SUFFIX,szfw.org
 DOMAIN-SUFFIX,takungpao.com
 DOMAIN-SUFFIX,theclub.com.hk
+DOMAIN-SUFFIX,theplace.shop
 DOMAIN-SUFFIX,three.com.hk
 DOMAIN-SUFFIX,tmall.hk
 DOMAIN-SUFFIX,tom.com
@@ -170,6 +185,7 @@ DOMAIN-SUFFIX,tungwah.org.hk
 DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,twc.edu.hk
 DOMAIN-SUFFIX,ucloud-global.com
+DOMAIN-SUFFIX,udomain.com
 DOMAIN-SUFFIX,uowchk.edu.hk
 DOMAIN-SUFFIX,ust.hk
 DOMAIN-SUFFIX,uwants.com
@@ -185,16 +201,15 @@ DOMAIN-SUFFIX,winbaicai.com
 DOMAIN-SUFFIX,winglungbank.com
 DOMAIN-SUFFIX,wse.org
 DOMAIN-SUFFIX,xiaohei.com
-DOMAIN-SUFFIX,xpcha.com
 DOMAIN-SUFFIX,xsjk.net
 DOMAIN-SUFFIX,xtep.com.hk
 DOMAIN-SUFFIX,yadvertising.com.hk
 DOMAIN-SUFFIX,yahoo.com.hk
 DOMAIN-SUFFIX,yata.hk
 DOMAIN-SUFFIX,yesstyle.com
-DOMAIN-SUFFIX,ys137.com
 DOMAIN-SUFFIX,za.group
 DOMAIN-SUFFIX,zatech.com
+DOMAIN-SUFFIX,zjsenyu.com
 DOMAIN-SUFFIX,zz123.com
 IP-CIDR,1.36.0.0/16,no-resolve
 IP-CIDR,1.64.0.0/15,no-resolve
@@ -532,6 +547,7 @@ IP-CIDR,103.164.224.0/23,no-resolve
 IP-CIDR,103.164.62.0/23,no-resolve
 IP-CIDR,103.165.112.0/23,no-resolve
 IP-CIDR,103.165.16.0/23,no-resolve
+IP-CIDR,103.165.54.0/23,no-resolve
 IP-CIDR,103.165.80.0/23,no-resolve
 IP-CIDR,103.166.126.0/23,no-resolve
 IP-CIDR,103.166.128.0/23,no-resolve
@@ -825,8 +841,7 @@ IP-CIDR,103.236.216.0/22,no-resolve
 IP-CIDR,103.236.224.0/23,no-resolve
 IP-CIDR,103.237.128.0/22,no-resolve
 IP-CIDR,103.237.72.0/22,no-resolve
-IP-CIDR,103.238.129.0/24,no-resolve
-IP-CIDR,103.238.130.0/23,no-resolve
+IP-CIDR,103.238.128.0/22,no-resolve
 IP-CIDR,103.238.224.0/22,no-resolve
 IP-CIDR,103.239.100.0/22,no-resolve
 IP-CIDR,103.239.148.0/23,no-resolve
@@ -1295,7 +1310,6 @@ IP-CIDR,115.178.0.0/20,no-resolve
 IP-CIDR,115.178.26.0/23,no-resolve
 IP-CIDR,115.42.60.0/22,no-resolve
 IP-CIDR,116.193.152.0/22,no-resolve
-IP-CIDR,116.193.159.0/24,no-resolve
 IP-CIDR,116.193.164.0/22,no-resolve
 IP-CIDR,116.193.168.0/22,no-resolve
 IP-CIDR,116.197.176.0/20,no-resolve
@@ -1486,6 +1500,8 @@ IP-CIDR,14.192.8.0/22,no-resolve
 IP-CIDR,14.198.0.0/15,no-resolve
 IP-CIDR,140.82.192.0/20,no-resolve
 IP-CIDR,141.193.152.0/21,no-resolve
+IP-CIDR,141.229.208.0/23,no-resolve
+IP-CIDR,141.229.218.0/23,no-resolve
 IP-CIDR,141.229.28.0/23,no-resolve
 IP-CIDR,141.229.42.0/23,no-resolve
 IP-CIDR,141.229.98.0/23,no-resolve
@@ -1687,6 +1703,7 @@ IP-CIDR,180.235.132.0/22,no-resolve
 IP-CIDR,180.235.136.0/22,no-resolve
 IP-CIDR,180.87.192.0/18,no-resolve
 IP-CIDR,180.92.180.0/22,no-resolve
+IP-CIDR,181.232.0.0/18,no-resolve
 IP-CIDR,182.152.0.0/15,no-resolve
 IP-CIDR,182.16.0.0/17,no-resolve
 IP-CIDR,182.160.0.0/20,no-resolve
@@ -1766,7 +1783,6 @@ IP-CIDR,191.223.240.0/20,no-resolve
 IP-CIDR,191.223.32.0/20,no-resolve
 IP-CIDR,191.223.96.0/19,no-resolve
 IP-CIDR,192.0.2.248/29,no-resolve
-IP-CIDR,192.135.99.0/24,no-resolve
 IP-CIDR,192.152.144.0/24,no-resolve
 IP-CIDR,192.156.144.0/24,no-resolve
 IP-CIDR,192.156.220.0/24,no-resolve
@@ -1776,7 +1792,6 @@ IP-CIDR,192.203.184.0/23,no-resolve
 IP-CIDR,192.207.91.0/24,no-resolve
 IP-CIDR,192.245.196.0/24,no-resolve
 IP-CIDR,192.245.208.0/24,no-resolve
-IP-CIDR,192.75.137.0/24,no-resolve
 IP-CIDR,192.94.174.0/24,no-resolve
 IP-CIDR,193.47.63.0/24,no-resolve
 IP-CIDR,194.26.72.0/22,no-resolve
@@ -1948,7 +1963,6 @@ IP-CIDR,202.45.176.0/20,no-resolve
 IP-CIDR,202.45.192.0/18,no-resolve
 IP-CIDR,202.45.32.0/19,no-resolve
 IP-CIDR,202.45.64.0/19,no-resolve
-IP-CIDR,202.46.132.0/23,no-resolve
 IP-CIDR,202.47.134.0/23,no-resolve
 IP-CIDR,202.47.193.0/24,no-resolve
 IP-CIDR,202.47.194.0/24,no-resolve
@@ -2480,6 +2494,7 @@ IP-CIDR,43.103.0.0/16,no-resolve
 IP-CIDR,43.104.0.0/15,no-resolve
 IP-CIDR,43.117.0.0/18,no-resolve
 IP-CIDR,43.117.128.0/18,no-resolve
+IP-CIDR,43.127.64.0/18,no-resolve
 IP-CIDR,43.128.0.0/20,no-resolve
 IP-CIDR,43.128.18.0/23,no-resolve
 IP-CIDR,43.128.20.0/22,no-resolve
@@ -3456,6 +3471,9 @@ IP-CIDR6,2402:6fe0::/32,no-resolve
 IP-CIDR6,2402:7840::/32,no-resolve
 IP-CIDR6,2402:8360::/32,no-resolve
 IP-CIDR6,2402:8560::/32,no-resolve
+IP-CIDR6,2402:8720::/32,no-resolve
+IP-CIDR6,2402:88e0::/32,no-resolve
+IP-CIDR6,2402:89a0::/32,no-resolve
 IP-CIDR6,2402:8a40::/32,no-resolve
 IP-CIDR6,2402:90c0::/32,no-resolve
 IP-CIDR6,2402:9880::/32,no-resolve
@@ -3654,6 +3672,7 @@ IP-CIDR6,2407:3c40::/32,no-resolve
 IP-CIDR6,2407:3d80::/32,no-resolve
 IP-CIDR6,2407:3fc0::/32,no-resolve
 IP-CIDR6,2407:4340::/32,no-resolve
+IP-CIDR6,2407:46c0::/32,no-resolve
 IP-CIDR6,2407:4e40::/32,no-resolve
 IP-CIDR6,2407:6480::/32,no-resolve
 IP-CIDR6,2407:6880::/32,no-resolve
@@ -3675,6 +3694,7 @@ IP-CIDR6,2407:e100::/32,no-resolve
 IP-CIDR6,2407:e300::/31,no-resolve
 IP-CIDR6,2407:ea00::/32,no-resolve
 IP-CIDR6,2407:fa00::/32,no-resolve
+IP-CIDR6,2602:f24e::/40,no-resolve
 IP-CIDR6,2602:f5f1::/40,no-resolve
 IP-CIDR6,2a01:9c0::/29,no-resolve
 IP-CIDR6,2a01:4240::/29,no-resolve
@@ -3698,6 +3718,7 @@ IP-CIDR6,2a0b:1180::/29,no-resolve
 IP-CIDR6,2a0b:1f00::/29,no-resolve
 IP-CIDR6,2a0b:65c0::/29,no-resolve
 IP-CIDR6,2a0b:9900::/29,no-resolve
+IP-CIDR6,2a0b:cd40::/29,no-resolve
 IP-CIDR6,2a0b:d500::/29,no-resolve
 IP-CIDR6,2a0c:640::/29,no-resolve
 IP-CIDR6,2a0c:9380::/29,no-resolve

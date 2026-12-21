@@ -2,7 +2,7 @@
 # Variant  : domain
 # Format   : Loon
 # Policy   : TW
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,acer.com,TW
 DOMAIN-SUFFIX,addcn.com,TW
 DOMAIN-SUFFIX,addcn.com.tw,TW
 DOMAIN-SUFFIX,afasale.tw,TW
+DOMAIN-SUFFIX,ali-nsa.net,TW
 DOMAIN-SUFFIX,aptg.com.tw,TW
 DOMAIN-SUFFIX,asus.com,TW
 DOMAIN-SUFFIX,attnt.org.tw,TW
@@ -94,6 +95,7 @@ DOMAIN-SUFFIX,kbro.com.tw,TW
 DOMAIN-SUFFIX,kerrytj.com,TW
 DOMAIN-SUFFIX,kgi.com,TW
 DOMAIN-SUFFIX,kingbus.com.tw,TW
+DOMAIN-SUFFIX,kinmen.org.tw,TW
 DOMAIN-SUFFIX,kkbox.com,TW
 DOMAIN-SUFFIX,kkday.com,TW
 DOMAIN-SUFFIX,kktix.com,TW
@@ -131,18 +133,17 @@ DOMAIN-SUFFIX,phishingcheck.tw,TW
 DOMAIN-SUFFIX,phototaiwan.com,TW
 DOMAIN-SUFFIX,piapp.com.tw,TW
 DOMAIN-SUFFIX,pixnet.net,TW
-DOMAIN-SUFFIX,ppt.cc,TW
 DOMAIN-SUFFIX,pts.org.tw,TW
 DOMAIN-SUFFIX,ptt.cc,TW
 DOMAIN-SUFFIX,ptt2.cc,TW
 DOMAIN-SUFFIX,quanta.com.tw,TW
 DOMAIN-SUFFIX,rakuya.com.tw,TW
 DOMAIN-SUFFIX,richart.tw,TW
-DOMAIN-SUFFIX,rimg.com.tw,TW
 DOMAIN-SUFFIX,rocsf.org.tw,TW
 DOMAIN-SUFFIX,rti.org.tw,TW
 DOMAIN-SUFFIX,ruten.com.tw,TW
 DOMAIN-SUFFIX,scsb.com.tw,TW
+DOMAIN-SUFFIX,scupio.com,TW
 DOMAIN-SUFFIX,setn.com,TW
 DOMAIN-SUFFIX,shopee.tw,TW
 DOMAIN-SUFFIX,sinopac.com,TW
@@ -169,6 +170,7 @@ DOMAIN-SUFFIX,tcb-bank.com.tw,TW
 DOMAIN-SUFFIX,teema.org.tw,TW
 DOMAIN-SUFFIX,thsrc.com.tw,TW
 DOMAIN-SUFFIX,tkec.com.tw,TW
+DOMAIN-SUFFIX,tm-safety.info,TW
 DOMAIN-SUFFIX,tmrt.com.tw,TW
 DOMAIN-SUFFIX,tpipas.org.tw,TW
 DOMAIN-SUFFIX,trust.org.tw,TW

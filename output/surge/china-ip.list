@@ -1,7 +1,7 @@
 # RuleNova — China Mainland
 # Variant  : ip
 # Format   : Surge RULE-SET
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -850,7 +850,6 @@ IP-CIDR,103.205.108.0/22,no-resolve
 IP-CIDR,103.205.116.0/22,no-resolve
 IP-CIDR,103.205.120.0/22,no-resolve
 IP-CIDR,103.205.136.0/22,no-resolve
-IP-CIDR,103.205.162.0/24,no-resolve
 IP-CIDR,103.205.188.0/22,no-resolve
 IP-CIDR,103.205.192.0/21,no-resolve
 IP-CIDR,103.205.200.0/22,no-resolve
@@ -2686,7 +2685,6 @@ IP-CIDR,138.252.118.0/23,no-resolve
 IP-CIDR,138.252.162.0/23,no-resolve
 IP-CIDR,138.252.72.0/23,no-resolve
 IP-CIDR,138.252.78.0/23,no-resolve
-IP-CIDR,138.252.96.0/23,no-resolve
 IP-CIDR,139.129.0.0/16,no-resolve
 IP-CIDR,139.148.0.0/16,no-resolve
 IP-CIDR,139.155.0.0/16,no-resolve
@@ -5559,7 +5557,6 @@ IP-CIDR6,2001:df0:423::/48,no-resolve
 IP-CIDR6,2001:df0:9c0::/48,no-resolve
 IP-CIDR6,2001:df0:1bc0::/48,no-resolve
 IP-CIDR6,2001:df0:25c0::/48,no-resolve
-IP-CIDR6,2001:df0:2e00::/48,no-resolve
 IP-CIDR6,2001:df0:2e80::/48,no-resolve
 IP-CIDR6,2001:df0:59c0::/48,no-resolve
 IP-CIDR6,2001:df0:85c0::/48,no-resolve
@@ -5618,6 +5615,7 @@ IP-CIDR6,2001:df7:1480::/48,no-resolve
 IP-CIDR6,2001:df7:6600::/48,no-resolve
 IP-CIDR6,2001:df7:d940::/48,no-resolve
 IP-CIDR6,2001:df7:e580::/48,no-resolve
+IP-CIDR6,2001:df7:fd40::/48,no-resolve
 IP-CIDR6,2001:e08::/32,no-resolve
 IP-CIDR6,2001:e18::/32,no-resolve
 IP-CIDR6,2001:e80::/32,no-resolve
@@ -5656,7 +5654,6 @@ IP-CIDR6,2400:3140::/32,no-resolve
 IP-CIDR6,2400:3160::/32,no-resolve
 IP-CIDR6,2400:31c0::/32,no-resolve
 IP-CIDR6,2400:3200::/32,no-resolve
-IP-CIDR6,2400:3280::/32,no-resolve
 IP-CIDR6,2400:32c0::/32,no-resolve
 IP-CIDR6,2400:3340::/32,no-resolve
 IP-CIDR6,2400:33c0::/32,no-resolve
@@ -6071,7 +6068,6 @@ IP-CIDR6,2401:9e40::/32,no-resolve
 IP-CIDR6,2401:9f80::/32,no-resolve
 IP-CIDR6,2401:9fa0::/32,no-resolve
 IP-CIDR6,2401:a140::/32,no-resolve
-IP-CIDR6,2401:a180::/32,no-resolve
 IP-CIDR6,2401:a2e0::/32,no-resolve
 IP-CIDR6,2401:a340::/32,no-resolve
 IP-CIDR6,2401:a3a0::/32,no-resolve
@@ -6236,7 +6232,6 @@ IP-CIDR6,2402:32e0::/32,no-resolve
 IP-CIDR6,2402:3320::/32,no-resolve
 IP-CIDR6,2402:33a0::/32,no-resolve
 IP-CIDR6,2402:33c0::/32,no-resolve
-IP-CIDR6,2402:33e0::/32,no-resolve
 IP-CIDR6,2402:34e0::/32,no-resolve
 IP-CIDR6,2402:36e0::/32,no-resolve
 IP-CIDR6,2402:39c0::/32,no-resolve
@@ -6332,6 +6327,7 @@ IP-CIDR6,2402:8300::/32,no-resolve
 IP-CIDR6,2402:8380::/32,no-resolve
 IP-CIDR6,2402:8420::/32,no-resolve
 IP-CIDR6,2402:85c0::/32,no-resolve
+IP-CIDR6,2402:8660::/32,no-resolve
 IP-CIDR6,2402:8800::/32,no-resolve
 IP-CIDR6,2402:8840::/32,no-resolve
 IP-CIDR6,2402:8900::/32,no-resolve

@@ -1,7 +1,7 @@
 # RuleNova — Taiwan
 # Variant: domain
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 payload:
   - 100.com.tw
   - 104.com.tw
@@ -21,6 +21,7 @@ payload:
   - addcn.com
   - addcn.com.tw
   - afasale.tw
+  - ali-nsa.net
   - aptg.com.tw
   - asus.com
   - attnt.org.tw
@@ -91,6 +92,7 @@ payload:
   - kerrytj.com
   - kgi.com
   - kingbus.com.tw
+  - kinmen.org.tw
   - kkbox.com
   - kkday.com
   - kktix.com
@@ -128,18 +130,17 @@ payload:
   - phototaiwan.com
   - piapp.com.tw
   - pixnet.net
-  - ppt.cc
   - pts.org.tw
   - ptt.cc
   - ptt2.cc
   - quanta.com.tw
   - rakuya.com.tw
   - richart.tw
-  - rimg.com.tw
   - rocsf.org.tw
   - rti.org.tw
   - ruten.com.tw
   - scsb.com.tw
+  - scupio.com
   - setn.com
   - shopee.tw
   - sinopac.com
@@ -166,6 +167,7 @@ payload:
   - teema.org.tw
   - thsrc.com.tw
   - tkec.com.tw
+  - tm-safety.info
   - tmrt.com.tw
   - tpipas.org.tw
   - trust.org.tw

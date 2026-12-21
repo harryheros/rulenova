@@ -2,7 +2,7 @@
 # Variant  : ip
 # Format   : Loon
 # Policy   : SG
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -30,6 +30,7 @@ IP-CIDR,101.46.0.0/20,SG,no-resolve
 IP-CIDR,101.46.216.0/21,SG,no-resolve
 IP-CIDR,101.46.228.0/22,SG,no-resolve
 IP-CIDR,101.46.240.0/22,SG,no-resolve
+IP-CIDR,101.46.252.0/24,SG,no-resolve
 IP-CIDR,101.46.96.0/19,SG,no-resolve
 IP-CIDR,101.47.0.0/16,SG,no-resolve
 IP-CIDR,101.78.64.0/18,SG,no-resolve
@@ -41,6 +42,7 @@ IP-CIDR,103.1.84.0/22,SG,no-resolve
 IP-CIDR,103.10.100.0/22,SG,no-resolve
 IP-CIDR,103.10.220.0/23,SG,no-resolve
 IP-CIDR,103.101.238.0/24,SG,no-resolve
+IP-CIDR,103.102.218.0/23,SG,no-resolve
 IP-CIDR,103.102.235.0/24,SG,no-resolve
 IP-CIDR,103.103.152.0/22,SG,no-resolve
 IP-CIDR,103.103.60.0/22,SG,no-resolve
@@ -267,7 +269,6 @@ IP-CIDR,103.214.252.0/22,SG,no-resolve
 IP-CIDR,103.215.230.0/23,SG,no-resolve
 IP-CIDR,103.216.162.0/23,SG,no-resolve
 IP-CIDR,103.216.84.0/23,SG,no-resolve
-IP-CIDR,103.218.24.0/22,SG,no-resolve
 IP-CIDR,103.22.168.0/22,SG,no-resolve
 IP-CIDR,103.221.240.0/22,SG,no-resolve
 IP-CIDR,103.222.238.0/24,SG,no-resolve
@@ -721,6 +722,8 @@ IP-CIDR,14.137.168.0/24,SG,no-resolve
 IP-CIDR,14.137.184.0/22,SG,no-resolve
 IP-CIDR,14.137.188.0/23,SG,no-resolve
 IP-CIDR,14.137.32.0/19,SG,no-resolve
+IP-CIDR,141.229.122.0/23,SG,no-resolve
+IP-CIDR,141.229.222.0/23,SG,no-resolve
 IP-CIDR,141.229.80.0/23,SG,no-resolve
 IP-CIDR,142.70.0.0/16,SG,no-resolve
 IP-CIDR,142.79.192.0/19,SG,no-resolve
@@ -961,6 +964,7 @@ IP-CIDR,187.42.128.0/18,SG,no-resolve
 IP-CIDR,188.239.0.0/18,SG,no-resolve
 IP-CIDR,190.92.192.0/19,SG,no-resolve
 IP-CIDR,191.43.0.0/16,SG,no-resolve
+IP-CIDR,192.104.252.0/24,SG,no-resolve
 IP-CIDR,192.122.131.0/24,SG,no-resolve
 IP-CIDR,192.122.132.0/22,SG,no-resolve
 IP-CIDR,192.122.136.0/22,SG,no-resolve
@@ -1551,7 +1555,7 @@ IP-CIDR,43.102.192.0/19,SG,no-resolve
 IP-CIDR,43.102.32.0/19,SG,no-resolve
 IP-CIDR,43.106.0.0/15,SG,no-resolve
 IP-CIDR,43.109.0.0/16,SG,no-resolve
-IP-CIDR,43.115.0.0/16,SG,no-resolve
+IP-CIDR,43.115.128.0/17,SG,no-resolve
 IP-CIDR,43.116.128.0/19,SG,no-resolve
 IP-CIDR,43.116.160.0/20,SG,no-resolve
 IP-CIDR,43.116.184.0/21,SG,no-resolve
@@ -1563,7 +1567,9 @@ IP-CIDR,43.119.0.0/16,SG,no-resolve
 IP-CIDR,43.122.0.0/16,SG,no-resolve
 IP-CIDR,43.123.192.0/18,SG,no-resolve
 IP-CIDR,43.125.0.0/16,SG,no-resolve
-IP-CIDR,43.126.0.0/15,SG,no-resolve
+IP-CIDR,43.126.128.0/17,SG,no-resolve
+IP-CIDR,43.127.0.0/18,SG,no-resolve
+IP-CIDR,43.127.192.0/18,SG,no-resolve
 IP-CIDR,43.128.16.0/23,SG,no-resolve
 IP-CIDR,43.128.160.0/19,SG,no-resolve
 IP-CIDR,43.128.64.0/18,SG,no-resolve
@@ -1693,7 +1699,6 @@ IP-CIDR,45.127.116.0/22,SG,no-resolve
 IP-CIDR,45.127.168.0/22,SG,no-resolve
 IP-CIDR,45.127.32.0/22,SG,no-resolve
 IP-CIDR,45.129.228.0/22,SG,no-resolve
-IP-CIDR,45.249.100.0/22,SG,no-resolve
 IP-CIDR,45.250.161.0/24,SG,no-resolve
 IP-CIDR,45.250.162.0/23,SG,no-resolve
 IP-CIDR,45.254.36.0/22,SG,no-resolve
@@ -1715,6 +1720,7 @@ IP-CIDR,47.79.192.0/18,SG,no-resolve
 IP-CIDR,47.79.48.0/20,SG,no-resolve
 IP-CIDR,47.79.96.0/19,SG,no-resolve
 IP-CIDR,47.82.0.0/18,SG,no-resolve
+IP-CIDR,47.82.128.0/17,SG,no-resolve
 IP-CIDR,47.84.0.0/16,SG,no-resolve
 IP-CIDR,47.87.196.0/22,SG,no-resolve
 IP-CIDR,47.88.128.0/17,SG,no-resolve
@@ -2019,6 +2025,8 @@ IP-CIDR6,2001:df7:a400::/47,SG,no-resolve
 IP-CIDR6,2001:df7:b800::/48,SG,no-resolve
 IP-CIDR6,2001:df7:c000::/46,SG,no-resolve
 IP-CIDR6,2001:df7:eac0::/48,SG,no-resolve
+IP-CIDR6,2001:df7:f3c0::/48,SG,no-resolve
+IP-CIDR6,2001:df7:f8c0::/48,SG,no-resolve
 IP-CIDR6,2001:fc0::/32,SG,no-resolve
 IP-CIDR6,2001:9400::/40,SG,no-resolve
 IP-CIDR6,2400:1100::/32,SG,no-resolve
@@ -2138,7 +2146,6 @@ IP-CIDR6,2402:7480::/31,SG,no-resolve
 IP-CIDR6,2402:7880::/32,SG,no-resolve
 IP-CIDR6,2402:7a60::/32,SG,no-resolve
 IP-CIDR6,2402:7b00::/32,SG,no-resolve
-IP-CIDR6,2402:7d40::/32,SG,no-resolve
 IP-CIDR6,2402:83e0::/32,SG,no-resolve
 IP-CIDR6,2402:8d00::/30,SG,no-resolve
 IP-CIDR6,2402:8f00::/32,SG,no-resolve

@@ -1,7 +1,7 @@
 # RuleNova — Japan
 # Variant  : domain
 # Format   : Surge RULE-SET
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -12,8 +12,8 @@ DOMAIN-SUFFIX,airregi.jp
 DOMAIN-SUFFIX,amazon.co.jp
 DOMAIN-SUFFIX,ameba.jp
 DOMAIN-SUFFIX,ana.co.jp
-DOMAIN-SUFFIX,anadf.com
 DOMAIN-SUFFIX,anime-manga.jp
+DOMAIN-SUFFIX,aobagakuen.or.jp
 DOMAIN-SUFFIX,asahi.com
 DOMAIN-SUFFIX,asahishimbun-saiyou.com
 DOMAIN-SUFFIX,au.com
@@ -54,14 +54,15 @@ DOMAIN-SUFFIX,e-gov.go.jp
 DOMAIN-SUFFIX,e-ninbai.jp
 DOMAIN-SUFFIX,env.go.jp
 DOMAIN-SUFFIX,eposcard.co.jp
+DOMAIN-SUFFIX,eurokn.com
 DOMAIN-SUFFIX,expomikke.jp
 DOMAIN-SUFFIX,ezweb.ne.jp
 DOMAIN-SUFFIX,fastretailing.com
 DOMAIN-SUFFIX,fsa.go.jp
 DOMAIN-SUFFIX,fujitsu.com
 DOMAIN-SUFFIX,geniee.jp
+DOMAIN-SUFFIX,geocities.jp
 DOMAIN-SUFFIX,gjdsc.or.kr
-DOMAIN-SUFFIX,gjsad.or.kr
 DOMAIN-SUFFIX,golf-jalan.net
 DOMAIN-SUFFIX,gov-online.go.jp
 DOMAIN-SUFFIX,gurunavi.com
@@ -224,11 +225,9 @@ DOMAIN-SUFFIX,taisyokustep.co.jp
 DOMAIN-SUFFIX,takashimaya.co.jp
 DOMAIN-SUFFIX,tbs.co.jp
 DOMAIN-SUFFIX,tepco.co.jp
-DOMAIN-SUFFIX,timesbiz.jp
 DOMAIN-SUFFIX,timescar.jp
 DOMAIN-SUFFIX,timesclub.jp
 DOMAIN-SUFFIX,timesmobi.co.jp
-DOMAIN-SUFFIX,timespay.jp
 DOMAIN-SUFFIX,timessupport.co.jp
 DOMAIN-SUFFIX,titech.ac.jp
 DOMAIN-SUFFIX,tohoku.ac.jp
@@ -265,8 +264,10 @@ DOMAIN-SUFFIX,xn--wgv71a119e.jp
 DOMAIN-SUFFIX,xserver.co.jp
 DOMAIN-SUFFIX,xserver.ne.jp
 DOMAIN-SUFFIX,yahoo.co.jp
+DOMAIN-SUFFIX,yahoo.jp
 DOMAIN-SUFFIX,yamada-denki.jp
 DOMAIN-SUFFIX,yc1.co.jp
+DOMAIN-SUFFIX,yj.pn
 DOMAIN-SUFFIX,yjtag.jp
 DOMAIN-SUFFIX,ymobile.jp
 DOMAIN-SUFFIX,ync.ne.jp

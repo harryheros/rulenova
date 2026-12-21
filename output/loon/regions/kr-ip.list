@@ -2,7 +2,7 @@
 # Variant  : ip
 # Format   : Loon
 # Policy   : KR
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -368,16 +368,7 @@ IP-CIDR,117.58.128.0/20,KR,no-resolve
 IP-CIDR,118.103.192.0/19,KR,no-resolve
 IP-CIDR,118.107.160.0/20,KR,no-resolve
 IP-CIDR,118.127.192.0/18,KR,no-resolve
-IP-CIDR,118.128.0.0/16,KR,no-resolve
-IP-CIDR,118.129.0.0/18,KR,no-resolve
-IP-CIDR,118.129.128.0/17,KR,no-resolve
-IP-CIDR,118.129.64.0/21,KR,no-resolve
-IP-CIDR,118.129.72.0/24,KR,no-resolve
-IP-CIDR,118.129.74.0/23,KR,no-resolve
-IP-CIDR,118.129.76.0/22,KR,no-resolve
-IP-CIDR,118.129.80.0/20,KR,no-resolve
-IP-CIDR,118.129.96.0/19,KR,no-resolve
-IP-CIDR,118.130.0.0/15,KR,no-resolve
+IP-CIDR,118.128.0.0/14,KR,no-resolve
 IP-CIDR,118.139.192.0/18,KR,no-resolve
 IP-CIDR,118.176.0.0/16,KR,no-resolve
 IP-CIDR,118.216.0.0/13,KR,no-resolve
@@ -556,6 +547,7 @@ IP-CIDR,14.32.0.0/11,KR,no-resolve
 IP-CIDR,14.4.0.0/14,KR,no-resolve
 IP-CIDR,14.64.0.0/11,KR,no-resolve
 IP-CIDR,141.223.0.0/16,KR,no-resolve
+IP-CIDR,141.229.198.0/23,KR,no-resolve
 IP-CIDR,141.229.86.0/23,KR,no-resolve
 IP-CIDR,141.229.88.0/23,KR,no-resolve
 IP-CIDR,143.248.0.0/16,KR,no-resolve
@@ -868,18 +860,7 @@ IP-CIDR,211.44.64.0/19,KR,no-resolve
 IP-CIDR,211.44.96.0/22,KR,no-resolve
 IP-CIDR,211.45.0.0/16,KR,no-resolve
 IP-CIDR,211.46.0.0/15,KR,no-resolve
-IP-CIDR,211.48.0.0/13,KR,no-resolve
-IP-CIDR,211.56.0.0/18,KR,no-resolve
-IP-CIDR,211.56.100.0/24,KR,no-resolve
-IP-CIDR,211.56.102.0/23,KR,no-resolve
-IP-CIDR,211.56.104.0/21,KR,no-resolve
-IP-CIDR,211.56.112.0/20,KR,no-resolve
-IP-CIDR,211.56.128.0/17,KR,no-resolve
-IP-CIDR,211.56.64.0/19,KR,no-resolve
-IP-CIDR,211.56.96.0/22,KR,no-resolve
-IP-CIDR,211.57.0.0/16,KR,no-resolve
-IP-CIDR,211.58.0.0/15,KR,no-resolve
-IP-CIDR,211.60.0.0/14,KR,no-resolve
+IP-CIDR,211.48.0.0/12,KR,no-resolve
 IP-CIDR,218.101.128.0/17,KR,no-resolve
 IP-CIDR,218.144.0.0/12,KR,no-resolve
 IP-CIDR,218.209.0.0/16,KR,no-resolve
@@ -1123,6 +1104,7 @@ IP-CIDR6,2001:dc5::/32,KR,no-resolve
 IP-CIDR6,2001:dcc::/32,KR,no-resolve
 IP-CIDR6,2001:dd8:17::/48,KR,no-resolve
 IP-CIDR6,2001:de8:e000::/48,KR,no-resolve
+IP-CIDR6,2001:df0:a60::/48,KR,no-resolve
 IP-CIDR6,2001:df0:32c0::/48,KR,no-resolve
 IP-CIDR6,2001:df0:e540::/48,KR,no-resolve
 IP-CIDR6,2001:df1:6c80::/48,KR,no-resolve

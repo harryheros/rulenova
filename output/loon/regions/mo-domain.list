@@ -2,7 +2,7 @@
 # Variant  : domain
 # Format   : Loon
 # Policy   : MO
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,abm.org.mo,MO
 DOMAIN-SUFFIX,bcm.com.mo,MO
 DOMAIN-SUFFIX,bnu.com.mo,MO
 DOMAIN-SUFFIX,bocmacau.com,MO
+DOMAIN-SUFFIX,camacau.com,MO
 DOMAIN-SUFFIX,ccac.org.mo,MO
 DOMAIN-SUFFIX,cem-macau.com,MO
 DOMAIN-SUFFIX,chengpou.com.mo,MO
@@ -28,6 +29,7 @@ DOMAIN-SUFFIX,gov.mo,MO
 DOMAIN-SUFFIX,icbc.com.mo,MO
 DOMAIN-SUFFIX,iftm.edu.mo,MO
 DOMAIN-SUFFIX,ipm.edu.mo,MO
+DOMAIN-SUFFIX,ipm.mo,MO
 DOMAIN-SUFFIX,macaobbs.com,MO
 DOMAIN-SUFFIX,macaodaily.com,MO
 DOMAIN-SUFFIX,macaonews.org,MO
@@ -46,6 +48,8 @@ DOMAIN-SUFFIX,mfood.mo,MO
 DOMAIN-SUFFIX,mif.com.mo,MO
 DOMAIN-SUFFIX,mlm.com.mo,MO
 DOMAIN-SUFFIX,monic.mo,MO
+DOMAIN-SUFFIX,mpi.edu.mo,MO
+DOMAIN-SUFFIX,mpi.mo,MO
 DOMAIN-SUFFIX,mpu.edu.mo,MO
 DOMAIN-SUFFIX,mtel.mo,MO
 DOMAIN-SUFFIX,must.edu.mo,MO
@@ -62,5 +66,6 @@ DOMAIN-SUFFIX,transmac.com.mo,MO
 DOMAIN-SUFFIX,um.edu.mo,MO
 DOMAIN-SUFFIX,umac.mo,MO
 DOMAIN-SUFFIX,usj.edu.mo,MO
+DOMAIN-SUFFIX,utm.edu.mo,MO
 DOMAIN-SUFFIX,venetianmacao.com,MO
 DOMAIN-SUFFIX,yp.mo,MO

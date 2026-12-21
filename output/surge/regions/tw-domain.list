@@ -1,7 +1,7 @@
 # RuleNova — Taiwan
 # Variant  : domain
 # Format   : Surge RULE-SET
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,acer.com
 DOMAIN-SUFFIX,addcn.com
 DOMAIN-SUFFIX,addcn.com.tw
 DOMAIN-SUFFIX,afasale.tw
+DOMAIN-SUFFIX,ali-nsa.net
 DOMAIN-SUFFIX,aptg.com.tw
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,attnt.org.tw
@@ -93,6 +94,7 @@ DOMAIN-SUFFIX,kbro.com.tw
 DOMAIN-SUFFIX,kerrytj.com
 DOMAIN-SUFFIX,kgi.com
 DOMAIN-SUFFIX,kingbus.com.tw
+DOMAIN-SUFFIX,kinmen.org.tw
 DOMAIN-SUFFIX,kkbox.com
 DOMAIN-SUFFIX,kkday.com
 DOMAIN-SUFFIX,kktix.com
@@ -130,18 +132,17 @@ DOMAIN-SUFFIX,phishingcheck.tw
 DOMAIN-SUFFIX,phototaiwan.com
 DOMAIN-SUFFIX,piapp.com.tw
 DOMAIN-SUFFIX,pixnet.net
-DOMAIN-SUFFIX,ppt.cc
 DOMAIN-SUFFIX,pts.org.tw
 DOMAIN-SUFFIX,ptt.cc
 DOMAIN-SUFFIX,ptt2.cc
 DOMAIN-SUFFIX,quanta.com.tw
 DOMAIN-SUFFIX,rakuya.com.tw
 DOMAIN-SUFFIX,richart.tw
-DOMAIN-SUFFIX,rimg.com.tw
 DOMAIN-SUFFIX,rocsf.org.tw
 DOMAIN-SUFFIX,rti.org.tw
 DOMAIN-SUFFIX,ruten.com.tw
 DOMAIN-SUFFIX,scsb.com.tw
+DOMAIN-SUFFIX,scupio.com
 DOMAIN-SUFFIX,setn.com
 DOMAIN-SUFFIX,shopee.tw
 DOMAIN-SUFFIX,sinopac.com
@@ -168,6 +169,7 @@ DOMAIN-SUFFIX,tcb-bank.com.tw
 DOMAIN-SUFFIX,teema.org.tw
 DOMAIN-SUFFIX,thsrc.com.tw
 DOMAIN-SUFFIX,tkec.com.tw
+DOMAIN-SUFFIX,tm-safety.info
 DOMAIN-SUFFIX,tmrt.com.tw
 DOMAIN-SUFFIX,tpipas.org.tw
 DOMAIN-SUFFIX,trust.org.tw

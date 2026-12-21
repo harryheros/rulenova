@@ -1,7 +1,7 @@
 # RuleNova — Japan
 # Variant: combined
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 payload:
   - DOMAIN-SUFFIX,2023rokpisummit.kr
   - DOMAIN-SUFFIX,2026wbc.jp
@@ -10,8 +10,8 @@ payload:
   - DOMAIN-SUFFIX,amazon.co.jp
   - DOMAIN-SUFFIX,ameba.jp
   - DOMAIN-SUFFIX,ana.co.jp
-  - DOMAIN-SUFFIX,anadf.com
   - DOMAIN-SUFFIX,anime-manga.jp
+  - DOMAIN-SUFFIX,aobagakuen.or.jp
   - DOMAIN-SUFFIX,asahi.com
   - DOMAIN-SUFFIX,asahishimbun-saiyou.com
   - DOMAIN-SUFFIX,au.com
@@ -52,14 +52,15 @@ payload:
   - DOMAIN-SUFFIX,e-ninbai.jp
   - DOMAIN-SUFFIX,env.go.jp
   - DOMAIN-SUFFIX,eposcard.co.jp
+  - DOMAIN-SUFFIX,eurokn.com
   - DOMAIN-SUFFIX,expomikke.jp
   - DOMAIN-SUFFIX,ezweb.ne.jp
   - DOMAIN-SUFFIX,fastretailing.com
   - DOMAIN-SUFFIX,fsa.go.jp
   - DOMAIN-SUFFIX,fujitsu.com
   - DOMAIN-SUFFIX,geniee.jp
+  - DOMAIN-SUFFIX,geocities.jp
   - DOMAIN-SUFFIX,gjdsc.or.kr
-  - DOMAIN-SUFFIX,gjsad.or.kr
   - DOMAIN-SUFFIX,golf-jalan.net
   - DOMAIN-SUFFIX,gov-online.go.jp
   - DOMAIN-SUFFIX,gurunavi.com
@@ -222,11 +223,9 @@ payload:
   - DOMAIN-SUFFIX,takashimaya.co.jp
   - DOMAIN-SUFFIX,tbs.co.jp
   - DOMAIN-SUFFIX,tepco.co.jp
-  - DOMAIN-SUFFIX,timesbiz.jp
   - DOMAIN-SUFFIX,timescar.jp
   - DOMAIN-SUFFIX,timesclub.jp
   - DOMAIN-SUFFIX,timesmobi.co.jp
-  - DOMAIN-SUFFIX,timespay.jp
   - DOMAIN-SUFFIX,timessupport.co.jp
   - DOMAIN-SUFFIX,titech.ac.jp
   - DOMAIN-SUFFIX,tohoku.ac.jp
@@ -263,8 +262,10 @@ payload:
   - DOMAIN-SUFFIX,xserver.co.jp
   - DOMAIN-SUFFIX,xserver.ne.jp
   - DOMAIN-SUFFIX,yahoo.co.jp
+  - DOMAIN-SUFFIX,yahoo.jp
   - DOMAIN-SUFFIX,yamada-denki.jp
   - DOMAIN-SUFFIX,yc1.co.jp
+  - DOMAIN-SUFFIX,yj.pn
   - DOMAIN-SUFFIX,yjtag.jp
   - DOMAIN-SUFFIX,ymobile.jp
   - DOMAIN-SUFFIX,ync.ne.jp
@@ -494,7 +495,6 @@ payload:
   - IP-CIDR,103.164.168.0/23,no-resolve
   - IP-CIDR,103.164.236.0/24,no-resolve
   - IP-CIDR,103.164.72.0/22,no-resolve
-  - IP-CIDR,103.164.96.0/24,no-resolve
   - IP-CIDR,103.165.188.0/23,no-resolve
   - IP-CIDR,103.165.192.0/23,no-resolve
   - IP-CIDR,103.166.237.0/24,no-resolve
@@ -543,7 +543,6 @@ payload:
   - IP-CIDR,103.19.240.0/22,no-resolve
   - IP-CIDR,103.190.111.0/24,no-resolve
   - IP-CIDR,103.192.120.0/22,no-resolve
-  - IP-CIDR,103.192.228.0/22,no-resolve
   - IP-CIDR,103.192.68.0/22,no-resolve
   - IP-CIDR,103.193.12.0/22,no-resolve
   - IP-CIDR,103.193.128.0/22,no-resolve
@@ -603,7 +602,6 @@ payload:
   - IP-CIDR,103.212.76.0/22,no-resolve
   - IP-CIDR,103.214.152.0/22,no-resolve
   - IP-CIDR,103.214.168.0/23,no-resolve
-  - IP-CIDR,103.214.72.0/22,no-resolve
   - IP-CIDR,103.215.172.0/22,no-resolve
   - IP-CIDR,103.215.252.0/22,no-resolve
   - IP-CIDR,103.215.56.0/22,no-resolve
@@ -1285,9 +1283,9 @@ payload:
   - IP-CIDR,119.72.0.0/16,no-resolve
   - IP-CIDR,119.75.224.0/20,no-resolve
   - IP-CIDR,119.82.152.0/21,no-resolve
-  - IP-CIDR,119.82.16.0/20,no-resolve
   - IP-CIDR,119.82.160.0/19,no-resolve
   - IP-CIDR,119.82.192.0/20,no-resolve
+  - IP-CIDR,119.82.24.0/21,no-resolve
   - IP-CIDR,119.82.8.0/21,no-resolve
   - IP-CIDR,119.83.0.0/16,no-resolve
   - IP-CIDR,120.136.192.0/18,no-resolve
@@ -2072,7 +2070,6 @@ payload:
   - IP-CIDR,182.20.0.0/15,no-resolve
   - IP-CIDR,182.22.0.0/16,no-resolve
   - IP-CIDR,182.23.208.0/23,no-resolve
-  - IP-CIDR,182.23.211.0/24,no-resolve
   - IP-CIDR,182.23.216.0/21,no-resolve
   - IP-CIDR,182.23.224.0/19,no-resolve
   - IP-CIDR,182.236.0.0/18,no-resolve
@@ -2276,11 +2273,13 @@ payload:
   - IP-CIDR,202.1.4.0/24,no-resolve
   - IP-CIDR,202.10.96.0/20,no-resolve
   - IP-CIDR,202.11.0.0/16,no-resolve
+  - IP-CIDR,202.12.12.0/23,no-resolve
+  - IP-CIDR,202.12.14.0/24,no-resolve
   - IP-CIDR,202.12.244.0/22,no-resolve
   - IP-CIDR,202.12.26.0/23,no-resolve
   - IP-CIDR,202.12.30.0/24,no-resolve
   - IP-CIDR,202.12.64.0/22,no-resolve
-  - IP-CIDR,202.12.8.0/21,no-resolve
+  - IP-CIDR,202.12.8.0/22,no-resolve
   - IP-CIDR,202.122.136.0/21,no-resolve
   - IP-CIDR,202.122.176.0/20,no-resolve
   - IP-CIDR,202.122.192.0/18,no-resolve
@@ -2628,7 +2627,6 @@ payload:
   - IP-CIDR,202.89.240.0/21,no-resolve
   - IP-CIDR,202.89.80.0/20,no-resolve
   - IP-CIDR,202.9.208.0/20,no-resolve
-  - IP-CIDR,202.90.176.0/20,no-resolve
   - IP-CIDR,202.90.208.0/20,no-resolve
   - IP-CIDR,202.90.8.0/21,no-resolve
   - IP-CIDR,202.91.112.0/20,no-resolve
@@ -3249,7 +3247,6 @@ payload:
   - IP-CIDR,27.122.8.0/22,no-resolve
   - IP-CIDR,27.122.96.0/20,no-resolve
   - IP-CIDR,27.123.208.0/22,no-resolve
-  - IP-CIDR,27.123.236.0/22,no-resolve
   - IP-CIDR,27.123.8.0/21,no-resolve
   - IP-CIDR,27.125.204.0/22,no-resolve
   - IP-CIDR,27.126.128.0/20,no-resolve
@@ -3317,6 +3314,7 @@ payload:
   - IP-CIDR,42.99.128.0/17,no-resolve
   - IP-CIDR,43.108.128.0/17,no-resolve
   - IP-CIDR,43.116.176.0/21,no-resolve
+  - IP-CIDR,43.127.128.0/18,no-resolve
   - IP-CIDR,43.128.224.0/19,no-resolve
   - IP-CIDR,43.130.224.0/19,no-resolve
   - IP-CIDR,43.133.0.0/19,no-resolve

@@ -2,7 +2,7 @@
 # Variant  : combined
 # Format   : Loon
 # Policy   : JP
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -13,8 +13,8 @@ DOMAIN-SUFFIX,airregi.jp,JP
 DOMAIN-SUFFIX,amazon.co.jp,JP
 DOMAIN-SUFFIX,ameba.jp,JP
 DOMAIN-SUFFIX,ana.co.jp,JP
-DOMAIN-SUFFIX,anadf.com,JP
 DOMAIN-SUFFIX,anime-manga.jp,JP
+DOMAIN-SUFFIX,aobagakuen.or.jp,JP
 DOMAIN-SUFFIX,asahi.com,JP
 DOMAIN-SUFFIX,asahishimbun-saiyou.com,JP
 DOMAIN-SUFFIX,au.com,JP
@@ -55,14 +55,15 @@ DOMAIN-SUFFIX,e-gov.go.jp,JP
 DOMAIN-SUFFIX,e-ninbai.jp,JP
 DOMAIN-SUFFIX,env.go.jp,JP
 DOMAIN-SUFFIX,eposcard.co.jp,JP
+DOMAIN-SUFFIX,eurokn.com,JP
 DOMAIN-SUFFIX,expomikke.jp,JP
 DOMAIN-SUFFIX,ezweb.ne.jp,JP
 DOMAIN-SUFFIX,fastretailing.com,JP
 DOMAIN-SUFFIX,fsa.go.jp,JP
 DOMAIN-SUFFIX,fujitsu.com,JP
 DOMAIN-SUFFIX,geniee.jp,JP
+DOMAIN-SUFFIX,geocities.jp,JP
 DOMAIN-SUFFIX,gjdsc.or.kr,JP
-DOMAIN-SUFFIX,gjsad.or.kr,JP
 DOMAIN-SUFFIX,golf-jalan.net,JP
 DOMAIN-SUFFIX,gov-online.go.jp,JP
 DOMAIN-SUFFIX,gurunavi.com,JP
@@ -225,11 +226,9 @@ DOMAIN-SUFFIX,taisyokustep.co.jp,JP
 DOMAIN-SUFFIX,takashimaya.co.jp,JP
 DOMAIN-SUFFIX,tbs.co.jp,JP
 DOMAIN-SUFFIX,tepco.co.jp,JP
-DOMAIN-SUFFIX,timesbiz.jp,JP
 DOMAIN-SUFFIX,timescar.jp,JP
 DOMAIN-SUFFIX,timesclub.jp,JP
 DOMAIN-SUFFIX,timesmobi.co.jp,JP
-DOMAIN-SUFFIX,timespay.jp,JP
 DOMAIN-SUFFIX,timessupport.co.jp,JP
 DOMAIN-SUFFIX,titech.ac.jp,JP
 DOMAIN-SUFFIX,tohoku.ac.jp,JP
@@ -266,8 +265,10 @@ DOMAIN-SUFFIX,xn--wgv71a119e.jp,JP
 DOMAIN-SUFFIX,xserver.co.jp,JP
 DOMAIN-SUFFIX,xserver.ne.jp,JP
 DOMAIN-SUFFIX,yahoo.co.jp,JP
+DOMAIN-SUFFIX,yahoo.jp,JP
 DOMAIN-SUFFIX,yamada-denki.jp,JP
 DOMAIN-SUFFIX,yc1.co.jp,JP
+DOMAIN-SUFFIX,yj.pn,JP
 DOMAIN-SUFFIX,yjtag.jp,JP
 DOMAIN-SUFFIX,ymobile.jp,JP
 DOMAIN-SUFFIX,ync.ne.jp,JP
@@ -497,7 +498,6 @@ IP-CIDR,103.164.166.0/23,JP,no-resolve
 IP-CIDR,103.164.168.0/23,JP,no-resolve
 IP-CIDR,103.164.236.0/24,JP,no-resolve
 IP-CIDR,103.164.72.0/22,JP,no-resolve
-IP-CIDR,103.164.96.0/24,JP,no-resolve
 IP-CIDR,103.165.188.0/23,JP,no-resolve
 IP-CIDR,103.165.192.0/23,JP,no-resolve
 IP-CIDR,103.166.237.0/24,JP,no-resolve
@@ -546,7 +546,6 @@ IP-CIDR,103.19.160.0/22,JP,no-resolve
 IP-CIDR,103.19.240.0/22,JP,no-resolve
 IP-CIDR,103.190.111.0/24,JP,no-resolve
 IP-CIDR,103.192.120.0/22,JP,no-resolve
-IP-CIDR,103.192.228.0/22,JP,no-resolve
 IP-CIDR,103.192.68.0/22,JP,no-resolve
 IP-CIDR,103.193.12.0/22,JP,no-resolve
 IP-CIDR,103.193.128.0/22,JP,no-resolve
@@ -606,7 +605,6 @@ IP-CIDR,103.212.188.0/22,JP,no-resolve
 IP-CIDR,103.212.76.0/22,JP,no-resolve
 IP-CIDR,103.214.152.0/22,JP,no-resolve
 IP-CIDR,103.214.168.0/23,JP,no-resolve
-IP-CIDR,103.214.72.0/22,JP,no-resolve
 IP-CIDR,103.215.172.0/22,JP,no-resolve
 IP-CIDR,103.215.252.0/22,JP,no-resolve
 IP-CIDR,103.215.56.0/22,JP,no-resolve
@@ -1288,9 +1286,9 @@ IP-CIDR,119.63.192.0/21,JP,no-resolve
 IP-CIDR,119.72.0.0/16,JP,no-resolve
 IP-CIDR,119.75.224.0/20,JP,no-resolve
 IP-CIDR,119.82.152.0/21,JP,no-resolve
-IP-CIDR,119.82.16.0/20,JP,no-resolve
 IP-CIDR,119.82.160.0/19,JP,no-resolve
 IP-CIDR,119.82.192.0/20,JP,no-resolve
+IP-CIDR,119.82.24.0/21,JP,no-resolve
 IP-CIDR,119.82.8.0/21,JP,no-resolve
 IP-CIDR,119.83.0.0/16,JP,no-resolve
 IP-CIDR,120.136.192.0/18,JP,no-resolve
@@ -2075,7 +2073,6 @@ IP-CIDR,182.173.128.0/19,JP,no-resolve
 IP-CIDR,182.20.0.0/15,JP,no-resolve
 IP-CIDR,182.22.0.0/16,JP,no-resolve
 IP-CIDR,182.23.208.0/23,JP,no-resolve
-IP-CIDR,182.23.211.0/24,JP,no-resolve
 IP-CIDR,182.23.216.0/21,JP,no-resolve
 IP-CIDR,182.23.224.0/19,JP,no-resolve
 IP-CIDR,182.236.0.0/18,JP,no-resolve
@@ -2279,11 +2276,13 @@ IP-CIDR,202.1.208.0/20,JP,no-resolve
 IP-CIDR,202.1.4.0/24,JP,no-resolve
 IP-CIDR,202.10.96.0/20,JP,no-resolve
 IP-CIDR,202.11.0.0/16,JP,no-resolve
+IP-CIDR,202.12.12.0/23,JP,no-resolve
+IP-CIDR,202.12.14.0/24,JP,no-resolve
 IP-CIDR,202.12.244.0/22,JP,no-resolve
 IP-CIDR,202.12.26.0/23,JP,no-resolve
 IP-CIDR,202.12.30.0/24,JP,no-resolve
 IP-CIDR,202.12.64.0/22,JP,no-resolve
-IP-CIDR,202.12.8.0/21,JP,no-resolve
+IP-CIDR,202.12.8.0/22,JP,no-resolve
 IP-CIDR,202.122.136.0/21,JP,no-resolve
 IP-CIDR,202.122.176.0/20,JP,no-resolve
 IP-CIDR,202.122.192.0/18,JP,no-resolve
@@ -2631,7 +2630,6 @@ IP-CIDR,202.89.112.0/22,JP,no-resolve
 IP-CIDR,202.89.240.0/21,JP,no-resolve
 IP-CIDR,202.89.80.0/20,JP,no-resolve
 IP-CIDR,202.9.208.0/20,JP,no-resolve
-IP-CIDR,202.90.176.0/20,JP,no-resolve
 IP-CIDR,202.90.208.0/20,JP,no-resolve
 IP-CIDR,202.90.8.0/21,JP,no-resolve
 IP-CIDR,202.91.112.0/20,JP,no-resolve
@@ -3252,7 +3250,6 @@ IP-CIDR,27.122.64.0/19,JP,no-resolve
 IP-CIDR,27.122.8.0/22,JP,no-resolve
 IP-CIDR,27.122.96.0/20,JP,no-resolve
 IP-CIDR,27.123.208.0/22,JP,no-resolve
-IP-CIDR,27.123.236.0/22,JP,no-resolve
 IP-CIDR,27.123.8.0/21,JP,no-resolve
 IP-CIDR,27.125.204.0/22,JP,no-resolve
 IP-CIDR,27.126.128.0/20,JP,no-resolve
@@ -3320,6 +3317,7 @@ IP-CIDR,42.83.0.0/18,JP,no-resolve
 IP-CIDR,42.99.128.0/17,JP,no-resolve
 IP-CIDR,43.108.128.0/17,JP,no-resolve
 IP-CIDR,43.116.176.0/21,JP,no-resolve
+IP-CIDR,43.127.128.0/18,JP,no-resolve
 IP-CIDR,43.128.224.0/19,JP,no-resolve
 IP-CIDR,43.130.224.0/19,JP,no-resolve
 IP-CIDR,43.133.0.0/19,JP,no-resolve

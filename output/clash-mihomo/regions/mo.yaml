@@ -1,12 +1,13 @@
 # RuleNova — Macau
 # Variant: combined
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 payload:
   - DOMAIN-SUFFIX,abm.org.mo
   - DOMAIN-SUFFIX,bcm.com.mo
   - DOMAIN-SUFFIX,bnu.com.mo
   - DOMAIN-SUFFIX,bocmacau.com
+  - DOMAIN-SUFFIX,camacau.com
   - DOMAIN-SUFFIX,ccac.org.mo
   - DOMAIN-SUFFIX,cem-macau.com
   - DOMAIN-SUFFIX,chengpou.com.mo
@@ -25,6 +26,7 @@ payload:
   - DOMAIN-SUFFIX,icbc.com.mo
   - DOMAIN-SUFFIX,iftm.edu.mo
   - DOMAIN-SUFFIX,ipm.edu.mo
+  - DOMAIN-SUFFIX,ipm.mo
   - DOMAIN-SUFFIX,macaobbs.com
   - DOMAIN-SUFFIX,macaodaily.com
   - DOMAIN-SUFFIX,macaonews.org
@@ -43,6 +45,8 @@ payload:
   - DOMAIN-SUFFIX,mif.com.mo
   - DOMAIN-SUFFIX,mlm.com.mo
   - DOMAIN-SUFFIX,monic.mo
+  - DOMAIN-SUFFIX,mpi.edu.mo
+  - DOMAIN-SUFFIX,mpi.mo
   - DOMAIN-SUFFIX,mpu.edu.mo
   - DOMAIN-SUFFIX,mtel.mo
   - DOMAIN-SUFFIX,must.edu.mo
@@ -59,6 +63,7 @@ payload:
   - DOMAIN-SUFFIX,um.edu.mo
   - DOMAIN-SUFFIX,umac.mo
   - DOMAIN-SUFFIX,usj.edu.mo
+  - DOMAIN-SUFFIX,utm.edu.mo
   - DOMAIN-SUFFIX,venetianmacao.com
   - DOMAIN-SUFFIX,yp.mo
   - IP-CIDR,103.115.140.0/22,no-resolve

@@ -1,12 +1,13 @@
 # RuleNova — Macau
 # Variant: domain
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 payload:
   - abm.org.mo
   - bcm.com.mo
   - bnu.com.mo
   - bocmacau.com
+  - camacau.com
   - ccac.org.mo
   - cem-macau.com
   - chengpou.com.mo
@@ -25,6 +26,7 @@ payload:
   - icbc.com.mo
   - iftm.edu.mo
   - ipm.edu.mo
+  - ipm.mo
   - macaobbs.com
   - macaodaily.com
   - macaonews.org
@@ -43,6 +45,8 @@ payload:
   - mif.com.mo
   - mlm.com.mo
   - monic.mo
+  - mpi.edu.mo
+  - mpi.mo
   - mpu.edu.mo
   - mtel.mo
   - must.edu.mo
@@ -59,5 +63,6 @@ payload:
   - um.edu.mo
   - umac.mo
   - usj.edu.mo
+  - utm.edu.mo
   - venetianmacao.com
   - yp.mo

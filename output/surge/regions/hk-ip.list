@@ -1,7 +1,7 @@
 # RuleNova — Hong Kong
 # Variant  : ip
 # Format   : Surge RULE-SET
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -341,6 +341,7 @@ IP-CIDR,103.164.224.0/23,no-resolve
 IP-CIDR,103.164.62.0/23,no-resolve
 IP-CIDR,103.165.112.0/23,no-resolve
 IP-CIDR,103.165.16.0/23,no-resolve
+IP-CIDR,103.165.54.0/23,no-resolve
 IP-CIDR,103.165.80.0/23,no-resolve
 IP-CIDR,103.166.126.0/23,no-resolve
 IP-CIDR,103.166.128.0/23,no-resolve
@@ -634,8 +635,7 @@ IP-CIDR,103.236.216.0/22,no-resolve
 IP-CIDR,103.236.224.0/23,no-resolve
 IP-CIDR,103.237.128.0/22,no-resolve
 IP-CIDR,103.237.72.0/22,no-resolve
-IP-CIDR,103.238.129.0/24,no-resolve
-IP-CIDR,103.238.130.0/23,no-resolve
+IP-CIDR,103.238.128.0/22,no-resolve
 IP-CIDR,103.238.224.0/22,no-resolve
 IP-CIDR,103.239.100.0/22,no-resolve
 IP-CIDR,103.239.148.0/23,no-resolve
@@ -1104,7 +1104,6 @@ IP-CIDR,115.178.0.0/20,no-resolve
 IP-CIDR,115.178.26.0/23,no-resolve
 IP-CIDR,115.42.60.0/22,no-resolve
 IP-CIDR,116.193.152.0/22,no-resolve
-IP-CIDR,116.193.159.0/24,no-resolve
 IP-CIDR,116.193.164.0/22,no-resolve
 IP-CIDR,116.193.168.0/22,no-resolve
 IP-CIDR,116.197.176.0/20,no-resolve
@@ -1295,6 +1294,8 @@ IP-CIDR,14.192.8.0/22,no-resolve
 IP-CIDR,14.198.0.0/15,no-resolve
 IP-CIDR,140.82.192.0/20,no-resolve
 IP-CIDR,141.193.152.0/21,no-resolve
+IP-CIDR,141.229.208.0/23,no-resolve
+IP-CIDR,141.229.218.0/23,no-resolve
 IP-CIDR,141.229.28.0/23,no-resolve
 IP-CIDR,141.229.42.0/23,no-resolve
 IP-CIDR,141.229.98.0/23,no-resolve
@@ -1496,6 +1497,7 @@ IP-CIDR,180.235.132.0/22,no-resolve
 IP-CIDR,180.235.136.0/22,no-resolve
 IP-CIDR,180.87.192.0/18,no-resolve
 IP-CIDR,180.92.180.0/22,no-resolve
+IP-CIDR,181.232.0.0/18,no-resolve
 IP-CIDR,182.152.0.0/15,no-resolve
 IP-CIDR,182.16.0.0/17,no-resolve
 IP-CIDR,182.160.0.0/20,no-resolve
@@ -1575,7 +1577,6 @@ IP-CIDR,191.223.240.0/20,no-resolve
 IP-CIDR,191.223.32.0/20,no-resolve
 IP-CIDR,191.223.96.0/19,no-resolve
 IP-CIDR,192.0.2.248/29,no-resolve
-IP-CIDR,192.135.99.0/24,no-resolve
 IP-CIDR,192.152.144.0/24,no-resolve
 IP-CIDR,192.156.144.0/24,no-resolve
 IP-CIDR,192.156.220.0/24,no-resolve
@@ -1585,7 +1586,6 @@ IP-CIDR,192.203.184.0/23,no-resolve
 IP-CIDR,192.207.91.0/24,no-resolve
 IP-CIDR,192.245.196.0/24,no-resolve
 IP-CIDR,192.245.208.0/24,no-resolve
-IP-CIDR,192.75.137.0/24,no-resolve
 IP-CIDR,192.94.174.0/24,no-resolve
 IP-CIDR,193.47.63.0/24,no-resolve
 IP-CIDR,194.26.72.0/22,no-resolve
@@ -1757,7 +1757,6 @@ IP-CIDR,202.45.176.0/20,no-resolve
 IP-CIDR,202.45.192.0/18,no-resolve
 IP-CIDR,202.45.32.0/19,no-resolve
 IP-CIDR,202.45.64.0/19,no-resolve
-IP-CIDR,202.46.132.0/23,no-resolve
 IP-CIDR,202.47.134.0/23,no-resolve
 IP-CIDR,202.47.193.0/24,no-resolve
 IP-CIDR,202.47.194.0/24,no-resolve
@@ -2289,6 +2288,7 @@ IP-CIDR,43.103.0.0/16,no-resolve
 IP-CIDR,43.104.0.0/15,no-resolve
 IP-CIDR,43.117.0.0/18,no-resolve
 IP-CIDR,43.117.128.0/18,no-resolve
+IP-CIDR,43.127.64.0/18,no-resolve
 IP-CIDR,43.128.0.0/20,no-resolve
 IP-CIDR,43.128.18.0/23,no-resolve
 IP-CIDR,43.128.20.0/22,no-resolve
@@ -3265,6 +3265,9 @@ IP-CIDR6,2402:6fe0::/32,no-resolve
 IP-CIDR6,2402:7840::/32,no-resolve
 IP-CIDR6,2402:8360::/32,no-resolve
 IP-CIDR6,2402:8560::/32,no-resolve
+IP-CIDR6,2402:8720::/32,no-resolve
+IP-CIDR6,2402:88e0::/32,no-resolve
+IP-CIDR6,2402:89a0::/32,no-resolve
 IP-CIDR6,2402:8a40::/32,no-resolve
 IP-CIDR6,2402:90c0::/32,no-resolve
 IP-CIDR6,2402:9880::/32,no-resolve
@@ -3463,6 +3466,7 @@ IP-CIDR6,2407:3c40::/32,no-resolve
 IP-CIDR6,2407:3d80::/32,no-resolve
 IP-CIDR6,2407:3fc0::/32,no-resolve
 IP-CIDR6,2407:4340::/32,no-resolve
+IP-CIDR6,2407:46c0::/32,no-resolve
 IP-CIDR6,2407:4e40::/32,no-resolve
 IP-CIDR6,2407:6480::/32,no-resolve
 IP-CIDR6,2407:6880::/32,no-resolve
@@ -3484,6 +3488,7 @@ IP-CIDR6,2407:e100::/32,no-resolve
 IP-CIDR6,2407:e300::/31,no-resolve
 IP-CIDR6,2407:ea00::/32,no-resolve
 IP-CIDR6,2407:fa00::/32,no-resolve
+IP-CIDR6,2602:f24e::/40,no-resolve
 IP-CIDR6,2602:f5f1::/40,no-resolve
 IP-CIDR6,2a01:9c0::/29,no-resolve
 IP-CIDR6,2a01:4240::/29,no-resolve
@@ -3507,6 +3512,7 @@ IP-CIDR6,2a0b:1180::/29,no-resolve
 IP-CIDR6,2a0b:1f00::/29,no-resolve
 IP-CIDR6,2a0b:65c0::/29,no-resolve
 IP-CIDR6,2a0b:9900::/29,no-resolve
+IP-CIDR6,2a0b:cd40::/29,no-resolve
 IP-CIDR6,2a0b:d500::/29,no-resolve
 IP-CIDR6,2a0c:640::/29,no-resolve
 IP-CIDR6,2a0c:9380::/29,no-resolve

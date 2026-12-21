@@ -2,10 +2,11 @@
 # Variant  : domain
 # Format   : Loon
 # Policy   : SG
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
+DOMAIN-SUFFIX,168abc.com,SG
 DOMAIN-SUFFIX,8world.com,SG
 DOMAIN-SUFFIX,99.co,SG
 DOMAIN-SUFFIX,9939.com,SG
@@ -15,7 +16,6 @@ DOMAIN-SUFFIX,ant-intl.com,SG
 DOMAIN-SUFFIX,antom.com,SG
 DOMAIN-SUFFIX,bettrfinance.com,SG
 DOMAIN-SUFFIX,boloniglobal.com,SG
-DOMAIN-SUFFIX,carnivalcinemas.sg,SG
 DOMAIN-SUFFIX,carousell.com,SG
 DOMAIN-SUFFIX,carousell.sg,SG
 DOMAIN-SUFFIX,changiairport.com,SG
@@ -24,21 +24,32 @@ DOMAIN-SUFFIX,chinatourdepot.com,SG
 DOMAIN-SUFFIX,coldstorage.com.sg,SG
 DOMAIN-SUFFIX,comfortdelgro.com,SG
 DOMAIN-SUFFIX,ctsho.com,SG
+DOMAIN-SUFFIX,daraz.com.bd,SG
+DOMAIN-SUFFIX,daraz.com.np,SG
+DOMAIN-SUFFIX,daraz.lk,SG
+DOMAIN-SUFFIX,daraz.pk,SG
 DOMAIN-SUFFIX,dbs.com.sg,SG
 DOMAIN-SUFFIX,fairprice.com.sg,SG
 DOMAIN-SUFFIX,foodpanda.sg,SG
-DOMAIN-SUFFIX,garena.tw,SG
 DOMAIN-SUFFIX,gov.sg,SG
 DOMAIN-SUFFIX,grab.com,SG
 DOMAIN-SUFFIX,gxrcu.com,SG
 DOMAIN-SUFFIX,hangseng.com.cn,SG
+DOMAIN-SUFFIX,hksh.com,SG
 DOMAIN-SUFFIX,hsbcjt.cn,SG
 DOMAIN-SUFFIX,huatian.net,SG
 DOMAIN-SUFFIX,incinemas.com.sg,SG
 DOMAIN-SUFFIX,innity.com,SG
 DOMAIN-SUFFIX,jobstreet.com.sg,SG
 DOMAIN-SUFFIX,kalebooster.com,SG
+DOMAIN-SUFFIX,lazada.co.id,SG
+DOMAIN-SUFFIX,lazada.co.th,SG
+DOMAIN-SUFFIX,lazada.com,SG
+DOMAIN-SUFFIX,lazada.com.my,SG
+DOMAIN-SUFFIX,lazada.com.ph,SG
 DOMAIN-SUFFIX,lazada.sg,SG
+DOMAIN-SUFFIX,lazada.vn,SG
+DOMAIN-SUFFIX,lazlogistics.sg,SG
 DOMAIN-SUFFIX,londonermacao.com,SG
 DOMAIN-SUFFIX,m1.com.sg,SG
 DOMAIN-SUFFIX,marmot-cloud.com,SG
@@ -62,10 +73,12 @@ DOMAIN-SUFFIX,sandsmacao.com,SG
 DOMAIN-SUFFIX,sandsresortsmacao.com,SG
 DOMAIN-SUFFIX,sandsrewards.com,SG
 DOMAIN-SUFFIX,sbstransit.com.sg,SG
+DOMAIN-SUFFIX,sensemartgo.com,SG
 DOMAIN-SUFFIX,sentosa.com.sg,SG
 DOMAIN-SUFFIX,sgix.sg,SG
 DOMAIN-SUFFIX,sgnic.sg,SG
 DOMAIN-SUFFIX,sgx.com,SG
+DOMAIN-SUFFIX,shop.com.mm,SG
 DOMAIN-SUFFIX,shopee.sg,SG
 DOMAIN-SUFFIX,shopeemobile.com,SG
 DOMAIN-SUFFIX,shuanghui.com,SG
@@ -78,6 +91,8 @@ DOMAIN-SUFFIX,smu.edu.sg,SG
 DOMAIN-SUFFIX,spgroup.com.sg,SG
 DOMAIN-SUFFIX,sphdigital.com.sg,SG
 DOMAIN-SUFFIX,starhub.com,SG
+DOMAIN-SUFFIX,starteamec.com,SG
+DOMAIN-SUFFIX,stnn.cc,SG
 DOMAIN-SUFFIX,straitstimes.com,SG
 DOMAIN-SUFFIX,streetdirectory.com,SG
 DOMAIN-SUFFIX,sutd.edu.sg,SG

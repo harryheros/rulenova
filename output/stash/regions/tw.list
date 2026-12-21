@@ -1,7 +1,7 @@
 # RuleNova — Taiwan
 # Variant  : combined
 # Format   : Clash/Mihomo/Stash text
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -23,6 +23,7 @@ DOMAIN-SUFFIX,acer.com
 DOMAIN-SUFFIX,addcn.com
 DOMAIN-SUFFIX,addcn.com.tw
 DOMAIN-SUFFIX,afasale.tw
+DOMAIN-SUFFIX,ali-nsa.net
 DOMAIN-SUFFIX,aptg.com.tw
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,attnt.org.tw
@@ -93,6 +94,7 @@ DOMAIN-SUFFIX,kbro.com.tw
 DOMAIN-SUFFIX,kerrytj.com
 DOMAIN-SUFFIX,kgi.com
 DOMAIN-SUFFIX,kingbus.com.tw
+DOMAIN-SUFFIX,kinmen.org.tw
 DOMAIN-SUFFIX,kkbox.com
 DOMAIN-SUFFIX,kkday.com
 DOMAIN-SUFFIX,kktix.com
@@ -130,18 +132,17 @@ DOMAIN-SUFFIX,phishingcheck.tw
 DOMAIN-SUFFIX,phototaiwan.com
 DOMAIN-SUFFIX,piapp.com.tw
 DOMAIN-SUFFIX,pixnet.net
-DOMAIN-SUFFIX,ppt.cc
 DOMAIN-SUFFIX,pts.org.tw
 DOMAIN-SUFFIX,ptt.cc
 DOMAIN-SUFFIX,ptt2.cc
 DOMAIN-SUFFIX,quanta.com.tw
 DOMAIN-SUFFIX,rakuya.com.tw
 DOMAIN-SUFFIX,richart.tw
-DOMAIN-SUFFIX,rimg.com.tw
 DOMAIN-SUFFIX,rocsf.org.tw
 DOMAIN-SUFFIX,rti.org.tw
 DOMAIN-SUFFIX,ruten.com.tw
 DOMAIN-SUFFIX,scsb.com.tw
+DOMAIN-SUFFIX,scupio.com
 DOMAIN-SUFFIX,setn.com
 DOMAIN-SUFFIX,shopee.tw
 DOMAIN-SUFFIX,sinopac.com
@@ -168,6 +169,7 @@ DOMAIN-SUFFIX,tcb-bank.com.tw
 DOMAIN-SUFFIX,teema.org.tw
 DOMAIN-SUFFIX,thsrc.com.tw
 DOMAIN-SUFFIX,tkec.com.tw
+DOMAIN-SUFFIX,tm-safety.info
 DOMAIN-SUFFIX,tmrt.com.tw
 DOMAIN-SUFFIX,tpipas.org.tw
 DOMAIN-SUFFIX,trust.org.tw
@@ -239,8 +241,7 @@ IP-CIDR,103.117.4.0/22,no-resolve
 IP-CIDR,103.117.40.0/22,no-resolve
 IP-CIDR,103.118.148.0/23,no-resolve
 IP-CIDR,103.118.24.0/22,no-resolve
-IP-CIDR,103.119.212.0/24,no-resolve
-IP-CIDR,103.119.214.0/23,no-resolve
+IP-CIDR,103.119.212.0/22,no-resolve
 IP-CIDR,103.120.148.0/22,no-resolve
 IP-CIDR,103.122.116.0/22,no-resolve
 IP-CIDR,103.122.124.0/22,no-resolve
@@ -617,6 +618,7 @@ IP-CIDR,140.136.0.0/15,no-resolve
 IP-CIDR,140.138.0.0/16,no-resolve
 IP-CIDR,140.92.0.0/16,no-resolve
 IP-CIDR,140.96.0.0/16,no-resolve
+IP-CIDR,141.229.132.0/22,no-resolve
 IP-CIDR,144.79.236.0/23,no-resolve
 IP-CIDR,144.79.66.0/23,no-resolve
 IP-CIDR,150.107.56.0/21,no-resolve
@@ -707,6 +709,8 @@ IP-CIDR,182.173.0.0/18,no-resolve
 IP-CIDR,182.233.0.0/16,no-resolve
 IP-CIDR,182.234.0.0/15,no-resolve
 IP-CIDR,182.54.136.0/22,no-resolve
+IP-CIDR,185.190.17.0/24,no-resolve
+IP-CIDR,185.190.18.0/24,no-resolve
 IP-CIDR,187.79.192.0/18,no-resolve
 IP-CIDR,192.160.29.0/24,no-resolve
 IP-CIDR,192.188.171.0/24,no-resolve
@@ -1151,6 +1155,8 @@ IP-CIDR6,2402:71e0::/32,no-resolve
 IP-CIDR6,2402:74e0::/32,no-resolve
 IP-CIDR6,2402:7500::/32,no-resolve
 IP-CIDR6,2402:7de0::/32,no-resolve
+IP-CIDR6,2402:85e0::/32,no-resolve
+IP-CIDR6,2402:8620::/32,no-resolve
 IP-CIDR6,2402:9c00::/32,no-resolve
 IP-CIDR6,2402:b600::/32,no-resolve
 IP-CIDR6,2403:11c0::/32,no-resolve

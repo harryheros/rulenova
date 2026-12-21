@@ -1,7 +1,7 @@
 # RuleNova — Hong Kong
 # Variant  : domain
 # Format   : Surge RULE-SET
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,3dmgame.hk
 DOMAIN-SUFFIX,3hk.hk
 DOMAIN-SUFFIX,57616.com
 DOMAIN-SUFFIX,9ku.com
+DOMAIN-SUFFIX,aalau.org
 DOMAIN-SUFFIX,aastocks.com
 DOMAIN-SUFFIX,academy-shopline.hk
 DOMAIN-SUFFIX,aidlab.hk
@@ -23,17 +24,21 @@ DOMAIN-SUFFIX,asia.ccb.com
 DOMAIN-SUFFIX,aswatson.com
 DOMAIN-SUFFIX,baby-kingdom.com
 DOMAIN-SUFFIX,bastillepost.com
+DOMAIN-SUFFIX,beijingclubhouse.com
 DOMAIN-SUFFIX,bigbigchannel.com.hk
 DOMAIN-SUFFIX,bochk.com
 DOMAIN-SUFFIX,broadwaymacau.com.mo
 DOMAIN-SUFFIX,capdata.com.cn
 DOMAIN-SUFFIX,cathaypacific.com
 DOMAIN-SUFFIX,checi.cn
+DOMAIN-SUFFIX,chinadventuretours.com
 DOMAIN-SUFFIX,chiq.com
+DOMAIN-SUFFIX,citahub.com
 DOMAIN-SUFFIX,citibank.com.hk
 DOMAIN-SUFFIX,cityu.edu.hk
 DOMAIN-SUFFIX,clp.com.hk
 DOMAIN-SUFFIX,cnmp3.com
+DOMAIN-SUFFIX,cpzs.org
 DOMAIN-SUFFIX,crhk.com.hk
 DOMAIN-SUFFIX,csl.com.hk
 DOMAIN-SUFFIX,ctfe.com
@@ -44,6 +49,7 @@ DOMAIN-SUFFIX,cuhkmc.hk
 DOMAIN-SUFFIX,cxexpress.com
 DOMAIN-SUFFIX,dahsing.com
 DOMAIN-SUFFIX,dbs.com.hk
+DOMAIN-SUFFIX,ddzhen-ao.com
 DOMAIN-SUFFIX,dimbuy.com
 DOMAIN-SUFFIX,directel.mo
 DOMAIN-SUFFIX,discuss.com.hk
@@ -52,6 +58,7 @@ DOMAIN-SUFFIX,dps.org.hk
 DOMAIN-SUFFIX,dragonfly.fm
 DOMAIN-SUFFIX,eduhk.hk
 DOMAIN-SUFFIX,eoc.org.hk
+DOMAIN-SUFFIX,erb.org
 DOMAIN-SUFFIX,esurfingcloud.com
 DOMAIN-SUFFIX,fhyx.hk
 DOMAIN-SUFFIX,find853.com
@@ -60,7 +67,9 @@ DOMAIN-SUFFIX,fortress.com.hk
 DOMAIN-SUFFIX,fwd.com.hk
 DOMAIN-SUFFIX,gamersky.hk
 DOMAIN-SUFFIX,gcc.edu.hk
+DOMAIN-SUFFIX,globalnews-union.com
 DOMAIN-SUFFIX,gov.hk
+DOMAIN-SUFFIX,gratia.edu.hk
 DOMAIN-SUFFIX,ha.org.hk
 DOMAIN-SUFFIX,hangseng.com
 DOMAIN-SUFFIX,headlinefinance.hk
@@ -75,6 +84,7 @@ DOMAIN-SUFFIX,hkbn.net
 DOMAIN-SUFFIX,hkbu.edu.hk
 DOMAIN-SUFFIX,hkcd.com
 DOMAIN-SUFFIX,hkcd.com.hk
+DOMAIN-SUFFIX,hkcna.hk
 DOMAIN-SUFFIX,hkcsl-5g.com
 DOMAIN-SUFFIX,hkcsl.com
 DOMAIN-SUFFIX,hkct.edu.hk
@@ -95,6 +105,7 @@ DOMAIN-SUFFIX,hkolympic.org
 DOMAIN-SUFFIX,hksh-hospital.com
 DOMAIN-SUFFIX,hkstp.org
 DOMAIN-SUFFIX,hksyu.edu
+DOMAIN-SUFFIX,hkt.ai
 DOMAIN-SUFFIX,hkt.com
 DOMAIN-SUFFIX,hktv.com.hk
 DOMAIN-SUFFIX,hktvmall.com
@@ -103,19 +114,22 @@ DOMAIN-SUFFIX,hongkongairlines.com
 DOMAIN-SUFFIX,hongkongdaily.net
 DOMAIN-SUFFIX,hongkongpost.hk
 DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hunchunnet.com
 DOMAIN-SUFFIX,huoche.net
 DOMAIN-SUFFIX,hxblzt.com
+DOMAIN-SUFFIX,icac.hk
 DOMAIN-SUFFIX,icac.org.hk
 DOMAIN-SUFFIX,jardines.com
 DOMAIN-SUFFIX,jd.hk
 DOMAIN-SUFFIX,jdonline.com.hk
 DOMAIN-SUFFIX,jiankang.com
-DOMAIN-SUFFIX,jiazhao.com
 DOMAIN-SUFFIX,job853.com
 DOMAIN-SUFFIX,jobsdb.com
+DOMAIN-SUFFIX,jun2020.com
 DOMAIN-SUFFIX,jytsdkj.com
 DOMAIN-SUFFIX,kboxgame.com
 DOMAIN-SUFFIX,klook.com
+DOMAIN-SUFFIX,kongziyjy.org
 DOMAIN-SUFFIX,kuai8.com
 DOMAIN-SUFFIX,kudostat.com
 DOMAIN-SUFFIX,liangdiansiwang.com
@@ -125,7 +139,6 @@ DOMAIN-SUFFIX,longzhu.com
 DOMAIN-SUFFIX,ltldgroup.com
 DOMAIN-SUFFIX,mclcinema.com
 DOMAIN-SUFFIX,mingpao.com
-DOMAIN-SUFFIX,missfresh.net
 DOMAIN-SUFFIX,moomoo.com
 DOMAIN-SUFFIX,mtr.com.hk
 DOMAIN-SUFFIX,mz6.net
@@ -137,6 +150,7 @@ DOMAIN-SUFFIX,ngacn.cc
 DOMAIN-SUFFIX,nowtv.now.com
 DOMAIN-SUFFIX,oceanpark.com.hk
 DOMAIN-SUFFIX,octopus.com.hk
+DOMAIN-SUFFIX,oklink.com
 DOMAIN-SUFFIX,on.cc
 DOMAIN-SUFFIX,onnoon.com
 DOMAIN-SUFFIX,openatom.org
@@ -144,16 +158,16 @@ DOMAIN-SUFFIX,openrice.com
 DOMAIN-SUFFIX,paopaoche.net
 DOMAIN-SUFFIX,pccw.com
 DOMAIN-SUFFIX,polyu.edu.hk
-DOMAIN-SUFFIX,qbaobei.com
+DOMAIN-SUFFIX,qianggen.com
 DOMAIN-SUFFIX,qiuyi.cn
 DOMAIN-SUFFIX,rthk.hk
-DOMAIN-SUFFIX,sandingtv.com
 DOMAIN-SUFFIX,sc.com
 DOMAIN-SUFFIX,scmp.com
 DOMAIN-SUFFIX,sfc.hk
 DOMAIN-SUFFIX,sfu.edu.hk
 DOMAIN-SUFFIX,singtao.com
 DOMAIN-SUFFIX,smartone.com
+DOMAIN-SUFFIX,snowbeer.cn
 DOMAIN-SUFFIX,snsnb.com
 DOMAIN-SUFFIX,starworldmacau.com
 DOMAIN-SUFFIX,staticfile.org
@@ -163,6 +177,7 @@ DOMAIN-SUFFIX,stpaul.org.hk
 DOMAIN-SUFFIX,szfw.org
 DOMAIN-SUFFIX,takungpao.com
 DOMAIN-SUFFIX,theclub.com.hk
+DOMAIN-SUFFIX,theplace.shop
 DOMAIN-SUFFIX,three.com.hk
 DOMAIN-SUFFIX,tmall.hk
 DOMAIN-SUFFIX,tom.com
@@ -170,6 +185,7 @@ DOMAIN-SUFFIX,tungwah.org.hk
 DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,twc.edu.hk
 DOMAIN-SUFFIX,ucloud-global.com
+DOMAIN-SUFFIX,udomain.com
 DOMAIN-SUFFIX,uowchk.edu.hk
 DOMAIN-SUFFIX,ust.hk
 DOMAIN-SUFFIX,uwants.com
@@ -185,14 +201,13 @@ DOMAIN-SUFFIX,winbaicai.com
 DOMAIN-SUFFIX,winglungbank.com
 DOMAIN-SUFFIX,wse.org
 DOMAIN-SUFFIX,xiaohei.com
-DOMAIN-SUFFIX,xpcha.com
 DOMAIN-SUFFIX,xsjk.net
 DOMAIN-SUFFIX,xtep.com.hk
 DOMAIN-SUFFIX,yadvertising.com.hk
 DOMAIN-SUFFIX,yahoo.com.hk
 DOMAIN-SUFFIX,yata.hk
 DOMAIN-SUFFIX,yesstyle.com
-DOMAIN-SUFFIX,ys137.com
 DOMAIN-SUFFIX,za.group
 DOMAIN-SUFFIX,zatech.com
+DOMAIN-SUFFIX,zjsenyu.com
 DOMAIN-SUFFIX,zz123.com

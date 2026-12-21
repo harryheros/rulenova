@@ -2,7 +2,7 @@
 # Variant  : ip
 # Format   : Loon
 # Policy   : JP
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -218,7 +218,6 @@ IP-CIDR,103.164.166.0/23,JP,no-resolve
 IP-CIDR,103.164.168.0/23,JP,no-resolve
 IP-CIDR,103.164.236.0/24,JP,no-resolve
 IP-CIDR,103.164.72.0/22,JP,no-resolve
-IP-CIDR,103.164.96.0/24,JP,no-resolve
 IP-CIDR,103.165.188.0/23,JP,no-resolve
 IP-CIDR,103.165.192.0/23,JP,no-resolve
 IP-CIDR,103.166.237.0/24,JP,no-resolve
@@ -267,7 +266,6 @@ IP-CIDR,103.19.160.0/22,JP,no-resolve
 IP-CIDR,103.19.240.0/22,JP,no-resolve
 IP-CIDR,103.190.111.0/24,JP,no-resolve
 IP-CIDR,103.192.120.0/22,JP,no-resolve
-IP-CIDR,103.192.228.0/22,JP,no-resolve
 IP-CIDR,103.192.68.0/22,JP,no-resolve
 IP-CIDR,103.193.12.0/22,JP,no-resolve
 IP-CIDR,103.193.128.0/22,JP,no-resolve
@@ -327,7 +325,6 @@ IP-CIDR,103.212.188.0/22,JP,no-resolve
 IP-CIDR,103.212.76.0/22,JP,no-resolve
 IP-CIDR,103.214.152.0/22,JP,no-resolve
 IP-CIDR,103.214.168.0/23,JP,no-resolve
-IP-CIDR,103.214.72.0/22,JP,no-resolve
 IP-CIDR,103.215.172.0/22,JP,no-resolve
 IP-CIDR,103.215.252.0/22,JP,no-resolve
 IP-CIDR,103.215.56.0/22,JP,no-resolve
@@ -1009,9 +1006,9 @@ IP-CIDR,119.63.192.0/21,JP,no-resolve
 IP-CIDR,119.72.0.0/16,JP,no-resolve
 IP-CIDR,119.75.224.0/20,JP,no-resolve
 IP-CIDR,119.82.152.0/21,JP,no-resolve
-IP-CIDR,119.82.16.0/20,JP,no-resolve
 IP-CIDR,119.82.160.0/19,JP,no-resolve
 IP-CIDR,119.82.192.0/20,JP,no-resolve
+IP-CIDR,119.82.24.0/21,JP,no-resolve
 IP-CIDR,119.82.8.0/21,JP,no-resolve
 IP-CIDR,119.83.0.0/16,JP,no-resolve
 IP-CIDR,120.136.192.0/18,JP,no-resolve
@@ -1796,7 +1793,6 @@ IP-CIDR,182.173.128.0/19,JP,no-resolve
 IP-CIDR,182.20.0.0/15,JP,no-resolve
 IP-CIDR,182.22.0.0/16,JP,no-resolve
 IP-CIDR,182.23.208.0/23,JP,no-resolve
-IP-CIDR,182.23.211.0/24,JP,no-resolve
 IP-CIDR,182.23.216.0/21,JP,no-resolve
 IP-CIDR,182.23.224.0/19,JP,no-resolve
 IP-CIDR,182.236.0.0/18,JP,no-resolve
@@ -2000,11 +1996,13 @@ IP-CIDR,202.1.208.0/20,JP,no-resolve
 IP-CIDR,202.1.4.0/24,JP,no-resolve
 IP-CIDR,202.10.96.0/20,JP,no-resolve
 IP-CIDR,202.11.0.0/16,JP,no-resolve
+IP-CIDR,202.12.12.0/23,JP,no-resolve
+IP-CIDR,202.12.14.0/24,JP,no-resolve
 IP-CIDR,202.12.244.0/22,JP,no-resolve
 IP-CIDR,202.12.26.0/23,JP,no-resolve
 IP-CIDR,202.12.30.0/24,JP,no-resolve
 IP-CIDR,202.12.64.0/22,JP,no-resolve
-IP-CIDR,202.12.8.0/21,JP,no-resolve
+IP-CIDR,202.12.8.0/22,JP,no-resolve
 IP-CIDR,202.122.136.0/21,JP,no-resolve
 IP-CIDR,202.122.176.0/20,JP,no-resolve
 IP-CIDR,202.122.192.0/18,JP,no-resolve
@@ -2352,7 +2350,6 @@ IP-CIDR,202.89.112.0/22,JP,no-resolve
 IP-CIDR,202.89.240.0/21,JP,no-resolve
 IP-CIDR,202.89.80.0/20,JP,no-resolve
 IP-CIDR,202.9.208.0/20,JP,no-resolve
-IP-CIDR,202.90.176.0/20,JP,no-resolve
 IP-CIDR,202.90.208.0/20,JP,no-resolve
 IP-CIDR,202.90.8.0/21,JP,no-resolve
 IP-CIDR,202.91.112.0/20,JP,no-resolve
@@ -2973,7 +2970,6 @@ IP-CIDR,27.122.64.0/19,JP,no-resolve
 IP-CIDR,27.122.8.0/22,JP,no-resolve
 IP-CIDR,27.122.96.0/20,JP,no-resolve
 IP-CIDR,27.123.208.0/22,JP,no-resolve
-IP-CIDR,27.123.236.0/22,JP,no-resolve
 IP-CIDR,27.123.8.0/21,JP,no-resolve
 IP-CIDR,27.125.204.0/22,JP,no-resolve
 IP-CIDR,27.126.128.0/20,JP,no-resolve
@@ -3041,6 +3037,7 @@ IP-CIDR,42.83.0.0/18,JP,no-resolve
 IP-CIDR,42.99.128.0/17,JP,no-resolve
 IP-CIDR,43.108.128.0/17,JP,no-resolve
 IP-CIDR,43.116.176.0/21,JP,no-resolve
+IP-CIDR,43.127.128.0/18,JP,no-resolve
 IP-CIDR,43.128.224.0/19,JP,no-resolve
 IP-CIDR,43.130.224.0/19,JP,no-resolve
 IP-CIDR,43.133.0.0/19,JP,no-resolve

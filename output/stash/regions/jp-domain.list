@@ -1,7 +1,7 @@
 # RuleNova — Japan
 # Variant  : domain
 # Format   : Clash/Mihomo/Stash text
-# Generated: 2026-12-02T15:23:36Z
+# Generated: 2026-12-21T14:38:47Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -12,8 +12,8 @@ airregi.jp
 amazon.co.jp
 ameba.jp
 ana.co.jp
-anadf.com
 anime-manga.jp
+aobagakuen.or.jp
 asahi.com
 asahishimbun-saiyou.com
 au.com
@@ -54,14 +54,15 @@ e-gov.go.jp
 e-ninbai.jp
 env.go.jp
 eposcard.co.jp
+eurokn.com
 expomikke.jp
 ezweb.ne.jp
 fastretailing.com
 fsa.go.jp
 fujitsu.com
 geniee.jp
+geocities.jp
 gjdsc.or.kr
-gjsad.or.kr
 golf-jalan.net
 gov-online.go.jp
 gurunavi.com
@@ -224,11 +225,9 @@ taisyokustep.co.jp
 takashimaya.co.jp
 tbs.co.jp
 tepco.co.jp
-timesbiz.jp
 timescar.jp
 timesclub.jp
 timesmobi.co.jp
-timespay.jp
 timessupport.co.jp
 titech.ac.jp
 tohoku.ac.jp
@@ -265,8 +264,10 @@ xn--wgv71a119e.jp
 xserver.co.jp
 xserver.ne.jp
 yahoo.co.jp
+yahoo.jp
 yamada-denki.jp
 yc1.co.jp
+yj.pn
 yjtag.jp
 ymobile.jp
 ync.ne.jp

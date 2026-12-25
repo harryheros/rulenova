@@ -143,4 +143,4 @@ Development: `python3 sources/scripts/build_rules.py --repo-root .`, then `valid
 
 Data powered by [IPNova](https://github.com/harryheros/ipnova) and [DomainNova](https://github.com/harryheros/domainnova).
 
-Part of the [Nova infrastructure toolkit](https://github.com/harryheros).
+Part of the [Nova family](https://github.com/harryheros).

@@ -9,7 +9,9 @@ RuleNova keeps routing decisions abstract:
   those clients commonly expect a policy column inside imported rules.
 
 The build always recreates output/ unless --keep-output is passed, so stale
-variants such as old direct/proxy folders cannot survive accidentally.
+variants such as old direct/proxy folders cannot survive accidentally. It
+writes to output.new/, reads every file back (validate_output.py) and only
+then replaces output/, so a build that fails leaves the last one as it was.
 """
 
 from __future__ import annotations
@@ -17,11 +19,13 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import hashlib
+import http.client
 import ipaddress
 import json
 import logging
 import re
 import shutil
+import subprocess
 import sys
 import time
 import urllib.error
@@ -29,15 +33,29 @@ import urllib.request
 from collections.abc import Callable
 from pathlib import Path
 
-__version__ = "2.3.0"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import validate_output  # noqa: E402
+
+__version__ = "2.3.1"
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 LOG = logging.getLogger("rulenova")
 
-DOMAINNOVA_BASE = "https://raw.githubusercontent.com/harryheros/domainnova/main/dist"
-IPNOVA_BASE = "https://raw.githubusercontent.com/harryheros/ipnova/main/output/plain"
-# IPv6 comes from IPNova's global dataset (registry data, history-free data branch).
-IPNOVA_V6_BASE = "https://raw.githubusercontent.com/harryheros/ipnova/data/country/ipv6"
+# What each region is built from: repository, branch, file. IPv6 comes from
+# IPNova's global dataset (registry data, history-free data branch).
+UPSTREAMS = {
+    "domains": ("domainnova", "main", "dist/domains_{region}.txt"),
+    "ipv4": ("ipnova", "main", "output/plain/{REGION}.txt"),
+    "ipv6": ("ipnova", "data", "country/ipv6/{REGION}.txt"),
+}
+BRANCHES = {kind: branch for kind, (_, branch, _) in UPSTREAMS.items()}
+
+
+def upstream_url(kind: str, region: str, ref: str) -> str:
+    repo, _, file = UPSTREAMS[kind]
+    file = file.format(region=region.lower(), REGION=region)
+    return f"https://raw.githubusercontent.com/harryheros/{repo}/{ref}/{file}"
+
 
 REGIONS = ("CN", "HK", "TW", "MO", "JP", "KR", "SG")
 GLOBAL_REGIONS = ("HK", "TW", "MO", "JP", "KR", "SG")
@@ -184,7 +202,7 @@ def fetch_text(url: str) -> list[str]:
             if 400 <= exc.code < 500 and exc.code != 429:
                 raise
             last = exc
-        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError) as exc:
             last = exc
         if attempt < FETCH_ATTEMPTS:
             LOG.info("  retry %d/%d after: %s", attempt, FETCH_ATTEMPTS - 1, last)
@@ -192,31 +210,61 @@ def fetch_text(url: str) -> list[str]:
     raise last
 
 
-def fetch_region(region: str) -> tuple[list[str], list[str]]:
-    """Fetch one region's domain + CIDR data with isolated error handling.
+class BuildRefusedError(RuntimeError):
+    """The build stops, and output/ stays as it was."""
 
-    Each upstream is fetched independently so a transient failure on one
-    source does not break the other. Cleansing drop rates above 20% emit a
-    WARNING so silent upstream format changes surface during CI rather than
-    after rules are already published.
+
+class UpstreamError(BuildRefusedError):
+    """Something a region is built from could not be had."""
+
+
+def pin_upstreams() -> dict[str, str]:
+    """The commit each upstream branch is at now.
+
+    A build reads all its files from these commits. A branch URL can answer
+    with a copy up to five minutes old, file by file, so a build started
+    right after IPNova's or DomainNova's could mix two of their versions, or
+    miss the new one. The commits are recorded in meta.json.
     """
-    try:
-        raw_domains = fetch_text(f"{DOMAINNOVA_BASE}/domains_{region.lower()}.txt")
-    except Exception as exc:
-        LOG.warning("  [%s] domain fetch failed: %s", region, exc)
-        raw_domains = []
+    commits: dict[tuple[str, str], str] = {}
+    for repo, branch, _ in UPSTREAMS.values():
+        if (repo, branch) in commits:
+            continue
+        url = f"https://github.com/harryheros/{repo}"
+        for attempt in range(1, FETCH_ATTEMPTS + 1):
+            try:
+                got = subprocess.run(["git", "ls-remote", "--exit-code", url, f"refs/heads/{branch}"],
+                                     capture_output=True, text=True, timeout=60, check=True).stdout.split()
+                break
+            except (OSError, subprocess.SubprocessError) as exc:
+                if attempt == FETCH_ATTEMPTS:
+                    raise UpstreamError(f"cannot read the {branch} branch of {url}: {exc}") from exc
+                time.sleep(5 * attempt)
+        if not re.fullmatch(r"[0-9a-f]{40,64}", got[0]):
+            raise UpstreamError(f"no commit for the {branch} branch of {url}")
+        commits[repo, branch] = got[0]
+    return {kind: commits[repo, branch] for kind, (repo, branch, _) in UPSTREAMS.items()}
 
-    try:
-        raw_cidrs = fetch_text(f"{IPNOVA_BASE}/{region}.txt")
-    except Exception as exc:
-        LOG.warning("  [%s] CIDR fetch failed: %s", region, exc)
-        raw_cidrs = []
 
-    try:
-        raw_cidrs6 = fetch_text(f"{IPNOVA_V6_BASE}/{region}.txt")
-    except Exception as exc:
-        LOG.warning("  [%s] IPv6 CIDR fetch failed: %s", region, exc)
-        raw_cidrs6 = []
+def fetch_region(region: str, refs: dict[str, str] = BRANCHES) -> tuple[list[str], list[str]]:
+    """Fetch one region's domains and CIDRs; refs: the commit or branch of each.
+
+    A download that fails stops the build, --allow-shrink or not: until 2.3.0
+    it counted as an empty list, which only the comparison with the last
+    build could catch. Cleansing drop rates above 20% emit a WARNING so silent
+    upstream format changes surface during CI rather than after rules are
+    already published.
+    """
+    raw: dict[str, list[str]] = {}
+    failed = []
+    for kind in UPSTREAMS:
+        try:
+            raw[kind] = fetch_text(upstream_url(kind, region, refs[kind]))
+        except Exception as exc:
+            failed.append(f"{region} {kind}: {exc}")
+    if failed:
+        raise UpstreamError("download failed: " + "; ".join(failed))
+    raw_domains, raw_cidrs, raw_cidrs6 = raw["domains"], raw["ipv4"], raw["ipv6"]
 
     domains = unique_sorted([d for d in map(clean_domain, raw_domains) if d])
     cidrs4 = [c for c in map(clean_cidr, raw_cidrs) if c and not is_v6(c)]
@@ -267,7 +315,10 @@ def write_text(path: Path, lines: list[str]) -> Path:
 
 def clash_payload(domains: list[str], cidrs: list[str], variant: str) -> list[str]:
     if variant == "domain":
-        return domains
+        # behavior: domain matches a bare name exactly; "+." is the name and
+        # everything under it. Bare until 2.3.0: taobao.com matched, but not
+        # www.taobao.com.
+        return [f"+.{d}" for d in domains]
     if variant == "ip":
         return cidrs
     return [f"DOMAIN-SUFFIX,{d}" for d in domains] + [f"{ip_rule(c)},{c},no-resolve" for c in cidrs]
@@ -356,25 +407,18 @@ def write_loon(out_dir: Path, name: str, label: str, policy: str,
 def write_singbox(out_dir: Path, name: str, label: str, policy: str,
                   domains: list[str], cidrs: list[str], generated_at: str,
                   variant: str = "combined") -> Path:
+    """sing-box source rule-set. Only the keys sing-box knows: it refuses a
+    file with any other, and until 2.3.0 a "metadata" key kept every one of
+    these from loading. JSON has no comments, so label, time and policy are in
+    meta.json only."""
+    del label, policy, generated_at
     rule: dict[str, list[str]] = {}
     if variant in {"combined", "domain"} and domains:
         rule["domain_suffix"] = domains
     if variant in {"combined", "ip"} and cidrs:
         rule["ip_cidr"] = cidrs
 
-    data = {
-        "version": 2,
-        "metadata": {
-            "label": label,
-            "variant": variant,
-            "suggested_policy": policy,
-            "generated": generated_at,
-            "domains": len(domains) if variant in {"combined", "domain"} else 0,
-            "cidrs": len(cidrs) if variant in {"combined", "ip"} else 0,
-            "source": "https://github.com/harryheros/rulenova",
-        },
-        "rules": [rule] if rule else [],
-    }
+    data = {"version": 2, "rules": [rule] if rule else []}
     path = out_dir / f"{name}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -417,7 +461,8 @@ def write_ruleset(out_root: Path, name: str, label: str, policy: str,
                 LOG.info("  [%s] %s", shown_dir, path.name)
 
 
-def write_meta(repo_root: Path, stats: dict[str, dict[str, int]], generated_at: str) -> None:
+def write_meta(out_dir: Path, stats: dict[str, dict[str, int]], generated_at: str,
+               commits: dict[str, str]) -> None:
     meta = {
         "schema_version": "2.1",
         "project": "rulenova",
@@ -433,15 +478,17 @@ def write_meta(repo_root: Path, stats: dict[str, dict[str, int]], generated_at: 
         "regions": stats,
         "global_regions": list(GLOBAL_REGIONS),
         "formats": sorted(FORMATS.keys()),
+        "upstream": {
+            kind: {"repository": f"https://github.com/harryheros/{repo}", "branch": branch, "commit": commits[kind]}
+            for kind, (repo, branch, _) in UPSTREAMS.items()
+        },
     }
-    out = repo_root / "output" / "meta.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
+    out = out_dir / "meta.json"
     out.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     LOG.info("Wrote %s", out)
 
 
-def write_checksums(repo_root: Path) -> None:
-    out_dir = repo_root / "output"
+def write_checksums(out_dir: Path) -> None:
     lines: list[str] = []
     for path in sorted(out_dir.rglob("*")):
         if path.is_file() and path.name not in {"checksums.txt", "meta.json"}:
@@ -458,18 +505,23 @@ def write_checksums(repo_root: Path) -> None:
 MAX_SHRINK = 0.5
 
 
-class ShrinkGuardError(RuntimeError):
+class ShrinkGuardError(BuildRefusedError):
     """Raised when fetched data collapsed compared with the last build."""
 
 
 def load_previous_stats(out_root: Path) -> dict[str, dict[str, int]]:
+    """The last build's counts; {} when there was none. A last build whose
+    meta.json cannot be read is not a first build: comparing with nothing
+    would switch the guard off."""
     meta_path = out_root / "meta.json"
-    try:
-        meta = json.loads(meta_path.read_text(encoding="utf-8"))
-        regions = meta.get("regions") or {}
-        return {k: v for k, v in regions.items() if isinstance(v, dict)}
-    except (OSError, ValueError):
+    if not out_root.is_dir() or not any(out_root.iterdir()):
         return {}
+    try:
+        regions = json.loads(meta_path.read_text(encoding="utf-8"))["regions"]
+        return {r: {k: int(v) for k, v in regions[r].items()} for r in REGIONS}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        raise ShrinkGuardError(f"the last build's counts cannot be read from {meta_path}: "
+                               f"{type(exc).__name__}: {exc}") from exc
 
 
 def check_shrink(previous: dict[str, dict[str, int]],
@@ -477,12 +529,10 @@ def check_shrink(previous: dict[str, dict[str, int]],
                  max_shrink: float = MAX_SHRINK) -> list[str]:
     """Return human-readable problems where a region collapsed.
 
-    fetch_region() deliberately tolerates a failed upstream (so one bad
-    source doesn't break the other), and v2.1 then deleted output/ and
-    published whatever came back. A failed or truncated download of
-    ipnova/domainnova therefore shipped rule sets with the IP or domain
-    half missing, as long as a handful of entries remained. This gate runs
-    after fetching and *before* output/ is touched.
+    v2.1 published whatever came back, so a truncated download of
+    ipnova/domainnova shipped rule sets with the IP or domain half missing,
+    as long as a handful of entries remained. This gate runs after fetching
+    and before anything is written.
     """
     problems = []
     for region in REGIONS:
@@ -495,41 +545,79 @@ def check_shrink(previous: dict[str, dict[str, int]],
     return problems
 
 
+def replace_output(new: Path, out_root: Path, old: Path) -> None:
+    """Put new in place of out_root; on failure out_root is as before."""
+    if out_root.exists():
+        out_root.rename(old)
+    try:
+        new.rename(out_root)
+    except OSError:
+        if old.exists():
+            old.rename(out_root)
+        raise
+    shutil.rmtree(old, ignore_errors=True)
+
+
 def build(repo_root: Path, *, keep_output: bool = False,
           allow_shrink: bool = False) -> None:
     out_root = repo_root / "output"
+    stage, old = repo_root / "output.new", repo_root / "output.old"
+    if old.exists() and not out_root.exists():
+        old.rename(out_root)  # a build was cut off between the two renames
+    for left_over in (stage, old):
+        if left_over.exists():
+            shutil.rmtree(left_over)
     generated_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     LOG.info("RuleNova %s build — %s", __version__, generated_at)
     LOG.info("Repo root: %s", repo_root)
 
+    try:
+        previous = load_previous_stats(out_root)
+    except ShrinkGuardError as exc:
+        if not allow_shrink:
+            raise ShrinkGuardError(f"{exc}. Re-run with --allow-shrink to build without comparing.") from exc
+        LOG.warning("%s (continuing: --allow-shrink)", exc)
+        previous = {}
+
+    commits = pin_upstreams()
     all_domains: dict[str, list[str]] = {}
     all_cidrs: dict[str, list[str]] = {}
     stats: dict[str, dict[str, int]] = {}
 
     for region in REGIONS:
         LOG.info("\n── %s (%s) ──", region, REGION_NAMES[region])
-        domains, cidrs = fetch_region(region)
+        domains, cidrs = fetch_region(region, commits)
         all_domains[region] = domains
         all_cidrs[region] = cidrs
         n6 = sum(1 for c in cidrs if is_v6(c))
         stats[region] = {"domains": len(domains), "cidrs": len(cidrs) - n6, "cidrs6": n6}
         LOG.info("  domains=%d, cidrs=%d, cidrs6=%d", len(domains), len(cidrs) - n6, n6)
 
-    # Publish gate: compare with the last good build *before* touching output/.
-    problems = check_shrink(load_previous_stats(out_root), stats)
+    # Publish gate: compare with the last good build before writing anything.
+    problems = check_shrink(previous, stats)
     if problems:
         msg = ("upstream data collapsed compared with the last published build "
                f"(> {MAX_SHRINK:.0%} drop): " + "; ".join(problems))
         if not allow_shrink:
-            raise ShrinkGuardError(msg + " — output/ left unchanged. "
-                                         "Re-run with --allow-shrink if this is intended.")
+            raise ShrinkGuardError(msg + ". Re-run with --allow-shrink if this is intended.")
         LOG.warning("%s (continuing: --allow-shrink)", msg)
 
-    if out_root.exists() and not keep_output:
-        shutil.rmtree(out_root)
-    out_root.mkdir(parents=True, exist_ok=True)
+    try:
+        if keep_output and out_root.exists():
+            shutil.copytree(out_root, stage)
+        write_output(stage, all_domains, all_cidrs, stats, generated_at, commits)
+        errors = validate_output.check_contents(stage, extra_files=keep_output)
+        if errors:
+            raise BuildRefusedError("the finished files are wrong: " + "; ".join(errors[:10]))
+        replace_output(stage, out_root, old)
+    finally:
+        shutil.rmtree(stage, ignore_errors=True)
+    LOG.info("\nBuild complete.")
 
+
+def write_output(out_root: Path, all_domains: dict[str, list[str]], all_cidrs: dict[str, list[str]],
+                 stats: dict[str, dict[str, int]], generated_at: str, commits: dict[str, str]) -> None:
     LOG.info("\n── Tier 1: China / Global ──")
     write_ruleset(out_root, "china", "China Mainland", POLICY_CHINA,
                   all_domains["CN"], all_cidrs["CN"], generated_at)
@@ -546,9 +634,8 @@ def build(repo_root: Path, *, keep_output: bool = False,
         write_ruleset(out_root, region.lower(), REGION_NAMES[region], REGION_POLICY[region],
                       all_domains[region], all_cidrs[region], generated_at, subdir="regions")
 
-    write_meta(repo_root, stats, generated_at)
-    write_checksums(repo_root)
-    LOG.info("\nBuild complete.")
+    write_meta(out_root, stats, generated_at, commits)
+    write_checksums(out_root)
 
 
 def parse_args(argv: list[str]) -> argparse.Namespace:
@@ -566,8 +653,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         build(repo_root.resolve(), keep_output=args.keep_output,
               allow_shrink=args.allow_shrink)
-    except ShrinkGuardError as exc:
-        LOG.error("Build refused: %s", exc)
+    except BuildRefusedError as exc:
+        LOG.error("Build refused, output/ left unchanged: %s", exc)
         return 1
     return 0
 

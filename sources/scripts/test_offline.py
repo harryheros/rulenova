@@ -9,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_rules import (  # noqa: E402
@@ -71,7 +72,8 @@ class TestClashProviderFormats(WriterCase):
 
     def test_domain_variant_is_plain_domain_provider(self) -> None:
         path = write_clash_text(self.out, "china-domain", "China", POLICY_CHINA, SAMPLE_DOMAINS, [], GENERATED_AT, "domain")
-        self.assertEqual(rule_lines(path), SAMPLE_DOMAINS)
+        # "+." so that subdomains match too: behavior: domain is exact without.
+        self.assertEqual(rule_lines(path), ["+.example.com", "+.test.org"])
 
     def test_ip_variant_is_plain_cidr_provider(self) -> None:
         path = write_clash_yaml(self.out, "china-ip", "China", POLICY_CHINA, [], SAMPLE_CIDRS, GENERATED_AT, "ip")
@@ -110,7 +112,7 @@ class TestSingBox(WriterCase):
         path = write_singbox(self.out, "china", "China", POLICY_CHINA, SAMPLE_DOMAINS, SAMPLE_CIDRS, GENERATED_AT)
         data = json.loads(path.read_text(encoding="utf-8"))
         self.assertEqual(data["version"], 2)
-        self.assertEqual(data["metadata"]["suggested_policy"], POLICY_CHINA)
+        self.assertEqual(set(data), {"version", "rules"})  # sing-box refuses any other key
         self.assertEqual(data["rules"][0]["domain_suffix"], SAMPLE_DOMAINS)
         self.assertEqual(data["rules"][0]["ip_cidr"], SAMPLE_CIDRS)
 
@@ -122,41 +124,21 @@ class TestSingBox(WriterCase):
 
 
 class TestFetchRegionResilience(unittest.TestCase):
-    """fetch_region must isolate per-source failures and warn on high drop rates."""
+    """fetch_region stops on a failed download and warns on high drop rates."""
 
-    def test_domain_fetch_failure_does_not_break_cidr(self) -> None:
+    def test_a_failed_download_stops_the_build(self) -> None:
+        # Until 2.3.0 it counted as an empty list. What stopped the build was
+        # the comparison with the last one, which --allow-shrink turns off.
         import build_rules as br
-        original = br.fetch_text
+        for part, named in (("domains_", "CN domains"), ("/plain/", "CN ipv4"), ("/ipv6/", "CN ipv6")):
+            def fail(url: str) -> list[str]:
+                if part in url:
+                    raise RuntimeError("simulated upstream failure")
+                return ["example.com"] if "domains_" in url else ["1.2.3.0/24"]
 
-        def selective_fail(url: str) -> list[str]:
-            if "domains_" in url:
-                raise RuntimeError("simulated upstream failure")
-            return ["1.2.3.0/24", "10.0.0.0/8"]
-
-        br.fetch_text = selective_fail
-        try:
-            domains, cidrs = br.fetch_region("CN")
-        finally:
-            br.fetch_text = original
-        self.assertEqual(domains, [])
-        self.assertEqual(cidrs, ["1.2.3.0/24", "10.0.0.0/8"])
-
-    def test_cidr_fetch_failure_does_not_break_domain(self) -> None:
-        import build_rules as br
-        original = br.fetch_text
-
-        def selective_fail(url: str) -> list[str]:
-            if url.endswith("/CN.txt"):
-                raise RuntimeError("simulated upstream failure")
-            return ["example.com", "test.org"]
-
-        br.fetch_text = selective_fail
-        try:
-            domains, cidrs = br.fetch_region("CN")
-        finally:
-            br.fetch_text = original
-        self.assertEqual(domains, ["example.com", "test.org"])
-        self.assertEqual(cidrs, [])
+            with self.subTest(part=part), patch.object(br, "fetch_text", fail):
+                with self.assertRaisesRegex(br.UpstreamError, f"^download failed: {named}: simulated"):
+                    br.fetch_region("CN")
 
     def test_high_drop_rate_emits_warning(self) -> None:
         import build_rules as br
@@ -197,18 +179,17 @@ class TestShrinkGuard(unittest.TestCase):
         import build_rules as br
         self.assertEqual(br.check_shrink({}, {r: {"domains": 0, "cidrs": 0} for r in REGIONS}), [])
 
-    def _fake_build(self, root: Path, per_region: tuple[int, int], allow: bool = False) -> None:
+    def _fake_build(self, root: Path, per_region: tuple[int, int], allow: bool = False, **options) -> None:
         import build_rules as br
         n_dom, n_cidr = per_region
-        original = br.fetch_region
-        br.fetch_region = lambda region: (
-            [f"d{i}.{region.lower()}-example.com" for i in range(n_dom)],
-            [f"10.{i // 256}.{i % 256}.0/24" for i in range(n_cidr)],
-        )
-        try:
-            br.build(root, allow_shrink=allow)
-        finally:
-            br.fetch_region = original
+
+        def region_data(region, refs):
+            return ([f"d{i}.{region.lower()}-example.com" for i in range(n_dom)],
+                    [f"10.{i // 256}.{i % 256}.0/24" for i in range(n_cidr)])
+
+        with patch.object(br, "fetch_region", region_data), \
+                patch.object(br, "pin_upstreams", lambda: dict.fromkeys(br.UPSTREAMS, "a" * 40)):
+            br.build(root, allow_shrink=allow, **options)
 
     def test_build_refuses_and_keeps_last_good_output(self) -> None:
         import logging
@@ -275,7 +256,7 @@ class TestIPv6(WriterCase):
                                            GENERATED_AT).read_text(encoding="utf-8"))
         self.assertEqual(data["rules"][0]["ip_cidr"], self.CIDRS)
 
-    def test_fetch_region_merges_ipv6_and_tolerates_missing(self) -> None:
+    def test_fetch_region_merges_ipv6(self) -> None:
         import build_rules as br
         original = br.fetch_text
 
@@ -289,17 +270,9 @@ class TestIPv6(WriterCase):
         br.fetch_text = fake
         try:
             _, cidrs = br.fetch_region("CN")
-
-            def no_v6(url: str) -> list[str]:
-                if "/ipv6/" in url:
-                    raise RuntimeError("404")
-                return fake(url)
-            br.fetch_text = no_v6
-            _, only4 = br.fetch_region("CN")
         finally:
             br.fetch_text = original
         self.assertEqual(cidrs, ["1.0.1.0/24", "2400:da00::/32", "240e::/20"])
-        self.assertEqual(only4, ["1.0.1.0/24"])
 
     def test_shrink_guard_covers_ipv6(self) -> None:
         import build_rules as br

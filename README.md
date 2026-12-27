@@ -2,7 +2,7 @@
 
 > Region-based rule sets built from IPNova and DomainNova data, updated weekly.
 
-[![Version](https://img.shields.io/badge/version-v2.3.0-blue.svg)](https://github.com/harryheros/rulenova/releases)
+[![Version](https://img.shields.io/badge/version-v2.3.1-blue.svg)](https://github.com/harryheros/rulenova/releases)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-blue.svg)](#license)
 [![Weekly update](https://github.com/harryheros/rulenova/actions/workflows/update.yml/badge.svg)](https://github.com/harryheros/rulenova/actions/workflows/update.yml)
 
@@ -89,7 +89,7 @@ rules:
   - RULE-SET,rulenova-china,China
 ```
 
-For the split variants use `behavior: domain` (`*-domain.list`) and `behavior: ipcidr` (`*-ip.list`, add `no-resolve` to the rule).
+For the split variants use `behavior: domain` (`*-domain.list`, where `+.example.com` is the domain and everything under it) and `behavior: ipcidr` (`*-ip.list`, add `no-resolve` to the rule).
 
 **Surge**
 
@@ -119,7 +119,7 @@ filter_remote=https://raw.githubusercontent.com/harryheros/rulenova/main/output/
 }
 ```
 
-`China` here is the tag of an outbound you define, such as a `selector`, like the policy groups in the other clients.
+The files need sing-box 1.10 or later. `China` here is the tag of an outbound you define, such as a `selector`, like the policy groups in the other clients.
 
 ## Extras
 
@@ -131,7 +131,8 @@ filter_remote=https://raw.githubusercontent.com/harryheros/rulenova/main/output/
 ## Updates and data
 
 - Every Monday 06:00 UTC, after IPNova and DomainNova finish their weekly update.
-- If any region loses more than half of its domains or CIDRs, usually a failed upstream download, the build is refused and the previous rules stay online.
+- If a download fails, or any region loses more than half of its domains or CIDRs, the build is refused and the previous rules stay online.
+- Every file is read back before it is published: all clients must get the same domains and CIDRs, in lines they can read. `output/meta.json` names the IPNova and DomainNova commits a build was made from.
 - Domain and IP data from [IPNova](https://github.com/harryheros/ipnova) and [DomainNova](https://github.com/harryheros/domainnova), based on public registry and routing data.
 - Rules reflect registration and routing data, not real-time traffic or exact service ownership.
 

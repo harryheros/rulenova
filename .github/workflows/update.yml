@@ -41,6 +41,7 @@ jobs:
       - name: Run tests
         run: |
           python3 sources/scripts/test_offline.py
+          python3 sources/scripts/test_outputs.py
           node sources/scripts/test_geocheck.js
           node sources/scripts/test_parser.js
           python3 sources/scripts/test_icons.py
@@ -122,9 +123,9 @@ jobs:
               `**Workflow run:** ${runUrl}`,
               '',
               'Possible causes:',
-              '- ipnova / domainnova data unavailable, or a region collapsed by more than 50%',
+              '- ipnova / domainnova could not be downloaded, or a region collapsed by more than 50%',
               '  (the build refuses to publish; the last good rules stay online)',
-              '- Output validation failed',
+              '- The finished files failed their check: a client could not read one, or two disagree',
               '- Git push conflict',
               '',
               'If a large drop is intended, re-run manually with allow_shrink = yes.',

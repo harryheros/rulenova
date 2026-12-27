@@ -1,7 +1,7 @@
 # RuleNova — Taiwan
 # Variant  : ip
 # Format   : Surge RULE-SET
-# Generated: 2026-12-21T14:38:47Z
+# Generated: 2026-12-27T02:06:21Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -34,7 +34,8 @@ IP-CIDR,103.117.4.0/22,no-resolve
 IP-CIDR,103.117.40.0/22,no-resolve
 IP-CIDR,103.118.148.0/23,no-resolve
 IP-CIDR,103.118.24.0/22,no-resolve
-IP-CIDR,103.119.212.0/22,no-resolve
+IP-CIDR,103.119.212.0/24,no-resolve
+IP-CIDR,103.119.214.0/23,no-resolve
 IP-CIDR,103.120.148.0/22,no-resolve
 IP-CIDR,103.122.116.0/22,no-resolve
 IP-CIDR,103.122.124.0/22,no-resolve
@@ -154,7 +155,6 @@ IP-CIDR,103.162.84.0/23,no-resolve
 IP-CIDR,103.164.130.0/23,no-resolve
 IP-CIDR,103.166.81.0/24,no-resolve
 IP-CIDR,103.167.250.0/23,no-resolve
-IP-CIDR,103.168.154.0/23,no-resolve
 IP-CIDR,103.169.106.0/23,no-resolve
 IP-CIDR,103.169.126.0/23,no-resolve
 IP-CIDR,103.169.46.0/23,no-resolve
@@ -190,7 +190,7 @@ IP-CIDR,103.191.181.0/24,no-resolve
 IP-CIDR,103.191.20.0/22,no-resolve
 IP-CIDR,103.196.129.0/24,no-resolve
 IP-CIDR,103.196.131.0/24,no-resolve
-IP-CIDR,103.196.172.0/22,no-resolve
+IP-CIDR,103.196.172.0/23,no-resolve
 IP-CIDR,103.197.158.0/23,no-resolve
 IP-CIDR,103.197.172.0/22,no-resolve
 IP-CIDR,103.198.152.0/23,no-resolve
@@ -448,7 +448,7 @@ IP-CIDR,160.191.4.0/23,no-resolve
 IP-CIDR,160.191.8.0/23,no-resolve
 IP-CIDR,160.236.254.0/23,no-resolve
 IP-CIDR,160.25.104.0/23,no-resolve
-IP-CIDR,160.25.220.0/23,no-resolve
+IP-CIDR,160.25.221.0/24,no-resolve
 IP-CIDR,160.250.98.0/23,no-resolve
 IP-CIDR,160.30.210.0/23,no-resolve
 IP-CIDR,160.30.78.0/23,no-resolve
@@ -460,7 +460,6 @@ IP-CIDR,161.248.44.0/23,no-resolve
 IP-CIDR,162.4.120.0/23,no-resolve
 IP-CIDR,162.4.236.0/23,no-resolve
 IP-CIDR,162.4.92.0/24,no-resolve
-IP-CIDR,163.128.120.0/23,no-resolve
 IP-CIDR,163.128.172.0/23,no-resolve
 IP-CIDR,163.128.192.0/23,no-resolve
 IP-CIDR,163.128.76.0/23,no-resolve
@@ -937,7 +936,6 @@ IP-CIDR6,2402:4920::/32,no-resolve
 IP-CIDR6,2402:4d20::/32,no-resolve
 IP-CIDR6,2402:4de0::/32,no-resolve
 IP-CIDR6,2402:4f20::/32,no-resolve
-IP-CIDR6,2402:55a0::/32,no-resolve
 IP-CIDR6,2402:5ca0::/32,no-resolve
 IP-CIDR6,2402:5da0::/32,no-resolve
 IP-CIDR6,2402:6420::/32,no-resolve

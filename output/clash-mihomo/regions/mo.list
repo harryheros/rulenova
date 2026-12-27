@@ -1,7 +1,7 @@
 # RuleNova — Macau
 # Variant  : combined
 # Format   : Clash/Mihomo/Stash text
-# Generated: 2026-12-21T14:38:47Z
+# Generated: 2026-12-27T02:06:21Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -38,6 +38,7 @@ DOMAIN-SUFFIX,macau-airport.com
 DOMAIN-SUFFIX,macau.com
 DOMAIN-SUFFIX,macaudaily.com
 DOMAIN-SUFFIX,macaudailytimes.com.mo
+DOMAIN-SUFFIX,macaugoodhands.com
 DOMAIN-SUFFIX,macauhub.com
 DOMAIN-SUFFIX,macaumemory.mo
 DOMAIN-SUFFIX,macaupass.com

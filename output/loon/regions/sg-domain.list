@@ -2,7 +2,7 @@
 # Variant  : domain
 # Format   : Loon
 # Policy   : SG
-# Generated: 2026-12-21T14:38:47Z
+# Generated: 2026-12-27T02:06:21Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -11,11 +11,7 @@ DOMAIN-SUFFIX,8world.com,SG
 DOMAIN-SUFFIX,99.co,SG
 DOMAIN-SUFFIX,9939.com,SG
 DOMAIN-SUFFIX,agoda.com,SG
-DOMAIN-SUFFIX,alibabacloud.com,SG
-DOMAIN-SUFFIX,ant-intl.com,SG
-DOMAIN-SUFFIX,antom.com,SG
-DOMAIN-SUFFIX,bettrfinance.com,SG
-DOMAIN-SUFFIX,boloniglobal.com,SG
+DOMAIN-SUFFIX,biohyalux.com,SG
 DOMAIN-SUFFIX,carousell.com,SG
 DOMAIN-SUFFIX,carousell.sg,SG
 DOMAIN-SUFFIX,changiairport.com,SG
@@ -23,51 +19,54 @@ DOMAIN-SUFFIX,channelnewsasia.com,SG
 DOMAIN-SUFFIX,chinatourdepot.com,SG
 DOMAIN-SUFFIX,coldstorage.com.sg,SG
 DOMAIN-SUFFIX,comfortdelgro.com,SG
+DOMAIN-SUFFIX,cpzs.org,SG
 DOMAIN-SUFFIX,ctsho.com,SG
-DOMAIN-SUFFIX,daraz.com.bd,SG
-DOMAIN-SUFFIX,daraz.com.np,SG
-DOMAIN-SUFFIX,daraz.lk,SG
-DOMAIN-SUFFIX,daraz.pk,SG
 DOMAIN-SUFFIX,dbs.com.sg,SG
+DOMAIN-SUFFIX,douxie.com,SG
+DOMAIN-SUFFIX,dps.org.hk,SG
 DOMAIN-SUFFIX,fairprice.com.sg,SG
 DOMAIN-SUFFIX,foodpanda.sg,SG
+DOMAIN-SUFFIX,garena.sg,SG
+DOMAIN-SUFFIX,globalnews-union.com,SG
 DOMAIN-SUFFIX,gov.sg,SG
 DOMAIN-SUFFIX,grab.com,SG
 DOMAIN-SUFFIX,gxrcu.com,SG
 DOMAIN-SUFFIX,hangseng.com.cn,SG
+DOMAIN-SUFFIX,hkcd.com,SG
 DOMAIN-SUFFIX,hksh.com,SG
 DOMAIN-SUFFIX,hsbcjt.cn,SG
 DOMAIN-SUFFIX,huatian.net,SG
+DOMAIN-SUFFIX,hxblzt.com,SG
 DOMAIN-SUFFIX,incinemas.com.sg,SG
 DOMAIN-SUFFIX,innity.com,SG
 DOMAIN-SUFFIX,jobstreet.com.sg,SG
-DOMAIN-SUFFIX,kalebooster.com,SG
-DOMAIN-SUFFIX,lazada.co.id,SG
-DOMAIN-SUFFIX,lazada.co.th,SG
-DOMAIN-SUFFIX,lazada.com,SG
-DOMAIN-SUFFIX,lazada.com.my,SG
-DOMAIN-SUFFIX,lazada.com.ph,SG
+DOMAIN-SUFFIX,kboxgame.com,SG
+DOMAIN-SUFFIX,kuai8.com,SG
 DOMAIN-SUFFIX,lazada.sg,SG
-DOMAIN-SUFFIX,lazada.vn,SG
-DOMAIN-SUFFIX,lazlogistics.sg,SG
 DOMAIN-SUFFIX,londonermacao.com,SG
 DOMAIN-SUFFIX,m1.com.sg,SG
 DOMAIN-SUFFIX,marmot-cloud.com,SG
+DOMAIN-SUFFIX,memuplay.com,SG
 DOMAIN-SUFFIX,mingdong.com,SG
+DOMAIN-SUFFIX,moomoo.com,SG
 DOMAIN-SUFFIX,mothership.sg,SG
+DOMAIN-SUFFIX,mz6.net,SG
 DOMAIN-SUFFIX,nameschina.com,SG
+DOMAIN-SUFFIX,ngacn.cc,SG
 DOMAIN-SUFFIX,ntu.edu.sg,SG
 DOMAIN-SUFFIX,nus.edu.sg,SG
 DOMAIN-SUFFIX,ocbc.com,SG
 DOMAIN-SUFFIX,ocbc.com.cn,SG
 DOMAIN-SUFFIX,ocbc.com.my,SG
 DOMAIN-SUFFIX,ocbc.com.sg,SG
+DOMAIN-SUFFIX,onnoon.com,SG
+DOMAIN-SUFFIX,openatom.org,SG
 DOMAIN-SUFFIX,oschk.org,SG
+DOMAIN-SUFFIX,paopaoche.net,SG
 DOMAIN-SUFFIX,parisianmacao.com,SG
 DOMAIN-SUFFIX,posb.com.sg,SG
 DOMAIN-SUFFIX,propertyguru.com.sg,SG
 DOMAIN-SUFFIX,psa.sg,SG
-DOMAIN-SUFFIX,qwencloud.com,SG
 DOMAIN-SUFFIX,rednote.com,SG
 DOMAIN-SUFFIX,sandsmacao.com,SG
 DOMAIN-SUFFIX,sandsresortsmacao.com,SG
@@ -78,7 +77,6 @@ DOMAIN-SUFFIX,sentosa.com.sg,SG
 DOMAIN-SUFFIX,sgix.sg,SG
 DOMAIN-SUFFIX,sgnic.sg,SG
 DOMAIN-SUFFIX,sgx.com,SG
-DOMAIN-SUFFIX,shop.com.mm,SG
 DOMAIN-SUFFIX,shopee.sg,SG
 DOMAIN-SUFFIX,shopeemobile.com,SG
 DOMAIN-SUFFIX,shuanghui.com,SG
@@ -92,21 +90,24 @@ DOMAIN-SUFFIX,spgroup.com.sg,SG
 DOMAIN-SUFFIX,sphdigital.com.sg,SG
 DOMAIN-SUFFIX,starhub.com,SG
 DOMAIN-SUFFIX,starteamec.com,SG
-DOMAIN-SUFFIX,stnn.cc,SG
 DOMAIN-SUFFIX,straitstimes.com,SG
 DOMAIN-SUFFIX,streetdirectory.com,SG
 DOMAIN-SUFFIX,sutd.edu.sg,SG
+DOMAIN-SUFFIX,szfw.org,SG
 DOMAIN-SUFFIX,tailg.com,SG
 DOMAIN-SUFFIX,tencentcloud.com,SG
 DOMAIN-SUFFIX,theplazamacao.com,SG
-DOMAIN-SUFFIX,tibetology.ac.cn,SG
 DOMAIN-SUFFIX,tibetpermit.com,SG
 DOMAIN-SUFFIX,tibettour.com,SG
+DOMAIN-SUFFIX,tineco.com.sg,SG
 DOMAIN-SUFFIX,todayonline.com,SG
 DOMAIN-SUFFIX,trip.com,SG
+DOMAIN-SUFFIX,ugc.edu.hk,SG
 DOMAIN-SUFFIX,uob.com.sg,SG
 DOMAIN-SUFFIX,visitsingapore.com,SG
 DOMAIN-SUFFIX,vivoglobal.com,SG
 DOMAIN-SUFFIX,wingontravel.com,SG
+DOMAIN-SUFFIX,wse.org,SG
 DOMAIN-SUFFIX,xiecheng.com,SG
 DOMAIN-SUFFIX,zaobao.com.sg,SG
+DOMAIN-SUFFIX,zz123.com,SG

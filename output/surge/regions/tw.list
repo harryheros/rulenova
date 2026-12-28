@@ -1,7 +1,7 @@
 # RuleNova — Taiwan
 # Variant  : combined
 # Format   : Surge RULE-SET
-# Generated: 2026-12-21T14:38:47Z
+# Generated: 2026-12-28T15:55:29Z
 # Source   : https://github.com/harryheros/rulenova
 #
 
@@ -24,12 +24,15 @@ DOMAIN-SUFFIX,addcn.com
 DOMAIN-SUFFIX,addcn.com.tw
 DOMAIN-SUFFIX,afasale.tw
 DOMAIN-SUFFIX,ali-nsa.net
+DOMAIN-SUFFIX,an-sin.com.tw
+DOMAIN-SUFFIX,anykinglife.com.tw
 DOMAIN-SUFFIX,aptg.com.tw
 DOMAIN-SUFFIX,asus.com
 DOMAIN-SUFFIX,attnt.org.tw
 DOMAIN-SUFFIX,auto-online.com.tw
 DOMAIN-SUFFIX,ba.org.tw
 DOMAIN-SUFFIX,bcc.com.tw
+DOMAIN-SUFFIX,bigcamera.com.tw
 DOMAIN-SUFFIX,biggo.com.tw
 DOMAIN-SUFFIX,bnext.com.tw
 DOMAIN-SUFFIX,books.com.tw
@@ -47,17 +50,24 @@ DOMAIN-SUFFIX,chttl.com.tw
 DOMAIN-SUFFIX,cki.com.tw
 DOMAIN-SUFFIX,click108.com.tw
 DOMAIN-SUFFIX,cmoney.tw
+DOMAIN-SUFFIX,cmy.tw
 DOMAIN-SUFFIX,cna.com.tw
 DOMAIN-SUFFIX,cnyes.com
+DOMAIN-SUFFIX,conn.tw
+DOMAIN-SUFFIX,cosmed.com.tw
 DOMAIN-SUFFIX,cpbl.com.tw
 DOMAIN-SUFFIX,cpc.com.tw
 DOMAIN-SUFFIX,ctbcbank.com
+DOMAIN-SUFFIX,ctv.com.tw
 DOMAIN-SUFFIX,dcard.tw
+DOMAIN-SUFFIX,ddcar.com.tw
+DOMAIN-SUFFIX,demall.com.tw
 DOMAIN-SUFFIX,e-can.com.tw
 DOMAIN-SUFFIX,e7play.com.tw
 DOMAIN-SUFFIX,easycard.com.tw
 DOMAIN-SUFFIX,easytravel.com.tw
 DOMAIN-SUFFIX,edu.tw
+DOMAIN-SUFFIX,elta.com.tw
 DOMAIN-SUFFIX,eltaott.tv
 DOMAIN-SUFFIX,emic.com.tw
 DOMAIN-SUFFIX,eprice.com.tw
@@ -67,7 +77,9 @@ DOMAIN-SUFFIX,etmall.com.tw
 DOMAIN-SUFFIX,ettoday.net
 DOMAIN-SUFFIX,family.com.tw
 DOMAIN-SUFFIX,fareastone.com.tw
+DOMAIN-SUFFIX,fast-line.tw
 DOMAIN-SUFFIX,feebee.com.tw
+DOMAIN-SUFFIX,feebee.tw
 DOMAIN-SUFFIX,fetnet.net
 DOMAIN-SUFFIX,firstbank.com.tw
 DOMAIN-SUFFIX,foodpanda.com.tw
@@ -79,16 +91,22 @@ DOMAIN-SUFFIX,gamer.com.tw
 DOMAIN-SUFFIX,ggogo.com
 DOMAIN-SUFFIX,gigabyte.com
 DOMAIN-SUFFIX,gov.tw
+DOMAIN-SUFFIX,greendn.tw
 DOMAIN-SUFFIX,hct.com.tw
 DOMAIN-SUFFIX,headhunt.com.tw
 DOMAIN-SUFFIX,hi-life.com.tw
 DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,hncb.com.tw
+DOMAIN-SUFFIX,hollandexam.com
 DOMAIN-SUFFIX,housefun.com.tw
+DOMAIN-SUFFIX,hyd.com.tw
 DOMAIN-SUFFIX,ibon.com.tw
 DOMAIN-SUFFIX,ieatpe.org.tw
+DOMAIN-SUFFIX,iii.org.tw
+DOMAIN-SUFFIX,isunfar.com.tw
 DOMAIN-SUFFIX,jobforum.tw
 DOMAIN-SUFFIX,jobsalary.com.tw
+DOMAIN-SUFFIX,joietravel.com.tw
 DOMAIN-SUFFIX,jorsindo.com
 DOMAIN-SUFFIX,kbro.com.tw
 DOMAIN-SUFFIX,kerrytj.com
@@ -103,6 +121,8 @@ DOMAIN-SUFFIX,krtc.com.tw
 DOMAIN-SUFFIX,lbj.tw
 DOMAIN-SUFFIX,linebank.com.tw
 DOMAIN-SUFFIX,liontravel.com
+DOMAIN-SUFFIX,lishanlife.com.tw
+DOMAIN-SUFFIX,livinglife.com.tw
 DOMAIN-SUFFIX,ltn.com.tw
 DOMAIN-SUFFIX,mail2000.com.tw
 DOMAIN-SUFFIX,match.net.tw
@@ -116,11 +136,13 @@ DOMAIN-SUFFIX,mobile01.com
 DOMAIN-SUFFIX,momo.com.tw
 DOMAIN-SUFFIX,momoshop.com.tw
 DOMAIN-SUFFIX,moneydj.com
+DOMAIN-SUFFIX,moneyedu.org.tw
 DOMAIN-SUFFIX,moneyweekly.com.tw
 DOMAIN-SUFFIX,must.org.tw
 DOMAIN-SUFFIX,mybank.com.tw
 DOMAIN-SUFFIX,myfone.com.tw
 DOMAIN-SUFFIX,mylink.com.tw
+DOMAIN-SUFFIX,myvehicle.com.tw
 DOMAIN-SUFFIX,myvideo.net.tw
 DOMAIN-SUFFIX,nccc.com.tw
 DOMAIN-SUFFIX,nchc.org.tw
@@ -132,6 +154,7 @@ DOMAIN-SUFFIX,phishingcheck.tw
 DOMAIN-SUFFIX,phototaiwan.com
 DOMAIN-SUFFIX,piapp.com.tw
 DOMAIN-SUFFIX,pixnet.net
+DOMAIN-SUFFIX,postmall.com.tw
 DOMAIN-SUFFIX,pts.org.tw
 DOMAIN-SUFFIX,ptt.cc
 DOMAIN-SUFFIX,ptt2.cc
@@ -141,25 +164,40 @@ DOMAIN-SUFFIX,richart.tw
 DOMAIN-SUFFIX,rocsf.org.tw
 DOMAIN-SUFFIX,rti.org.tw
 DOMAIN-SUFFIX,ruten.com.tw
+DOMAIN-SUFFIX,savesafe.com.tw
 DOMAIN-SUFFIX,scsb.com.tw
 DOMAIN-SUFFIX,scupio.com
 DOMAIN-SUFFIX,setn.com
 DOMAIN-SUFFIX,shopee.tw
 DOMAIN-SUFFIX,sinopac.com
 DOMAIN-SUFFIX,sinotrade.com.tw
+DOMAIN-SUFFIX,sinyi-rema.com.tw
 DOMAIN-SUFFIX,sinyi.com.tw
+DOMAIN-SUFFIX,sinyiculture.org.tw
+DOMAIN-SUFFIX,sinyinews.com.tw
+DOMAIN-SUFFIX,sinyischool.org.tw
 DOMAIN-SUFFIX,skbank.com.tw
 DOMAIN-SUFFIX,skl.com.tw
 DOMAIN-SUFFIX,smeg.org.tw
+DOMAIN-SUFFIX,sogo.com.tw
 DOMAIN-SUFFIX,storm.mg
+DOMAIN-SUFFIX,sunnygo.com.tw
 DOMAIN-SUFFIX,superatm.tw
+DOMAIN-SUFFIX,sysjust.com.tw
 DOMAIN-SUFFIX,t-cat.com.tw
+DOMAIN-SUFFIX,tainex.com.tw
 DOMAIN-SUFFIX,taipower.com.tw
 DOMAIN-SUFFIX,taishinbank.com.tw
 DOMAIN-SUFFIX,taishinyouth.org.tw
+DOMAIN-SUFFIX,taitra.org.tw
 DOMAIN-SUFFIX,taiwan.net.tw
+DOMAIN-SUFFIX,taiwan4718.tw
+DOMAIN-SUFFIX,taiwanbike.tw
+DOMAIN-SUFFIX,taiwancloud.com.tw
 DOMAIN-SUFFIX,taiwanlife.com
 DOMAIN-SUFFIX,taiwanmobile.com
+DOMAIN-SUFFIX,taiwanstay.net.tw
+DOMAIN-SUFFIX,taiwantrip.com.tw
 DOMAIN-SUFFIX,tami.org.tw
 DOMAIN-SUFFIX,taoyuan-airport.com
 DOMAIN-SUFFIX,tasker.com.tw
@@ -167,7 +205,9 @@ DOMAIN-SUFFIX,tavis.tw
 DOMAIN-SUFFIX,tca.org.tw
 DOMAIN-SUFFIX,tcb-bank.com.tw
 DOMAIN-SUFFIX,teema.org.tw
+DOMAIN-SUFFIX,tfn.net.tw
 DOMAIN-SUFFIX,thsrc.com.tw
+DOMAIN-SUFFIX,ticec.com.tw
 DOMAIN-SUFFIX,tkec.com.tw
 DOMAIN-SUFFIX,tm-safety.info
 DOMAIN-SUFFIX,tmrt.com.tw
@@ -183,11 +223,14 @@ DOMAIN-SUFFIX,ttv.com.tw
 DOMAIN-SUFFIX,ttvshopping.com.tw
 DOMAIN-SUFFIX,tvbs.com.tw
 DOMAIN-SUFFIX,twca.com.tw
+DOMAIN-SUFFIX,twcafine.com.tw
 DOMAIN-SUFFIX,twdrp.tw
 DOMAIN-SUFFIX,twgrants.tw
 DOMAIN-SUFFIX,twia.org.tw
+DOMAIN-SUFFIX,twidrp.org.tw
 DOMAIN-SUFFIX,twmsolution.com
 DOMAIN-SUFFIX,twnic.tw
+DOMAIN-SUFFIX,twport.com.tw
 DOMAIN-SUFFIX,twse.com.tw
 DOMAIN-SUFFIX,twtc.com.tw
 DOMAIN-SUFFIX,tww.com.tw
@@ -197,9 +240,11 @@ DOMAIN-SUFFIX,udn.com
 DOMAIN-SUFFIX,udn.com.tw
 DOMAIN-SUFFIX,udngroup.com
 DOMAIN-SUFFIX,udngroup.com.tw
+DOMAIN-SUFFIX,vivatv.com.tw
 DOMAIN-SUFFIX,wakool.net
 DOMAIN-SUFFIX,walkerland.com.tw
 DOMAIN-SUFFIX,watsons.com.tw
+DOMAIN-SUFFIX,win.org.tw
 DOMAIN-SUFFIX,yahoo.com.tw
 DOMAIN-SUFFIX,yes123.com.tw
 DOMAIN-SUFFIX,youbike.com.tw
@@ -241,7 +286,8 @@ IP-CIDR,103.117.4.0/22,no-resolve
 IP-CIDR,103.117.40.0/22,no-resolve
 IP-CIDR,103.118.148.0/23,no-resolve
 IP-CIDR,103.118.24.0/22,no-resolve
-IP-CIDR,103.119.212.0/22,no-resolve
+IP-CIDR,103.119.212.0/24,no-resolve
+IP-CIDR,103.119.214.0/23,no-resolve
 IP-CIDR,103.120.148.0/22,no-resolve
 IP-CIDR,103.122.116.0/22,no-resolve
 IP-CIDR,103.122.124.0/22,no-resolve
@@ -361,7 +407,6 @@ IP-CIDR,103.162.84.0/23,no-resolve
 IP-CIDR,103.164.130.0/23,no-resolve
 IP-CIDR,103.166.81.0/24,no-resolve
 IP-CIDR,103.167.250.0/23,no-resolve
-IP-CIDR,103.168.154.0/23,no-resolve
 IP-CIDR,103.169.106.0/23,no-resolve
 IP-CIDR,103.169.126.0/23,no-resolve
 IP-CIDR,103.169.46.0/23,no-resolve
@@ -397,7 +442,7 @@ IP-CIDR,103.191.181.0/24,no-resolve
 IP-CIDR,103.191.20.0/22,no-resolve
 IP-CIDR,103.196.129.0/24,no-resolve
 IP-CIDR,103.196.131.0/24,no-resolve
-IP-CIDR,103.196.172.0/22,no-resolve
+IP-CIDR,103.196.172.0/23,no-resolve
 IP-CIDR,103.197.158.0/23,no-resolve
 IP-CIDR,103.197.172.0/22,no-resolve
 IP-CIDR,103.198.152.0/23,no-resolve
@@ -655,7 +700,7 @@ IP-CIDR,160.191.4.0/23,no-resolve
 IP-CIDR,160.191.8.0/23,no-resolve
 IP-CIDR,160.236.254.0/23,no-resolve
 IP-CIDR,160.25.104.0/23,no-resolve
-IP-CIDR,160.25.220.0/23,no-resolve
+IP-CIDR,160.25.221.0/24,no-resolve
 IP-CIDR,160.250.98.0/23,no-resolve
 IP-CIDR,160.30.210.0/23,no-resolve
 IP-CIDR,160.30.78.0/23,no-resolve
@@ -667,7 +712,6 @@ IP-CIDR,161.248.44.0/23,no-resolve
 IP-CIDR,162.4.120.0/23,no-resolve
 IP-CIDR,162.4.236.0/23,no-resolve
 IP-CIDR,162.4.92.0/24,no-resolve
-IP-CIDR,163.128.120.0/23,no-resolve
 IP-CIDR,163.128.172.0/23,no-resolve
 IP-CIDR,163.128.192.0/23,no-resolve
 IP-CIDR,163.128.76.0/23,no-resolve
@@ -1144,7 +1188,6 @@ IP-CIDR6,2402:4920::/32,no-resolve
 IP-CIDR6,2402:4d20::/32,no-resolve
 IP-CIDR6,2402:4de0::/32,no-resolve
 IP-CIDR6,2402:4f20::/32,no-resolve
-IP-CIDR6,2402:55a0::/32,no-resolve
 IP-CIDR6,2402:5ca0::/32,no-resolve
 IP-CIDR6,2402:5da0::/32,no-resolve
 IP-CIDR6,2402:6420::/32,no-resolve

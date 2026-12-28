@@ -1,8 +1,8 @@
 {
   "schema_version": "2.1",
   "project": "rulenova",
-  "version": "2.3.0",
-  "generated_at": "2026-12-21T14:38:47Z",
+  "version": "2.3.1",
+  "generated_at": "2026-12-28T15:55:29Z",
   "policy_names": {
     "china": "China",
     "global": "Global",
@@ -25,43 +25,43 @@
   ],
   "regions": {
     "CN": {
-      "domains": 3476,
-      "cidrs": 5523,
+      "domains": 4351,
+      "cidrs": 5526,
       "cidrs6": 2035
     },
     "HK": {
-      "domains": 206,
-      "cidrs": 2752,
+      "domains": 173,
+      "cidrs": 2547,
       "cidrs6": 931
     },
     "TW": {
-      "domains": 207,
-      "cidrs": 766,
-      "cidrs6": 321
+      "domains": 252,
+      "cidrs": 765,
+      "cidrs6": 320
     },
     "MO": {
-      "domains": 63,
+      "domains": 64,
       "cidrs": 31,
       "cidrs6": 11
     },
     "JP": {
-      "domains": 280,
-      "cidrs": 3266,
+      "domains": 391,
+      "cidrs": 3234,
       "cidrs6": 669
     },
     "KR": {
-      "domains": 955,
-      "cidrs": 1073,
-      "cidrs6": 142
+      "domains": 2222,
+      "cidrs": 1047,
+      "cidrs6": 143
     },
     "SG": {
-      "domains": 104,
-      "cidrs": 1839,
+      "domains": 103,
+      "cidrs": 1666,
       "cidrs6": 486
     },
     "GLOBAL": {
-      "domains": 1815,
-      "cidrs": 9727,
+      "domains": 3205,
+      "cidrs": 9290,
       "cidrs6": 2560
     }
   },
@@ -81,5 +81,22 @@
     "sing-box",
     "stash",
     "surge"
-  ]
+  ],
+  "upstream": {
+    "domains": {
+      "repository": "https://github.com/harryheros/domainnova",
+      "branch": "main",
+      "commit": "e91c0436e7aacc9d21cf935a46418259986e83d4"
+    },
+    "ipv4": {
+      "repository": "https://github.com/harryheros/ipnova",
+      "branch": "main",
+      "commit": "bdeae72a028e4ca59325660778a4ee1b18decd91"
+    },
+    "ipv6": {
+      "repository": "https://github.com/harryheros/ipnova",
+      "branch": "data",
+      "commit": "420ff4330f81b8efeb62bcb54d7bef3b9618277b"
+    }
+  }
 }

@@ -1,7 +1,7 @@
 # RuleNova — Macau
 # Variant: combined
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-12-21T14:38:47Z
+# Generated: 2026-12-28T15:55:29Z
 payload:
   - DOMAIN-SUFFIX,abm.org.mo
   - DOMAIN-SUFFIX,bcm.com.mo
@@ -36,6 +36,7 @@ payload:
   - DOMAIN-SUFFIX,macau.com
   - DOMAIN-SUFFIX,macaudaily.com
   - DOMAIN-SUFFIX,macaudailytimes.com.mo
+  - DOMAIN-SUFFIX,macaugoodhands.com
   - DOMAIN-SUFFIX,macauhub.com
   - DOMAIN-SUFFIX,macaumemory.mo
   - DOMAIN-SUFFIX,macaupass.com

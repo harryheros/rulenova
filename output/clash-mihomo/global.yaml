@@ -1,33 +1,44 @@
 # RuleNova — Global: nearby regions (HK/TW/MO/JP/KR/SG)
 # Variant: combined
 # Format: Clash/Mihomo/Stash YAML rule-provider
-# Generated: 2026-12-21T14:38:47Z
+# Generated: 2026-12-28T15:55:29Z
 payload:
+  - DOMAIN-SUFFIX,0404.go.kr
   - DOMAIN-SUFFIX,100.com.tw
+  - DOMAIN-SUFFIX,100ssd.co.kr
+  - DOMAIN-SUFFIX,1029itaewondisaster.go.kr
   - DOMAIN-SUFFIX,104.com.tw
   - DOMAIN-SUFFIX,110.go.kr
   - DOMAIN-SUFFIX,1111.com.tw
+  - DOMAIN-SUFFIX,11111.kr
   - DOMAIN-SUFFIX,1111edu.com.tw
   - DOMAIN-SUFFIX,1111job.com.tw
   - DOMAIN-SUFFIX,1111tc.com.tw
+  - DOMAIN-SUFFIX,119.go.kr
   - DOMAIN-SUFFIX,11st.co.kr
   - DOMAIN-SUFFIX,120dasan.or.kr
+  - DOMAIN-SUFFIX,120job.cn
   - DOMAIN-SUFFIX,129.go.kr
+  - DOMAIN-SUFFIX,1308.or.kr
   - DOMAIN-SUFFIX,1365.go.kr
+  - DOMAIN-SUFFIX,1388.go.kr
+  - DOMAIN-SUFFIX,13center.kr
   - DOMAIN-SUFFIX,163.net
   - DOMAIN-SUFFIX,163vip.com
   - DOMAIN-SUFFIX,168abc.com
   - DOMAIN-SUFFIX,17life.com
+  - DOMAIN-SUFFIX,2000fmc.or.kr
+  - DOMAIN-SUFFIX,2000ssal.co.kr
   - DOMAIN-SUFFIX,2023rokpisummit.kr
   - DOMAIN-SUFFIX,2026wbc.jp
   - DOMAIN-SUFFIX,2027nonsanexpo.or.kr
   - DOMAIN-SUFFIX,2028ulsanexpo.or.kr
   - DOMAIN-SUFFIX,29sfilm.com
-  - DOMAIN-SUFFIX,313.com
   - DOMAIN-SUFFIX,3533.com
-  - DOMAIN-SUFFIX,3dmgame.hk
   - DOMAIN-SUFFIX,3hk.hk
+  - DOMAIN-SUFFIX,432860.jp
   - DOMAIN-SUFFIX,4gamer.net
+  - DOMAIN-SUFFIX,4insure.or.kr
   - DOMAIN-SUFFIX,50plus.or.kr
   - DOMAIN-SUFFIX,518.com.tw
   - DOMAIN-SUFFIX,518archives.go.kr
@@ -35,66 +46,106 @@ payload:
   - DOMAIN-SUFFIX,591.com.tw
   - DOMAIN-SUFFIX,7-11.com.tw
   - DOMAIN-SUFFIX,7-eleven.com.tw
+  - DOMAIN-SUFFIX,8150382.or.kr
+  - DOMAIN-SUFFIX,815gb.or.kr
   - DOMAIN-SUFFIX,8591.com.tw
   - DOMAIN-SUFFIX,8891.com.tw
   - DOMAIN-SUFFIX,8world.com
+  - DOMAIN-SUFFIX,939.co.kr
   - DOMAIN-SUFFIX,945.com.tw
   - DOMAIN-SUFFIX,99.co
   - DOMAIN-SUFFIX,9939.com
   - DOMAIN-SUFFIX,9ku.com
   - DOMAIN-SUFFIX,aalau.org
+  - DOMAIN-SUFFIX,aastock.com
+  - DOMAIN-SUFFIX,aastock.hk
+  - DOMAIN-SUFFIX,aastock.net
   - DOMAIN-SUFFIX,aastocks.com
+  - DOMAIN-SUFFIX,aastocks.com.hk
+  - DOMAIN-SUFFIX,aastocks.hk
+  - DOMAIN-SUFFIX,aastocks.net
+  - DOMAIN-SUFFIX,abductions625.go.kr
   - DOMAIN-SUFFIX,ableservice.or.kr
   - DOMAIN-SUFFIX,abllife.co.kr
   - DOMAIN-SUFFIX,abm.org.mo
   - DOMAIN-SUFFIX,academy-shopline.hk
   - DOMAIN-SUFFIX,academyinfo.go.kr
   - DOMAIN-SUFFIX,acc.go.kr
+  - DOMAIN-SUFFIX,accf.or.kr
+  - DOMAIN-SUFFIX,accgg.co.kr
+  - DOMAIN-SUFFIX,acefair.or.kr
   - DOMAIN-SUFFIX,acer.com
+  - DOMAIN-SUFFIX,aci.or.kr
   - DOMAIN-SUFFIX,acrc.go.kr
+  - DOMAIN-SUFFIX,actslab.co.kr
   - DOMAIN-SUFFIX,addcn.com
   - DOMAIN-SUFFIX,addcn.com.tw
+  - DOMAIN-SUFFIX,admatrix.jp
+  - DOMAIN-SUFFIX,aebs.or.jp
+  - DOMAIN-SUFFIX,aetas.co.jp
+  - DOMAIN-SUFFIX,af.ac.kr
   - DOMAIN-SUFFIX,afasale.tw
   - DOMAIN-SUFFIX,affcensus.go.kr
   - DOMAIN-SUFFIX,afreecatv.com
   - DOMAIN-SUFFIX,agoda.com
   - DOMAIN-SUFFIX,agromarket.kr
+  - DOMAIN-SUFFIX,ai4all.go.kr
   - DOMAIN-SUFFIX,aidlab.hk
+  - DOMAIN-SUFFIX,airkorea.or.kr
   - DOMAIN-SUFFIX,airport.kr
   - DOMAIN-SUFFIX,airregi.jp
+  - DOMAIN-SUFFIX,ajuib.co.kr
   - DOMAIN-SUFFIX,akmall.com
+  - DOMAIN-SUFFIX,aks.ac.kr
   - DOMAIN-SUFFIX,aladin.co.kr
   - DOMAIN-SUFFIX,ali-nsa.net
-  - DOMAIN-SUFFIX,ali213.hk
-  - DOMAIN-SUFFIX,alibabacloud.com
   - DOMAIN-SUFFIX,alio.go.kr
   - DOMAIN-SUFFIX,alioplus.go.kr
   - DOMAIN-SUFFIX,alipay.hk
   - DOMAIN-SUFFIX,alipayhk.com
+  - DOMAIN-SUFFIX,allabout.co.kr
   - DOMAIN-SUFFIX,amazon.co.jp
+  - DOMAIN-SUFFIX,amc.or.kr
   - DOMAIN-SUFFIX,ameba.jp
+  - DOMAIN-SUFFIX,an-sin.com.tw
   - DOMAIN-SUFFIX,ana.co.jp
+  - DOMAIN-SUFFIX,andong.go.kr
+  - DOMAIN-SUFFIX,andyouth.or.kr
   - DOMAIN-SUFFIX,animal.go.kr
   - DOMAIN-SUFFIX,anime-manga.jp
+  - DOMAIN-SUFFIX,anniversaire.co.jp
   - DOMAIN-SUFFIX,ansan.go.kr
   - DOMAIN-SUFFIX,anseong.go.kr
-  - DOMAIN-SUFFIX,ant-intl.com
-  - DOMAIN-SUFFIX,antom.com
   - DOMAIN-SUFFIX,anyang.go.kr
+  - DOMAIN-SUFFIX,anykinglife.com.tw
   - DOMAIN-SUFFIX,aobagakuen.or.jp
+  - DOMAIN-SUFFIX,applyin.co.kr
   - DOMAIN-SUFFIX,aptg.com.tw
+  - DOMAIN-SUFFIX,aramjob.co.kr
+  - DOMAIN-SUFFIX,archive814.or.kr
+  - DOMAIN-SUFFIX,archives.go.kr
+  - DOMAIN-SUFFIX,ares.gangwon.kr
+  - DOMAIN-SUFFIX,arko.or.kr
   - DOMAIN-SUFFIX,arte.co.kr
+  - DOMAIN-SUFFIX,arte.or.kr
+  - DOMAIN-SUFFIX,artic.or.kr
+  - DOMAIN-SUFFIX,artistcenter.or.kr
+  - DOMAIN-SUFFIX,asahi-ad.co.jp
   - DOMAIN-SUFFIX,asahi.com
   - DOMAIN-SUFFIX,asahishimbun-saiyou.com
   - DOMAIN-SUFFIX,asan.go.kr
   - DOMAIN-SUFFIX,asia.ccb.com
+  - DOMAIN-SUFFIX,asiae.co.kr
+  - DOMAIN-SUFFIX,asiatoday.co.kr
   - DOMAIN-SUFFIX,assembly.go.kr
   - DOMAIN-SUFFIX,asus.com
   - DOMAIN-SUFFIX,aswatson.com
+  - DOMAIN-SUFFIX,at.or.kr
   - DOMAIN-SUFFIX,attnt.org.tw
   - DOMAIN-SUFFIX,au.com
   - DOMAIN-SUFFIX,auction.co.kr
   - DOMAIN-SUFFIX,auto-online.com.tw
+  - DOMAIN-SUFFIX,automart.co.kr
   - DOMAIN-SUFFIX,ba.org.tw
   - DOMAIN-SUFFIX,baby-kingdom.com
   - DOMAIN-SUFFIX,baemin.com
@@ -103,124 +154,204 @@ payload:
   - DOMAIN-SUFFIX,balance.go.kr
   - DOMAIN-SUFFIX,band.us
   - DOMAIN-SUFFIX,bandainamco.co.jp
+  - DOMAIN-SUFFIX,bangjja.or.kr
+  - DOMAIN-SUFFIX,bankpay.or.kr
   - DOMAIN-SUFFIX,banksalad.com
   - DOMAIN-SUFFIX,bastillepost.com
+  - DOMAIN-SUFFIX,bbojjakplus.kr
   - DOMAIN-SUFFIX,bcc.com.tw
   - DOMAIN-SUFFIX,bcm.com.mo
+  - DOMAIN-SUFFIX,beach.jp
   - DOMAIN-SUFFIX,beautyindaegu.com
+  - DOMAIN-SUFFIX,beco.or.kr
+  - DOMAIN-SUFFIX,befm.or.kr
   - DOMAIN-SUFFIX,beijingclubhouse.com
+  - DOMAIN-SUFFIX,benecafe.co.kr
   - DOMAIN-SUFFIX,benhouse-net.co.jp
   - DOMAIN-SUFFIX,better.go.kr
-  - DOMAIN-SUFFIX,bettrfinance.com
   - DOMAIN-SUFFIX,bgdc.co.kr
   - DOMAIN-SUFFIX,bgnmh.go.kr
   - DOMAIN-SUFFIX,bhc.co.kr
   - DOMAIN-SUFFIX,bhm.or.kr
+  - DOMAIN-SUFFIX,bi.go.kr
   - DOMAIN-SUFFIX,biccamera.com
   - DOMAIN-SUFFIX,bigbigchannel.com.hk
+  - DOMAIN-SUFFIX,bigcamera.com.tw
+  - DOMAIN-SUFFIX,bigdata-environment.kr
   - DOMAIN-SUFFIX,biggo.com.tw
   - DOMAIN-SUFFIX,bikeseoul.com
+  - DOMAIN-SUFFIX,billingone.or.kr
+  - DOMAIN-SUFFIX,binarycube.co.kr
+  - DOMAIN-SUFFIX,bioethics.go.kr
+  - DOMAIN-SUFFIX,biohyalux.com
+  - DOMAIN-SUFFIX,bisco.or.kr
+  - DOMAIN-SUFFIX,bist.ac.kr
   - DOMAIN-SUFFIX,bitgaram.go.kr
   - DOMAIN-SUFFIX,bitown.or.kr
   - DOMAIN-SUFFIX,bizinfo.go.kr
   - DOMAIN-SUFFIX,bizspring.net
+  - DOMAIN-SUFFIX,bjfez.go.kr
   - DOMAIN-SUFFIX,bk.mufg.jp
+  - DOMAIN-SUFFIX,bkl.co.kr
+  - DOMAIN-SUFFIX,bluna.co.kr
+  - DOMAIN-SUFFIX,bmt.hs.kr
   - DOMAIN-SUFFIX,bnext.com.tw
   - DOMAIN-SUFFIX,bnu.com.mo
   - DOMAIN-SUFFIX,bochk.com
   - DOMAIN-SUFFIX,bocmacau.com
+  - DOMAIN-SUFFIX,boeun.go.kr
   - DOMAIN-SUFFIX,boho.or.kr
+  - DOMAIN-SUFFIX,boho4998.or.kr
   - DOMAIN-SUFFIX,bojo.go.kr
+  - DOMAIN-SUFFIX,bokgwon.go.kr
   - DOMAIN-SUFFIX,bokjiro.go.kr
-  - DOMAIN-SUFFIX,boloniglobal.com
+  - DOMAIN-SUFFIX,bonghwa.go.kr
+  - DOMAIN-SUFFIX,bookcity.or.kr
   - DOMAIN-SUFFIX,books.com.tw
+  - DOMAIN-SUFFIX,boseong.go.kr
   - DOMAIN-SUFFIX,bot.com.tw
+  - DOMAIN-SUFFIX,bprlib.kr
   - DOMAIN-SUFFIX,brcn.go.kr
-  - DOMAIN-SUFFIX,broadwaymacau.com.mo
+  - DOMAIN-SUFFIX,broso.or.kr
+  - DOMAIN-SUFFIX,brunch.co.kr
   - DOMAIN-SUFFIX,bs4.jp
+  - DOMAIN-SUFFIX,bscf.or.kr
+  - DOMAIN-SUFFIX,bstem.co.jp
+  - DOMAIN-SUFFIX,bu.ac.kr
+  - DOMAIN-SUFFIX,buan.go.kr
   - DOMAIN-SUFFIX,bucheon.go.kr
+  - DOMAIN-SUFFIX,budamgum.or.kr
+  - DOMAIN-SUFFIX,budongsan24.kr
   - DOMAIN-SUFFIX,buk.daegu.kr
+  - DOMAIN-SUFFIX,bukenglish.co.kr
+  - DOMAIN-SUFFIX,bukgu.gwangju.kr
+  - DOMAIN-SUFFIX,bukgu.ulsan.kr
   - DOMAIN-SUFFIX,bukgucouncil.daegu.kr
+  - DOMAIN-SUFFIX,bukgutoy.or.kr
+  - DOMAIN-SUFFIX,bukguvt.or.kr
+  - DOMAIN-SUFFIX,bukguzzang.co.kr
+  - DOMAIN-SUFFIX,buly.kr
+  - DOMAIN-SUFFIX,bumbang.or.kr
   - DOMAIN-SUFFIX,bunjang.co.kr
   - DOMAIN-SUFFIX,bus.go.kr
   - DOMAIN-SUFFIX,busan.go.kr
+  - DOMAIN-SUFFIX,busancidc.or.kr
   - DOMAIN-SUFFIX,businesstoday.com.tw
   - DOMAIN-SUFFIX,businessweekly.com.tw
+  - DOMAIN-SUFFIX,bustago.or.kr
+  - DOMAIN-SUFFIX,buycard.or.kr
   - DOMAIN-SUFFIX,buyeo.go.kr
   - DOMAIN-SUFFIX,caa.go.jp
   - DOMAIN-SUFFIX,cacf.or.kr
   - DOMAIN-SUFFIX,cafe24.com
   - DOMAIN-SUFFIX,camacau.com
   - DOMAIN-SUFFIX,camc.or.kr
+  - DOMAIN-SUFFIX,campus21.co.kr
+  - DOMAIN-SUFFIX,cancer.go.kr
   - DOMAIN-SUFFIX,canon.jp
   - DOMAIN-SUFFIX,cao.go.jp
   - DOMAIN-SUFFIX,capcom.co.jp
   - DOMAIN-SUFFIX,capdata.com.cn
+  - DOMAIN-SUFFIX,car.go.kr
   - DOMAIN-SUFFIX,car365.go.kr
+  - DOMAIN-SUFFIX,carbonet.or.kr
+  - DOMAIN-SUFFIX,cardrotax.kr
+  - DOMAIN-SUFFIX,career.co.kr
+  - DOMAIN-SUFFIX,cargonews.co.kr
+  - DOMAIN-SUFFIX,carhistory.or.kr
   - DOMAIN-SUFFIX,carousell.com
   - DOMAIN-SUFFIX,carousell.sg
   - DOMAIN-SUFFIX,carsensor.net
+  - DOMAIN-SUFFIX,carten.kr
   - DOMAIN-SUFFIX,cartuning.kr
   - DOMAIN-SUFFIX,cas.go.jp
   - DOMAIN-SUFFIX,cas.org.tw
   - DOMAIN-SUFFIX,cathaybk.com.tw
   - DOMAIN-SUFFIX,cathaylife.com.tw
   - DOMAIN-SUFFIX,cathaypacific.com
+  - DOMAIN-SUFFIX,catholic.ac.kr
+  - DOMAIN-SUFFIX,cau.ac.kr
+  - DOMAIN-SUFFIX,cbcidc.or.kr
+  - DOMAIN-SUFFIX,cbfc.or.kr
+  - DOMAIN-SUFFIX,cbwf.re.kr
+  - DOMAIN-SUFFIX,cc2000.or.kr
   - DOMAIN-SUFFIX,ccac.org.mo
+  - DOMAIN-SUFFIX,ccn.go.kr
   - DOMAIN-SUFFIX,ccon.kr
   - DOMAIN-SUFFIX,ccourt.go.kr
   - DOMAIN-SUFFIX,ccrs.or.kr
   - DOMAIN-SUFFIX,cct.go.kr
+  - DOMAIN-SUFFIX,cctf.or.kr
+  - DOMAIN-SUFFIX,cdc.go.kr
   - DOMAIN-SUFFIX,cem-macau.com
   - DOMAIN-SUFFIX,census.go.kr
   - DOMAIN-SUFFIX,cepa.or.kr
-  - DOMAIN-SUFFIX,cfhpc.org
+  - DOMAIN-SUFFIX,ceramicfair.kr
+  - DOMAIN-SUFFIX,ceramicinfo.co.kr
   - DOMAIN-SUFFIX,cgv.co.kr
   - DOMAIN-SUFFIX,chando.com
   - DOMAIN-SUFFIX,changiairport.com
+  - DOMAIN-SUFFIX,changshinsarang.or.kr
+  - DOMAIN-SUFFIX,changwon.go.kr
   - DOMAIN-SUFFIX,channelnewsasia.com
   - DOMAIN-SUFFIX,checi.cn
   - DOMAIN-SUFFIX,chengpou.com.mo
   - DOMAIN-SUFFIX,cheonan.go.kr
+  - DOMAIN-SUFFIX,cheongdo.go.kr
+  - DOMAIN-SUFFIX,cheongju.go.kr
   - DOMAIN-SUFFIX,cheongwon.go.kr
   - DOMAIN-SUFFIX,cheongyang.go.kr
   - DOMAIN-SUFFIX,chest.or.kr
+  - DOMAIN-SUFFIX,chf.or.kr
+  - DOMAIN-SUFFIX,chi.or.kr
   - DOMAIN-SUFFIX,chickpt.com.tw
   - DOMAIN-SUFFIX,childcare.go.kr
+  - DOMAIN-SUFFIX,childsupport.or.kr
+  - DOMAIN-SUFFIX,chilgok.go.kr
+  - DOMAIN-SUFFIX,chilgokctf.or.kr
   - DOMAIN-SUFFIX,chinadventuretours.com
   - DOMAIN-SUFFIX,chinatimes.com
   - DOMAIN-SUFFIX,chinatourdepot.com
-  - DOMAIN-SUFFIX,chiq.com
   - DOMAIN-SUFFIX,chosun.com
   - DOMAIN-SUFFIX,chosunhnb.com
   - DOMAIN-SUFFIX,cht.com.tw
   - DOMAIN-SUFFIX,chttl.com.tw
   - DOMAIN-SUFFIX,chuden.co.jp
+  - DOMAIN-SUFFIX,chukenweb.jp
   - DOMAIN-SUFFIX,chukoji.co.jp
+  - DOMAIN-SUFFIX,chuncheon.go.kr
   - DOMAIN-SUFFIX,chungbuk.go.kr
   - DOMAIN-SUFFIX,chungcheong2027.com
   - DOMAIN-SUFFIX,chungcheongmu.go.kr
+  - DOMAIN-SUFFIX,chungju.go.kr
   - DOMAIN-SUFFIX,chungnam.go.kr
   - DOMAIN-SUFFIX,chungnam.net
+  - DOMAIN-SUFFIX,chungwoon.ac.kr
   - DOMAIN-SUFFIX,chunichi-shakaijigyo.jp
   - DOMAIN-SUFFIX,cihc.or.kr
   - DOMAIN-SUFFIX,cincinnati-art2026.jp
   - DOMAIN-SUFFIX,cio-whistleblower.go.kr
   - DOMAIN-SUFFIX,cio.go.kr
+  - DOMAIN-SUFFIX,circlechart.kr
   - DOMAIN-SUFFIX,ciss.go.kr
-  - DOMAIN-SUFFIX,citahub.com
   - DOMAIN-SUFFIX,citibank.com.hk
   - DOMAIN-SUFFIX,city.fukuoka.lg.jp
+  - DOMAIN-SUFFIX,city.ibaraki.osaka.jp
+  - DOMAIN-SUFFIX,city.kawasaki.jp
   - DOMAIN-SUFFIX,city.kobe.lg.jp
   - DOMAIN-SUFFIX,city.nagoya.jp
   - DOMAIN-SUFFIX,city.osaka.lg.jp
   - DOMAIN-SUFFIX,city.sapporo.jp
+  - DOMAIN-SUFFIX,city.yokohama.jp
   - DOMAIN-SUFFIX,city.yokohama.lg.jp
   - DOMAIN-SUFFIX,cityu.edu.hk
   - DOMAIN-SUFFIX,cityu.edu.mo
   - DOMAIN-SUFFIX,civicedu.go.kr
+  - DOMAIN-SUFFIX,cjartdb.co.kr
+  - DOMAIN-SUFFIX,cjcf.or.kr
   - DOMAIN-SUFFIX,cjlogistics.com
   - DOMAIN-SUFFIX,cjonstyle.com
+  - DOMAIN-SUFFIX,ckdvc.co.kr
   - DOMAIN-SUFFIX,cki.com.tw
   - DOMAIN-SUFFIX,clean.go.kr
   - DOMAIN-SUFFIX,cleanbudongsan.go.kr
@@ -229,38 +360,63 @@ payload:
   - DOMAIN-SUFFIX,click108.com.tw
   - DOMAIN-SUFFIX,clien.net
   - DOMAIN-SUFFIX,cloudpc.ne.jp
+  - DOMAIN-SUFFIX,cloudsecure.co.jp
   - DOMAIN-SUFFIX,clp.com.hk
+  - DOMAIN-SUFFIX,cmania.co.kr
+  - DOMAIN-SUFFIX,cmhc.or.kr
   - DOMAIN-SUFFIX,cmoney.tw
+  - DOMAIN-SUFFIX,cmsedi.or.kr
+  - DOMAIN-SUFFIX,cmu.ac.kr
+  - DOMAIN-SUFFIX,cmy.tw
   - DOMAIN-SUFFIX,cn119.go.kr
   - DOMAIN-SUFFIX,cna.com.tw
   - DOMAIN-SUFFIX,cnbms.or.kr
   - DOMAIN-SUFFIX,cncidc.kr
+  - DOMAIN-SUFFIX,cncidc.or.kr
   - DOMAIN-SUFFIX,cndc.kr
+  - DOMAIN-SUFFIX,cng.go.kr
   - DOMAIN-SUFFIX,cni.re.kr
   - DOMAIN-SUFFIX,cnmh.go.kr
   - DOMAIN-SUFFIX,cnmp3.com
   - DOMAIN-SUFFIX,cnsinbo.co.kr
   - DOMAIN-SUFFIX,cnsu.ac.kr
   - DOMAIN-SUFFIX,cnyes.com
+  - DOMAIN-SUFFIX,code-alpha.co.kr
+  - DOMAIN-SUFFIX,codiedu.co.kr
   - DOMAIN-SUFFIX,codil.or.kr
   - DOMAIN-SUFFIX,coldstorage.com.sg
   - DOMAIN-SUFFIX,comfortdelgro.com
+  - DOMAIN-SUFFIX,comis.go.kr
   - DOMAIN-SUFFIX,comwel.or.kr
+  - DOMAIN-SUFFIX,congcong.or.kr
+  - DOMAIN-SUFFIX,conn.tw
   - DOMAIN-SUFFIX,conoha.jp
   - DOMAIN-SUFFIX,consumer.go.kr
   - DOMAIN-SUFFIX,contentsfeed.com
   - DOMAIN-SUFFIX,coop.go.kr
+  - DOMAIN-SUFFIX,copyright.or.kr
+  - DOMAIN-SUFFIX,cosmed.com.tw
   - DOMAIN-SUFFIX,cotaiwaterjet.com
+  - DOMAIN-SUFFIX,council.chungbuk.kr
+  - DOMAIN-SUFFIX,council.gangwon.kr
+  - DOMAIN-SUFFIX,council.jeju.kr
+  - DOMAIN-SUFFIX,council.ulsan.kr
+  - DOMAIN-SUFFIX,counseling.go.kr
   - DOMAIN-SUFFIX,counterscam112.go.kr
   - DOMAIN-SUFFIX,coupang.com
   - DOMAIN-SUFFIX,coupangplay.com
   - DOMAIN-SUFFIX,courts.go.jp
   - DOMAIN-SUFFIX,cpbl.com.tw
   - DOMAIN-SUFFIX,cpc.com.tw
+  - DOMAIN-SUFFIX,cpf.go.kr
+  - DOMAIN-SUFFIX,cpoint.or.kr
   - DOMAIN-SUFFIX,cpttm.org.mo
   - DOMAIN-SUFFIX,cpzs.org
+  - DOMAIN-SUFFIX,crefia.or.kr
   - DOMAIN-SUFFIX,crhk.com.hk
   - DOMAIN-SUFFIX,crms.go.kr
+  - DOMAIN-SUFFIX,cs.go.kr
+  - DOMAIN-SUFFIX,csic.kr
   - DOMAIN-SUFFIX,csl.com.hk
   - DOMAIN-SUFFIX,ctbcbank.com
   - DOMAIN-SUFFIX,ctfe.com
@@ -268,277 +424,550 @@ payload:
   - DOMAIN-SUFFIX,ctm.net
   - DOMAIN-SUFFIX,ctp.or.kr
   - DOMAIN-SUFFIX,ctsho.com
+  - DOMAIN-SUFFIX,ctv.com.tw
   - DOMAIN-SUFFIX,cuclinic.hk
   - DOMAIN-SUFFIX,cuhk.edu.hk
   - DOMAIN-SUFFIX,cuhkmc.hk
   - DOMAIN-SUFFIX,cuk.edu
+  - DOMAIN-SUFFIX,cuk.or.kr
+  - DOMAIN-SUFFIX,culture.go.kr
+  - DOMAIN-SUFFIX,cultureexpo.or.kr
   - DOMAIN-SUFFIX,curlysue.co.kr
   - DOMAIN-SUFFIX,customs.go.kr
+  - DOMAIN-SUFFIX,cwdsarangchae.kr
+  - DOMAIN-SUFFIX,cwg.go.kr
+  - DOMAIN-SUFFIX,cwsisul.or.kr
   - DOMAIN-SUFFIX,cxexpress.com
   - DOMAIN-SUFFIX,cyberagent.co.jp
   - DOMAIN-SUFFIX,cyberctm.com
+  - DOMAIN-SUFFIX,cyberts.kr
   - DOMAIN-SUFFIX,daangn.com
+  - DOMAIN-SUFFIX,dadol.or.kr
+  - DOMAIN-SUFFIX,dadora.kr
+  - DOMAIN-SUFFIX,daegu.ac.kr
   - DOMAIN-SUFFIX,daegu.go.kr
+  - DOMAIN-SUFFIX,daeguartfactory.kr
+  - DOMAIN-SUFFIX,daeguartscenter.or.kr
+  - DOMAIN-SUFFIX,daeguartway.kr
   - DOMAIN-SUFFIX,daegucidcp.kr
   - DOMAIN-SUFFIX,daegucitytour.com
+  - DOMAIN-SUFFIX,daeguconcerthouse.or.kr
+  - DOMAIN-SUFFIX,daegufood.go.kr
   - DOMAIN-SUFFIX,daegumc.co.kr
   - DOMAIN-SUFFIX,daejeon.go.kr
   - DOMAIN-SUFFIX,dafco.or.kr
   - DOMAIN-SUFFIX,dahsing.com
   - DOMAIN-SUFFIX,daiso-sangyo.co.jp
   - DOMAIN-SUFFIX,daitda.or.kr
+  - DOMAIN-SUFFIX,dalbitnest.or.kr
   - DOMAIN-SUFFIX,dalseo.daegu.kr
   - DOMAIN-SUFFIX,dalseocouncil.daegu.kr
   - DOMAIN-SUFFIX,dalseong.daegu.kr
   - DOMAIN-SUFFIX,dalseong.go.kr
+  - DOMAIN-SUFFIX,damoa.or.kr
+  - DOMAIN-SUFFIX,damyang.go.kr
   - DOMAIN-SUFFIX,danawa.com
+  - DOMAIN-SUFFIX,dandicpr.co.kr
   - DOMAIN-SUFFIX,dangjin.go.kr
+  - DOMAIN-SUFFIX,danurischool.kr
+  - DOMAIN-SUFFIX,danyang.go.kr
   - DOMAIN-SUFFIX,dapa.go.kr
-  - DOMAIN-SUFFIX,daraz.com.bd
-  - DOMAIN-SUFFIX,daraz.com.np
-  - DOMAIN-SUFFIX,daraz.lk
-  - DOMAIN-SUFFIX,daraz.pk
+  - DOMAIN-SUFFIX,daraelaw.co.kr
   - DOMAIN-SUFFIX,data.go.kr
+  - DOMAIN-SUFFIX,databoard.co.kr
+  - DOMAIN-SUFFIX,dataprivacy.go.kr
   - DOMAIN-SUFFIX,daum.net
   - DOMAIN-SUFFIX,daumcorp.com
+  - DOMAIN-SUFFIX,dbojsub.co.kr
   - DOMAIN-SUFFIX,dbs.com.hk
   - DOMAIN-SUFFIX,dbs.com.sg
+  - DOMAIN-SUFFIX,dcaf.or.kr
   - DOMAIN-SUFFIX,dcard.tw
+  - DOMAIN-SUFFIX,dcb.or.kr
+  - DOMAIN-SUFFIX,dccc.or.kr
   - DOMAIN-SUFFIX,dcinside.co.kr
   - DOMAIN-SUFFIX,dcinside.com
+  - DOMAIN-SUFFIX,dcoe.kr
+  - DOMAIN-SUFFIX,dcoe.or.kr
+  - DOMAIN-SUFFIX,dctf.or.kr
+  - DOMAIN-SUFFIX,ddaily.co.kr
   - DOMAIN-SUFFIX,ddc.go.kr
+  - DOMAIN-SUFFIX,ddc.or.kr
+  - DOMAIN-SUFFIX,ddcar.com.tw
+  - DOMAIN-SUFFIX,ddccic.or.kr
+  - DOMAIN-SUFFIX,ddcsiseol.or.kr
+  - DOMAIN-SUFFIX,ddcstartup.co.kr
+  - DOMAIN-SUFFIX,ddcwebzine.co.kr
   - DOMAIN-SUFFIX,ddm.go.kr
   - DOMAIN-SUFFIX,ddp.or.kr
-  - DOMAIN-SUFFIX,ddzhen-ao.com
   - DOMAIN-SUFFIX,debates.go.kr
   - DOMAIN-SUFFIX,debc.or.kr
+  - DOMAIN-SUFFIX,dema.mil.kr
+  - DOMAIN-SUFFIX,demall.com.tw
   - DOMAIN-SUFFIX,denwa-relay-service.jp
+  - DOMAIN-SUFFIX,designmap.or.kr
+  - DOMAIN-SUFFIX,deu.ac.kr
+  - DOMAIN-SUFFIX,dgarte.or.kr
+  - DOMAIN-SUFFIX,dgckl.kr
+  - DOMAIN-SUFFIX,dgdp.or.kr
   - DOMAIN-SUFFIX,dge.go.kr
+  - DOMAIN-SUFFIX,dgeic.or.kr
+  - DOMAIN-SUFFIX,dgev.ac.kr
   - DOMAIN-SUFFIX,dgfc.or.kr
   - DOMAIN-SUFFIX,dgfca.or.kr
+  - DOMAIN-SUFFIX,dgfez.go.kr
   - DOMAIN-SUFFIX,dghealth.or.kr
+  - DOMAIN-SUFFIX,dgmhc.or.kr
   - DOMAIN-SUFFIX,dgmif.re.kr
   - DOMAIN-SUFFIX,dgparking.or.kr
+  - DOMAIN-SUFFIX,dgpf.or.kr
+  - DOMAIN-SUFFIX,dgpolice.go.kr
   - DOMAIN-SUFFIX,dgs.go.kr
   - DOMAIN-SUFFIX,dgscouncil.go.kr
+  - DOMAIN-SUFFIX,dgsisul.or.kr
+  - DOMAIN-SUFFIX,dgsports.or.kr
+  - DOMAIN-SUFFIX,dgvr.or.kr
   - DOMAIN-SUFFIX,dgwater.go.kr
+  - DOMAIN-SUFFIX,dh.go.kr
+  - DOMAIN-SUFFIX,dhcfc.kr
+  - DOMAIN-SUFFIX,didp.or.kr
   - DOMAIN-SUFFIX,digital.go.jp
   - DOMAIN-SUFFIX,dimbuy.com
   - DOMAIN-SUFFIX,dip.or.kr
+  - DOMAIN-SUFFIX,dipbigdata.kr
   - DOMAIN-SUFFIX,directel.com.mo
-  - DOMAIN-SUFFIX,directel.mo
   - DOMAIN-SUFFIX,discuss.com.hk
+  - DOMAIN-SUFFIX,djcidc.or.kr
+  - DOMAIN-SUFFIX,djsch.kr
+  - DOMAIN-SUFFIX,djsiseol.or.kr
+  - DOMAIN-SUFFIX,djtc.kr
+  - DOMAIN-SUFFIX,dkyobobook.co.kr
   - DOMAIN-SUFFIX,dmgj.kr
+  - DOMAIN-SUFFIX,dmhm.or.kr
   - DOMAIN-SUFFIX,dmm.com
+  - DOMAIN-SUFFIX,dmz.go.kr
   - DOMAIN-SUFFIX,dmzcamp131.or.kr
+  - DOMAIN-SUFFIX,dnf.or.kr
   - DOMAIN-SUFFIX,dobong.go.kr
   - DOMAIN-SUFFIX,docomo.ne.jp
+  - DOMAIN-SUFFIX,dodamhouse01.or.kr
   - DOMAIN-SUFFIX,dong.daegu.kr
   - DOMAIN-SUFFIX,donga.com
+  - DOMAIN-SUFFIX,dongduk.ac.kr
   - DOMAIN-SUFFIX,donggu.kr
+  - DOMAIN-SUFFIX,donggu.ulsan.kr
   - DOMAIN-SUFFIX,donggucl.daegu.kr
   - DOMAIN-SUFFIX,dongjak.go.kr
+  - DOMAIN-SUFFIX,dongkwangwon.or.kr
+  - DOMAIN-SUFFIX,dongnambiz.kr
+  - DOMAIN-SUFFIX,donor.or.kr
   - DOMAIN-SUFFIX,doosan-tesna.com
   - DOMAIN-SUFFIX,doosan.com
   - DOMAIN-SUFFIX,doosaninvest.com
   - DOMAIN-SUFFIX,doosanmagazine.com
   - DOMAIN-SUFFIX,dothome.co.kr
+  - DOMAIN-SUFFIX,doubleheart.co.kr
   - DOMAIN-SUFFIX,douxie.com
   - DOMAIN-SUFFIX,dpfc.or.kr
   - DOMAIN-SUFFIX,dpi.re.kr
-  - DOMAIN-SUFFIX,dps.org.hk
-  - DOMAIN-SUFFIX,dragonfly.fm
+  - DOMAIN-SUFFIX,dpps.or.kr
+  - DOMAIN-SUFFIX,dream.go.kr
+  - DOMAIN-SUFFIX,dreammaru.or.kr
   - DOMAIN-SUFFIX,drecom.jp
+  - DOMAIN-SUFFIX,drugfree.or.kr
+  - DOMAIN-SUFFIX,drugsafe.or.kr
+  - DOMAIN-SUFFIX,dscf.or.kr
+  - DOMAIN-SUFFIX,dsninfo.or.kr
+  - DOMAIN-SUFFIX,dst.ac.kr
+  - DOMAIN-SUFFIX,dsyc.or.kr
   - DOMAIN-SUFFIX,dtro.or.kr
   - DOMAIN-SUFFIX,dudc.or.kr
+  - DOMAIN-SUFFIX,durunubi.kr
+  - DOMAIN-SUFFIX,dwhotline.or.kr
   - DOMAIN-SUFFIX,dww.kr
   - DOMAIN-SUFFIX,e-can.com.tw
   - DOMAIN-SUFFIX,e-gen.or.kr
   - DOMAIN-SUFFIX,e-gov.go.jp
   - DOMAIN-SUFFIX,e-health.go.kr
+  - DOMAIN-SUFFIX,e-insmarket.or.kr
   - DOMAIN-SUFFIX,e-inteco.co.kr
+  - DOMAIN-SUFFIX,e-kai-tori.jp
   - DOMAIN-SUFFIX,e-ninbai.jp
   - DOMAIN-SUFFIX,e-policy.or.kr
+  - DOMAIN-SUFFIX,e-revenuestamp.or.kr
+  - DOMAIN-SUFFIX,e-solutions.jp
+  - DOMAIN-SUFFIX,e-sozoku.jp
+  - DOMAIN-SUFFIX,e-yec.jp
   - DOMAIN-SUFFIX,e7play.com.tw
   - DOMAIN-SUFFIX,eais.go.kr
+  - DOMAIN-SUFFIX,eariul.go.kr
+  - DOMAIN-SUFFIX,easesoft.kr
   - DOMAIN-SUFFIX,easycard.com.tw
+  - DOMAIN-SUFFIX,easycore.co.kr
   - DOMAIN-SUFFIX,easylaw.go.kr
   - DOMAIN-SUFFIX,easytravel.com.tw
+  - DOMAIN-SUFFIX,ebiweb.co.kr
+  - DOMAIN-SUFFIX,ebjb.kr
+  - DOMAIN-SUFFIX,ebookhouse.co.kr
   - DOMAIN-SUFFIX,ebs.co.kr
   - DOMAIN-SUFFIX,ecensus.go.kr
   - DOMAIN-SUFFIX,ecmc.or.kr
   - DOMAIN-SUFFIX,eco-g.or.kr
   - DOMAIN-SUFFIX,eco-i.or.kr
   - DOMAIN-SUFFIX,econedu.go.kr
+  - DOMAIN-SUFFIX,economist.co.kr
   - DOMAIN-SUFFIX,edaily.co.kr
   - DOMAIN-SUFFIX,edcfkorea.go.kr
+  - DOMAIN-SUFFIX,edosei.co.jp
   - DOMAIN-SUFFIX,edu.tw
   - DOMAIN-SUFFIX,educar.co.kr
   - DOMAIN-SUFFIX,eduhk.hk
+  - DOMAIN-SUFFIX,efine.go.kr
+  - DOMAIN-SUFFIX,egov.go.kr
+  - DOMAIN-SUFFIX,egovframe.go.kr
   - DOMAIN-SUFFIX,ehaneul.go.kr
   - DOMAIN-SUFFIX,ehistory.go.kr
   - DOMAIN-SUFFIX,einfomax.co.kr
+  - DOMAIN-SUFFIX,ekape.or.kr
+  - DOMAIN-SUFFIX,el.or.kr
+  - DOMAIN-SUFFIX,elasticlab.kr
   - DOMAIN-SUFFIX,elis.go.kr
+  - DOMAIN-SUFFIX,elta.com.tw
   - DOMAIN-SUFFIX,eltaott.tv
   - DOMAIN-SUFFIX,emic.com.tw
+  - DOMAIN-SUFFIX,emsit.go.kr
   - DOMAIN-SUFFIX,energy.or.kr
   - DOMAIN-SUFFIX,env.go.jp
   - DOMAIN-SUFFIX,enviagro.go.kr
   - DOMAIN-SUFFIX,eoc.org.hk
   - DOMAIN-SUFFIX,ep.go.kr
   - DOMAIN-SUFFIX,epeople.go.kr
+  - DOMAIN-SUFFIX,epis.or.kr
+  - DOMAIN-SUFFIX,epnc.co.kr
   - DOMAIN-SUFFIX,eposcard.co.jp
+  - DOMAIN-SUFFIX,epost.go.kr
   - DOMAIN-SUFFIX,eprice.com.tw
+  - DOMAIN-SUFFIX,eprivacy.go.kr
+  - DOMAIN-SUFFIX,eprivacy.or.kr
+  - DOMAIN-SUFFIX,eps.go.kr
   - DOMAIN-SUFFIX,erb.org
+  - DOMAIN-SUFFIX,erms.co.kr
   - DOMAIN-SUFFIX,eseoul.go.kr
+  - DOMAIN-SUFFIX,eshare.go.kr
   - DOMAIN-SUFFIX,esigntrust.com
   - DOMAIN-SUFFIX,eslite.com
   - DOMAIN-SUFFIX,esunbank.com.tw
   - DOMAIN-SUFFIX,esurfingcloud.com
+  - DOMAIN-SUFFIX,esuseong.or.kr
   - DOMAIN-SUFFIX,etmall.com.tw
   - DOMAIN-SUFFIX,etri.re.kr
   - DOMAIN-SUFFIX,ettoday.net
+  - DOMAIN-SUFFIX,eulji.ac.kr
   - DOMAIN-SUFFIX,eum.go.kr
+  - DOMAIN-SUFFIX,eumseong.go.kr
+  - DOMAIN-SUFFIX,eunhye.or.kr
   - DOMAIN-SUFFIX,eurokn.com
   - DOMAIN-SUFFIX,ev.or.kr
   - DOMAIN-SUFFIX,evaluation.go.kr
+  - DOMAIN-SUFFIX,evdaegu.or.kr
+  - DOMAIN-SUFFIX,ewha.ac.kr
+  - DOMAIN-SUFFIX,ewp.co.kr
   - DOMAIN-SUFFIX,ex.co.kr
   - DOMAIN-SUFFIX,exco.co.kr
   - DOMAIN-SUFFIX,exmoo.com
   - DOMAIN-SUFFIX,expomikke.jp
   - DOMAIN-SUFFIX,export119.go.kr
   - DOMAIN-SUFFIX,ezweb.ne.jp
+  - DOMAIN-SUFFIX,factoryon.go.kr
   - DOMAIN-SUFFIX,fairprice.com.sg
   - DOMAIN-SUFFIX,family.com.tw
+  - DOMAIN-SUFFIX,familynet.or.kr
+  - DOMAIN-SUFFIX,fanfandaero.kr
+  - DOMAIN-SUFFIX,fantasiafesta.or.kr
   - DOMAIN-SUFFIX,fareastone.com.tw
+  - DOMAIN-SUFFIX,fast-line.tw
   - DOMAIN-SUFFIX,fastretailing.com
+  - DOMAIN-SUFFIX,fcsc.kr
   - DOMAIN-SUFFIX,fdp.or.kr
   - DOMAIN-SUFFIX,feebee.com.tw
+  - DOMAIN-SUFFIX,feebee.tw
   - DOMAIN-SUFFIX,fetnet.net
   - DOMAIN-SUFFIX,fez.go.kr
-  - DOMAIN-SUFFIX,fhyx.hk
+  - DOMAIN-SUFFIX,ffsb.kr
   - DOMAIN-SUFFIX,find853.com
   - DOMAIN-SUFFIX,finnq.com
   - DOMAIN-SUFFIX,fipa.or.kr
   - DOMAIN-SUFFIX,fira.or.kr
   - DOMAIN-SUFFIX,firstbank.com.tw
+  - DOMAIN-SUFFIX,fis.kr
   - DOMAIN-SUFFIX,fishway.go.kr
+  - DOMAIN-SUFFIX,fitic.go.kr
   - DOMAIN-SUFFIX,floodmap.go.kr
   - DOMAIN-SUFFIX,flymeos.com
+  - DOMAIN-SUFFIX,fnhubkorea.kr
+  - DOMAIN-SUFFIX,fomo.or.kr
+  - DOMAIN-SUFFIX,foodinfo.or.kr
+  - DOMAIN-SUFFIX,foodistnavi.jp
+  - DOMAIN-SUFFIX,foodnara.go.kr
   - DOMAIN-SUFFIX,foodpanda.com.tw
   - DOMAIN-SUFFIX,foodpanda.sg
+  - DOMAIN-SUFFIX,foodpolis.kr
   - DOMAIN-SUFFIX,foodsafetykorea.go.kr
+  - DOMAIN-SUFFIX,force4.co.kr
+  - DOMAIN-SUFFIX,foredu.kr
   - DOMAIN-SUFFIX,forest.go.kr
+  - DOMAIN-SUFFIX,foresttrip.go.kr
+  - DOMAIN-SUFFIX,form-mailer.jp
   - DOMAIN-SUFFIX,fortress.com.hk
+  - DOMAIN-SUFFIX,forwoman.or.kr
   - DOMAIN-SUFFIX,foxconn.com
   - DOMAIN-SUFFIX,fpg.com.tw
   - DOMAIN-SUFFIX,freewifi.mo
   - DOMAIN-SUFFIX,fsa.go.jp
   - DOMAIN-SUFFIX,fsc.go.kr
   - DOMAIN-SUFFIX,fss.or.kr
+  - DOMAIN-SUFFIX,fsszine.or.kr
   - DOMAIN-SUFFIX,fta.go.kr
+  - DOMAIN-SUFFIX,fta.or.kr
   - DOMAIN-SUFFIX,ftc.go.kr
   - DOMAIN-SUFFIX,fubon.com
   - DOMAIN-SUFFIX,fubonguardians.com
+  - DOMAIN-SUFFIX,fujisoko.co.jp
+  - DOMAIN-SUFFIX,fujitrans.co.jp
   - DOMAIN-SUFFIX,fujitsu.com
+  - DOMAIN-SUFFIX,funasoto.jp
+  - DOMAIN-SUFFIX,fuso-denki.co.jp
   - DOMAIN-SUFFIX,fwd.com.hk
   - DOMAIN-SUFFIX,g2b.go.kr
+  - DOMAIN-SUFFIX,g4b.go.kr
   - DOMAIN-SUFFIX,g9.co.kr
+  - DOMAIN-SUFFIX,ga21c.seoul.kr
+  - DOMAIN-SUFFIX,gaapd.or.kr
+  - DOMAIN-SUFFIX,gacf.kr
+  - DOMAIN-SUFFIX,gafi.or.kr
+  - DOMAIN-SUFFIX,gafimetaverse.co.kr
+  - DOMAIN-SUFFIX,gaia.go.kr
+  - DOMAIN-SUFFIX,gaja.or.kr
   - DOMAIN-SUFFIX,galaxyentertainment.com
   - DOMAIN-SUFFIX,galaxymacau.com
+  - DOMAIN-SUFFIX,galleria.co.kr
   - DOMAIN-SUFFIX,gallup.co.kr
   - DOMAIN-SUFFIX,gama.or.kr
+  - DOMAIN-SUFFIX,gamecity.ne.jp
   - DOMAIN-SUFFIX,gamer.com.tw
-  - DOMAIN-SUFFIX,gamersky.hk
+  - DOMAIN-SUFFIX,gamevu.co.kr
   - DOMAIN-SUFFIX,gangbuk.go.kr
   - DOMAIN-SUFFIX,gangdong.go.kr
   - DOMAIN-SUFFIX,ganghwa.go.kr
+  - DOMAIN-SUFFIX,gangjin.go.kr
+  - DOMAIN-SUFFIX,gangjin.or.kr
   - DOMAIN-SUFFIX,gangnam.go.kr
   - DOMAIN-SUFFIX,gangseo.seoul.kr
   - DOMAIN-SUFFIX,gaok.or.kr
+  - DOMAIN-SUFFIX,gap.go.kr
   - DOMAIN-SUFFIX,garak.co.kr
+  - DOMAIN-SUFFIX,garena.sg
   - DOMAIN-SUFFIX,garok.or.kr
+  - DOMAIN-SUFFIX,gasarang.go.kr
   - DOMAIN-SUFFIX,gb.go.kr
+  - DOMAIN-SUFFIX,gb119.go.kr
+  - DOMAIN-SUFFIX,gba.go.kr
+  - DOMAIN-SUFFIX,gbci.co.kr
+  - DOMAIN-SUFFIX,gbcidc.or.kr
+  - DOMAIN-SUFFIX,gbcp.or.kr
+  - DOMAIN-SUFFIX,gbdc.co.kr
+  - DOMAIN-SUFFIX,gbe.kr
+  - DOMAIN-SUFFIX,gbfood.or.kr
+  - DOMAIN-SUFFIX,gbgs.go.kr
   - DOMAIN-SUFFIX,gbis.go.kr
+  - DOMAIN-SUFFIX,gbmg.go.kr
+  - DOMAIN-SUFFIX,gbpsa.or.kr
   - DOMAIN-SUFFIX,gbsa.or.kr
+  - DOMAIN-SUFFIX,gbsinbo.co.kr
+  - DOMAIN-SUFFIX,gbsportsall.kr
+  - DOMAIN-SUFFIX,gbtp.or.kr
+  - DOMAIN-SUFFIX,gbtti.or.kr
+  - DOMAIN-SUFFIX,gbus.or.kr
+  - DOMAIN-SUFFIX,gbvt1365.kr
+  - DOMAIN-SUFFIX,gbyc.co.kr
+  - DOMAIN-SUFFIX,gbyouth.go.kr
+  - DOMAIN-SUFFIX,gc.go.kr
+  - DOMAIN-SUFFIX,gcaf.or.kr
   - DOMAIN-SUFFIX,gcc.edu.hk
+  - DOMAIN-SUFFIX,gccaca.kr
   - DOMAIN-SUFFIX,gccity.go.kr
+  - DOMAIN-SUFFIX,gccouncil.go.kr
   - DOMAIN-SUFFIX,gcea.or.kr
   - DOMAIN-SUFFIX,gcgf.or.kr
   - DOMAIN-SUFFIX,gcidc.or.kr
+  - DOMAIN-SUFFIX,gclib.go.kr
+  - DOMAIN-SUFFIX,gcmc.or.kr
   - DOMAIN-SUFFIX,gcon.or.kr
+  - DOMAIN-SUFFIX,gcow.or.kr
+  - DOMAIN-SUFFIX,gcsf.kr
+  - DOMAIN-SUFFIX,gctf.or.kr
+  - DOMAIN-SUFFIX,gctp.kr
+  - DOMAIN-SUFFIX,gcube.or.kr
   - DOMAIN-SUFFIX,gdc.or.kr
+  - DOMAIN-SUFFIX,gdctf.or.kr
+  - DOMAIN-SUFFIX,gdi.re.kr
   - DOMAIN-SUFFIX,gdtp.or.kr
+  - DOMAIN-SUFFIX,geca.or.kr
+  - DOMAIN-SUFFIX,gei.re.kr
+  - DOMAIN-SUFFIX,gen.go.kr
+  - DOMAIN-SUFFIX,gen.hs.kr
   - DOMAIN-SUFFIX,genie.co.kr
   - DOMAIN-SUFFIX,geniee.jp
+  - DOMAIN-SUFFIX,geochang.go.kr
   - DOMAIN-SUFFIX,geocities.jp
+  - DOMAIN-SUFFIX,geoje.go.kr
   - DOMAIN-SUFFIX,geomdan.go.kr
+  - DOMAIN-SUFFIX,gep.or.kr
+  - DOMAIN-SUFFIX,gepa.kr
+  - DOMAIN-SUFFIX,gepa.or.kr
   - DOMAIN-SUFFIX,geps.or.kr
   - DOMAIN-SUFFIX,geumcheon.go.kr
   - DOMAIN-SUFFIX,geumsan.go.kr
+  - DOMAIN-SUFFIX,gfac.or.kr
+  - DOMAIN-SUFFIX,gfez.go.kr
   - DOMAIN-SUFFIX,gfgf.kr
   - DOMAIN-SUFFIX,gfi.or.kr
   - DOMAIN-SUFFIX,gfspi.or.kr
   - DOMAIN-SUFFIX,gg.go.kr
   - DOMAIN-SUFFIX,ggac.or.kr
+  - DOMAIN-SUFFIX,ggarton.or.kr
+  - DOMAIN-SUFFIX,ggbb1366.or.kr
+  - DOMAIN-SUFFIX,ggbpolice.go.kr
   - DOMAIN-SUFFIX,ggc.go.kr
   - DOMAIN-SUFFIX,ggcf.kr
   - DOMAIN-SUFFIX,ggcf.or.kr
+  - DOMAIN-SUFFIX,ggdorm.or.kr
   - DOMAIN-SUFFIX,ggeea.or.kr
   - DOMAIN-SUFFIX,ggenergy.or.kr
+  - DOMAIN-SUFFIX,ggidolbom.kr
   - DOMAIN-SUFFIX,ggmaeul.or.kr
   - DOMAIN-SUFFIX,ggn.or.kr
   - DOMAIN-SUFFIX,ggogo.com
   - DOMAIN-SUFFIX,ggpi.or.kr
+  - DOMAIN-SUFFIX,ggpibank.or.kr
+  - DOMAIN-SUFFIX,ggpolice.go.kr
+  - DOMAIN-SUFFIX,ggre100home.or.kr
+  - DOMAIN-SUFFIX,ggsay.or.kr
   - DOMAIN-SUFFIX,ggtour.or.kr
   - DOMAIN-SUFFIX,ggtourmap.or.kr
   - DOMAIN-SUFFIX,ggursc.or.kr
   - DOMAIN-SUFFIX,ggwf.or.kr
+  - DOMAIN-SUFFIX,ggyc.kr
   - DOMAIN-SUFFIX,gh.or.kr
+  - DOMAIN-SUFFIX,ghct.or.kr
+  - DOMAIN-SUFFIX,ghf.or.kr
+  - DOMAIN-SUFFIX,gib.re.kr
+  - DOMAIN-SUFFIX,gicoms.go.kr
   - DOMAIN-SUFFIX,gicon.or.kr
+  - DOMAIN-SUFFIX,gidaily.co.kr
   - DOMAIN-SUFFIX,gidcc.or.kr
+  - DOMAIN-SUFFIX,gidp.kr
   - DOMAIN-SUFFIX,gie.kr
   - DOMAIN-SUFFIX,gigabyte.com
+  - DOMAIN-SUFFIX,gihoo.or.kr
+  - DOMAIN-SUFFIX,gijang.go.kr
   - DOMAIN-SUFFIX,gill.or.kr
+  - DOMAIN-SUFFIX,gimhae.go.kr
+  - DOMAIN-SUFFIX,gimje.go.kr
   - DOMAIN-SUFFIX,gimpo.go.kr
   - DOMAIN-SUFFIX,giro.or.kr
   - DOMAIN-SUFFIX,gis-heritage.go.kr
   - DOMAIN-SUFFIX,gis.go.kr
+  - DOMAIN-SUFFIX,gist.ac.kr
   - DOMAIN-SUFFIX,giupsos.or.kr
   - DOMAIN-SUFFIX,give.go.kr
   - DOMAIN-SUFFIX,gj50plus.or.kr
+  - DOMAIN-SUFFIX,gjarte.or.kr
   - DOMAIN-SUFFIX,gjbizinfo.or.kr
   - DOMAIN-SUFFIX,gjcb.or.kr
+  - DOMAIN-SUFFIX,gjcci.or.kr
   - DOMAIN-SUFFIX,gjcf.or.kr
   - DOMAIN-SUFFIX,gjchild.kr
   - DOMAIN-SUFFIX,gjcity.go.kr
+  - DOMAIN-SUFFIX,gjcouncil.go.kr
+  - DOMAIN-SUFFIX,gjcs.or.kr
   - DOMAIN-SUFFIX,gjdsc.or.kr
+  - DOMAIN-SUFFIX,gjeec.or.kr
   - DOMAIN-SUFFIX,gjep.or.kr
+  - DOMAIN-SUFFIX,gjeri.kr
   - DOMAIN-SUFFIX,gjf.or.kr
+  - DOMAIN-SUFFIX,gjgc.or.kr
+  - DOMAIN-SUFFIX,gjheatinfo.kr
+  - DOMAIN-SUFFIX,gjhpcall.or.kr
   - DOMAIN-SUFFIX,gji.re.kr
   - DOMAIN-SUFFIX,gjjobgo.com
   - DOMAIN-SUFFIX,gjlabor.org
   - DOMAIN-SUFFIX,gjmc.or.kr
+  - DOMAIN-SUFFIX,gjnobo.or.kr
+  - DOMAIN-SUFFIX,gjpolice.go.kr
   - DOMAIN-SUFFIX,gjsad.or.kr
+  - DOMAIN-SUFFIX,gjshinsegae.co.kr
   - DOMAIN-SUFFIX,gjsinbo.or.kr
+  - DOMAIN-SUFFIX,gjsw.or.kr
+  - DOMAIN-SUFFIX,gjswc.kr
   - DOMAIN-SUFFIX,gjtic.go.kr
   - DOMAIN-SUFFIX,gjto.or.kr
   - DOMAIN-SUFFIX,gjtp.or.kr
+  - DOMAIN-SUFFIX,gjtravel.or.kr
   - DOMAIN-SUFFIX,gjtsc.com
+  - DOMAIN-SUFFIX,gjvol.or.kr
   - DOMAIN-SUFFIX,gjwf.or.kr
+  - DOMAIN-SUFFIX,gjwhc.or.kr
+  - DOMAIN-SUFFIX,gjwomenlink.or.kr
+  - DOMAIN-SUFFIX,gjwwa.or.kr
+  - DOMAIN-SUFFIX,gjyouth.or.kr
+  - DOMAIN-SUFFIX,global-sp.co.kr
   - DOMAIN-SUFFIX,globalnews-union.com
   - DOMAIN-SUFFIX,gm.go.kr
+  - DOMAIN-SUFFIX,gmark.or.kr
   - DOMAIN-SUFFIX,gmarket.co.kr
   - DOMAIN-SUFFIX,gmarket.com
   - DOMAIN-SUFFIX,gmcc.co.kr
   - DOMAIN-SUFFIX,gmhc.kr
   - DOMAIN-SUFFIX,gmr.or.kr
+  - DOMAIN-SUFFIX,gmsc.kr
+  - DOMAIN-SUFFIX,gn.go.kr
+  - DOMAIN-SUFFIX,gnares.go.kr
+  - DOMAIN-SUFFIX,gnavi.co.jp
+  - DOMAIN-SUFFIX,gncci.or.kr
+  - DOMAIN-SUFFIX,gncdc.or.kr
+  - DOMAIN-SUFFIX,gne.go.kr
+  - DOMAIN-SUFFIX,gnfire.go.kr
+  - DOMAIN-SUFFIX,gnsc.or.kr
+  - DOMAIN-SUFFIX,gnst.jp
+  - DOMAIN-SUFFIX,gocamping.or.kr
+  - DOMAIN-SUFFIX,gochang.go.kr
+  - DOMAIN-SUFFIX,goe.go.kr
+  - DOMAIN-SUFFIX,goedy.kr
+  - DOMAIN-SUFFIX,goegh.kr
+  - DOMAIN-SUFFIX,goeic.kr
+  - DOMAIN-SUFFIX,goesan.go.kr
+  - DOMAIN-SUFFIX,goese.kr
+  - DOMAIN-SUFFIX,goesn.kr
+  - DOMAIN-SUFFIX,goheung.go.kr
+  - DOMAIN-SUFFIX,gohyangon.co.kr
   - DOMAIN-SUFFIX,gojobs.go.kr
+  - DOMAIN-SUFFIX,gokams.or.kr
+  - DOMAIN-SUFFIX,gokseong.go.kr
+  - DOMAIN-SUFFIX,goldenjob.or.kr
   - DOMAIN-SUFFIX,golf-jalan.net
+  - DOMAIN-SUFFIX,gom.or.kr
+  - DOMAIN-SUFFIX,gomo.or.kr
   - DOMAIN-SUFFIX,gongju.go.kr
+  - DOMAIN-SUFFIX,gongjucf.or.kr
   - DOMAIN-SUFFIX,gongyoungshop.kr
   - DOMAIN-SUFFIX,goodprice.go.kr
+  - DOMAIN-SUFFIX,goods.go.kr
+  - DOMAIN-SUFFIX,goryeong.go.kr
+  - DOMAIN-SUFFIX,goseong.go.kr
   - DOMAIN-SUFFIX,gosi.go.kr
+  - DOMAIN-SUFFIX,gosi.kr
+  - DOMAIN-SUFFIX,gosims.go.kr
   - DOMAIN-SUFFIX,gov-online.go.jp
   - DOMAIN-SUFFIX,gov.hk
   - DOMAIN-SUFFIX,gov.kr
@@ -547,49 +976,101 @@ payload:
   - DOMAIN-SUFFIX,gov.tw
   - DOMAIN-SUFFIX,goyang.go.kr
   - DOMAIN-SUFFIX,gp.go.kr
+  - DOMAIN-SUFFIX,gpa.kr
   - DOMAIN-SUFFIX,gpbfair.kr
+  - DOMAIN-SUFFIX,gplib.kr
   - DOMAIN-SUFFIX,gppc.or.kr
   - DOMAIN-SUFFIX,grab.com
   - DOMAIN-SUFFIX,grandculture.net
   - DOMAIN-SUFFIX,gratia.edu.hk
+  - DOMAIN-SUFFIX,greendn.tw
   - DOMAIN-SUFFIX,greeninet.or.kr
+  - DOMAIN-SUFFIX,greentable.or.kr
+  - DOMAIN-SUFFIX,greentogether.go.kr
+  - DOMAIN-SUFFIX,greentouch.kr
   - DOMAIN-SUFFIX,gri.re.kr
   - DOMAIN-SUFFIX,grtc.co.kr
+  - DOMAIN-SUFFIX,gs-youth.or.kr
   - DOMAIN-SUFFIX,gseek.kr
+  - DOMAIN-SUFFIX,gsfez.go.kr
+  - DOMAIN-SUFFIX,gsfmc.or.kr
+  - DOMAIN-SUFFIX,gsg1388.or.kr
+  - DOMAIN-SUFFIX,gsgmc.or.kr
   - DOMAIN-SUFFIX,gsic.or.kr
+  - DOMAIN-SUFFIX,gsjob.or.kr
+  - DOMAIN-SUFFIX,gskids.or.kr
+  - DOMAIN-SUFFIX,gsnoin.or.kr
+  - DOMAIN-SUFFIX,gsrc.or.kr
+  - DOMAIN-SUFFIX,gssad.or.kr
   - DOMAIN-SUFFIX,gsshop.com
+  - DOMAIN-SUFFIX,gssi.or.kr
+  - DOMAIN-SUFFIX,gssilver.co.kr
+  - DOMAIN-SUFFIX,gsvc.co.kr
+  - DOMAIN-SUFFIX,gta.or.kr
+  - DOMAIN-SUFFIX,gtc.co.kr
   - DOMAIN-SUFFIX,gtci.or.kr
+  - DOMAIN-SUFFIX,gtlef.or.kr
   - DOMAIN-SUFFIX,gtp.or.kr
   - DOMAIN-SUFFIX,gtrans.or.kr
+  - DOMAIN-SUFFIX,gtsa.go.kr
+  - DOMAIN-SUFFIX,gumc.or.kr
+  - DOMAIN-SUFFIX,gumi.ac.kr
+  - DOMAIN-SUFFIX,gumi.go.kr
   - DOMAIN-SUFFIX,gunpo.go.kr
+  - DOMAIN-SUFFIX,gunsan.go.kr
   - DOMAIN-SUFFIX,gunwi.go.kr
   - DOMAIN-SUFFIX,guri.go.kr
   - DOMAIN-SUFFIX,guro.go.kr
   - DOMAIN-SUFFIX,gurunavi.com
+  - DOMAIN-SUFFIX,gwa.go.kr
   - DOMAIN-SUFFIX,gwanak.go.kr
+  - DOMAIN-SUFFIX,gwanaklabor.kr
   - DOMAIN-SUFFIX,gwanbo.go.kr
   - DOMAIN-SUFFIX,gwangjin.go.kr
+  - DOMAIN-SUFFIX,gwangju.ac.kr
   - DOMAIN-SUFFIX,gwangju.go.kr
   - DOMAIN-SUFFIX,gwangjubiennale.org
   - DOMAIN-SUFFIX,gwangjucfc.kr
   - DOMAIN-SUFFIX,gwangjujob.org
   - DOMAIN-SUFFIX,gwangjusports.org
   - DOMAIN-SUFFIX,gwangsan.go.kr
+  - DOMAIN-SUFFIX,gwangsanlive.kr
+  - DOMAIN-SUFFIX,gwangyang.go.kr
+  - DOMAIN-SUFFIX,gwcf.or.kr
+  - DOMAIN-SUFFIX,gwcid.or.kr
   - DOMAIN-SUFFIX,gwcouncil.kr
   - DOMAIN-SUFFIX,gwd.go.kr
   - DOMAIN-SUFFIX,gwff.kr
+  - DOMAIN-SUFFIX,gwgs.go.kr
+  - DOMAIN-SUFFIX,gwto.or.kr
   - DOMAIN-SUFFIX,gxrcu.com
+  - DOMAIN-SUFFIX,gyac.co.kr
+  - DOMAIN-SUFFIX,gycenter.or.kr
+  - DOMAIN-SUFFIX,gyeongju.go.kr
   - DOMAIN-SUFFIX,gyeongnam.go.kr
   - DOMAIN-SUFFIX,gyeryong.go.kr
   - DOMAIN-SUFFIX,gyeyang.go.kr
+  - DOMAIN-SUFFIX,gypc.or.kr
+  - DOMAIN-SUFFIX,h-nvision.co.jp
+  - DOMAIN-SUFFIX,h2korea.or.kr
   - DOMAIN-SUFFIX,ha.org.hk
+  - DOMAIN-SUFFIX,haccp.or.kr
+  - DOMAIN-SUFFIX,hadong.go.kr
+  - DOMAIN-SUFFIX,haenam.go.kr
+  - DOMAIN-SUFFIX,haenamct.or.kr
+  - DOMAIN-SUFFIX,haeorumville.or.kr
+  - DOMAIN-SUFFIX,hagyesilver.or.kr
   - DOMAIN-SUFFIX,haier.co.kr
   - DOMAIN-SUFFIX,hakone-ekiden.jp
+  - DOMAIN-SUFFIX,hama-midorinokyokai.or.jp
+  - DOMAIN-SUFFIX,haman.go.kr
+  - DOMAIN-SUFFIX,hampyeong.go.kr
   - DOMAIN-SUFFIX,hana-aamc.com
   - DOMAIN-SUFFIX,hana-nanum.com
   - DOMAIN-SUFFIX,hana.hs.kr
   - DOMAIN-SUFFIX,hana1qm.com
   - DOMAIN-SUFFIX,hanabank.com
+  - DOMAIN-SUFFIX,hanabanpokids.or.kr
   - DOMAIN-SUFFIX,hanacapital.co.kr
   - DOMAIN-SUFFIX,hanacard.co.kr
   - DOMAIN-SUFFIX,hanacarecenter.or.kr
@@ -597,14 +1078,20 @@ payload:
   - DOMAIN-SUFFIX,hanafind.com
   - DOMAIN-SUFFIX,hanafn.com
   - DOMAIN-SUFFIX,hanafoundation.or.kr
+  - DOMAIN-SUFFIX,hanaif.re.kr
+  - DOMAIN-SUFFIX,hanainsure.co.kr
   - DOMAIN-SUFFIX,hanais.co.kr
   - DOMAIN-SUFFIX,hanalife.co.kr
   - DOMAIN-SUFFIX,hanam.go.kr
   - DOMAIN-SUFFIX,hanamiso.org
+  - DOMAIN-SUFFIX,hanapat.co.kr
   - DOMAIN-SUFFIX,hanasavings.com
+  - DOMAIN-SUFFIX,hanasingilkids.or.kr
   - DOMAIN-SUFFIX,hanati.co.kr
   - DOMAIN-SUFFIX,hanatrust.com
+  - DOMAIN-SUFFIX,hanaventures.co.kr
   - DOMAIN-SUFFIX,hanaw.com
+  - DOMAIN-SUFFIX,hanbat.ac.kr
   - DOMAIN-SUFFIX,hangseng.com
   - DOMAIN-SUFFIX,hangseng.com.cn
   - DOMAIN-SUFFIX,hani.co.kr
@@ -612,29 +1099,53 @@ payload:
   - DOMAIN-SUFFIX,hankyu-travel.com
   - DOMAIN-SUFFIX,hankyung.com
   - DOMAIN-SUFFIX,hanmail.net
+  - DOMAIN-SUFFIX,hannamhouse.or.kr
   - DOMAIN-SUFFIX,hansaedreams.co.kr
   - DOMAIN-SUFFIX,hanssem.com
   - DOMAIN-SUFFIX,hanwha.co.kr
   - DOMAIN-SUFFIX,hanyang.ac.kr
+  - DOMAIN-SUFFIX,happyms.or.kr
+  - DOMAIN-SUFFIX,happynowon.kr
+  - DOMAIN-SUFFIX,happypaju.or.kr
+  - DOMAIN-SUFFIX,harbour-world.jp
   - DOMAIN-SUFFIX,hatena.ne.jp
+  - DOMAIN-SUFFIX,hbcf.or.kr
   - DOMAIN-SUFFIX,hbrkorea.com
+  - DOMAIN-SUFFIX,hc.go.kr
   - DOMAIN-SUFFIX,hcinnovation.co.kr
   - DOMAIN-SUFFIX,hct.com.tw
+  - DOMAIN-SUFFIX,hcyouth.kr
+  - DOMAIN-SUFFIX,hd2020.co.kr
   - DOMAIN-SUFFIX,headhunt.com.tw
   - DOMAIN-SUFFIX,headlinefinance.hk
   - DOMAIN-SUFFIX,headlinejobs.hk
+  - DOMAIN-SUFFIX,health.kr
   - DOMAIN-SUFFIX,heart-design.jp
+  - DOMAIN-SUFFIX,hectofinancial.co.kr
   - DOMAIN-SUFFIX,heemangstudio.org
   - DOMAIN-SUFFIX,helloarchive.co.kr
+  - DOMAIN-SUFFIX,helpcosmetic.or.kr
+  - DOMAIN-SUFFIX,helplaw24.go.kr
   - DOMAIN-SUFFIX,heritage.go.kr
+  - DOMAIN-SUFFIX,heung-a.co.kr
+  - DOMAIN-SUFFIX,hf.go.kr
+  - DOMAIN-SUFFIX,hfct.or.kr
+  - DOMAIN-SUFFIX,hff.or.kr
   - DOMAIN-SUFFIX,hgbus.co.kr
   - DOMAIN-SUFFIX,hgc.com.hk
+  - DOMAIN-SUFFIX,hhiarts.co.kr
   - DOMAIN-SUFFIX,hi-life.com.tw
   - DOMAIN-SUFFIX,hikorea.go.kr
+  - DOMAIN-SUFFIX,hikosma.or.kr
   - DOMAIN-SUFFIX,hiks.or.kr
+  - DOMAIN-SUFFIX,hiltonyokohama.jp
   - DOMAIN-SUFFIX,hinet.net
+  - DOMAIN-SUFFIX,hins.or.kr
+  - DOMAIN-SUFFIX,hipass.co.kr
   - DOMAIN-SUFFIX,hira.or.kr
   - DOMAIN-SUFFIX,his-j.com
+  - DOMAIN-SUFFIX,his.co.jp
+  - DOMAIN-SUFFIX,hit.ac.kr
   - DOMAIN-SUFFIX,hitachi-ies.co.jp
   - DOMAIN-SUFFIX,hitachi.co.jp
   - DOMAIN-SUFFIX,hjit.co.kr
@@ -652,7 +1163,6 @@ payload:
   - DOMAIN-SUFFIX,hkcsl-5g.com
   - DOMAIN-SUFFIX,hkcsl.com
   - DOMAIN-SUFFIX,hkct.edu.hk
-  - DOMAIN-SUFFIX,hkctadmission.edu.hk
   - DOMAIN-SUFFIX,hkdnr.hk
   - DOMAIN-SUFFIX,hkeaa.edu.hk
   - DOMAIN-SUFFIX,hkelectric.com
@@ -673,36 +1183,61 @@ payload:
   - DOMAIN-SUFFIX,hksh.com
   - DOMAIN-SUFFIX,hkstp.org
   - DOMAIN-SUFFIX,hksyu.edu
-  - DOMAIN-SUFFIX,hkt.ai
   - DOMAIN-SUFFIX,hkt.com
   - DOMAIN-SUFFIX,hktv.com.hk
   - DOMAIN-SUFFIX,hktvmall.com
   - DOMAIN-SUFFIX,hku.hk
+  - DOMAIN-SUFFIX,hldcc.or.kr
   - DOMAIN-SUFFIX,hmall.com
   - DOMAIN-SUFFIX,hncb.com.tw
+  - DOMAIN-SUFFIX,hncenter.or.kr
   - DOMAIN-SUFFIX,hnsmall.com
+  - DOMAIN-SUFFIX,hollandexam.com
+  - DOMAIN-SUFFIX,holt.or.kr
+  - DOMAIN-SUFFIX,homenumbermeta.co.kr
   - DOMAIN-SUFFIX,homeplus.co.kr
   - DOMAIN-SUFFIX,hometax.go.kr
+  - DOMAIN-SUFFIX,honam.ac.kr
+  - DOMAIN-SUFFIX,honamict.kr
   - DOMAIN-SUFFIX,honda.co.jp
+  - DOMAIN-SUFFIX,hongcheon.go.kr
+  - DOMAIN-SUFFIX,hongju.or.kr
   - DOMAIN-SUFFIX,hongkongairlines.com
-  - DOMAIN-SUFFIX,hongkongdaily.net
   - DOMAIN-SUFFIX,hongkongpost.hk
   - DOMAIN-SUFFIX,hongseong.go.kr
+  - DOMAIN-SUFFIX,honmokury.jp
+  - DOMAIN-SUFFIX,hotel-newgrand.co.jp
   - DOMAIN-SUFFIX,hotpepper.jp
+  - DOMAIN-SUFFIX,houseconsulting.co.jp
   - DOMAIN-SUFFIX,housefun.com.tw
+  - DOMAIN-SUFFIX,houseownersclub.jp
+  - DOMAIN-SUFFIX,hrd.go.kr
+  - DOMAIN-SUFFIX,hrd4u.or.kr
+  - DOMAIN-SUFFIX,hrdb.go.kr
   - DOMAIN-SUFFIX,hrdkorea.or.kr
+  - DOMAIN-SUFFIX,hsacc.co.kr
   - DOMAIN-SUFFIX,hsad.co.kr
   - DOMAIN-SUFFIX,hsbc.com.hk
   - DOMAIN-SUFFIX,hsbcjt.cn
+  - DOMAIN-SUFFIX,hscf.or.kr
   - DOMAIN-SUFFIX,hscity.go.kr
+  - DOMAIN-SUFFIX,hsg.go.kr
   - DOMAIN-SUFFIX,hsmc.or.kr
   - DOMAIN-SUFFIX,huatian.net
+  - DOMAIN-SUFFIX,hufs.ac.kr
+  - DOMAIN-SUFFIX,hugkorea.or.kr
   - DOMAIN-SUFFIX,humanrights.go.kr
   - DOMAIN-SUFFIX,hunchunnet.com
   - DOMAIN-SUFFIX,hunet.co.kr
   - DOMAIN-SUFFIX,huoche.net
+  - DOMAIN-SUFFIX,hurb.or.kr
+  - DOMAIN-SUFFIX,hwasun.go.kr
   - DOMAIN-SUFFIX,hxblzt.com
+  - DOMAIN-SUFFIX,hyangto.or.kr
+  - DOMAIN-SUFFIX,hyattregencyyokohama.jp
   - DOMAIN-SUFFIX,hybecorp.com
+  - DOMAIN-SUFFIX,hyd.com.tw
+  - DOMAIN-SUFFIX,hygn.go.kr
   - DOMAIN-SUFFIX,hyotown.or.kr
   - DOMAIN-SUFFIX,hyundai.com
   - DOMAIN-SUFFIX,hyundaihmall.com
@@ -710,97 +1245,234 @@ payload:
   - DOMAIN-SUFFIX,i-nuri.go.kr
   - DOMAIN-SUFFIX,i-se.co.kr
   - DOMAIN-SUFFIX,i-sh.co.kr
+  - DOMAIN-SUFFIX,iaciac.go.kr
   - DOMAIN-SUFFIX,iacstatic.co.kr
+  - DOMAIN-SUFFIX,iae.or.kr
+  - DOMAIN-SUFFIX,iagenda21.or.kr
   - DOMAIN-SUFFIX,iapc.or.kr
   - DOMAIN-SUFFIX,iba-fes.jp
+  - DOMAIN-SUFFIX,ibabun.jp
   - DOMAIN-SUFFIX,ibk.co.kr
   - DOMAIN-SUFFIX,ibon.com.tw
+  - DOMAIN-SUFFIX,ibuk5do.go.kr
   - DOMAIN-SUFFIX,icac.hk
   - DOMAIN-SUFFIX,icac.org.hk
   - DOMAIN-SUFFIX,icbc.com.mo
   - DOMAIN-SUFFIX,icbp.go.kr
   - DOMAIN-SUFFIX,icdonggu.go.kr
+  - DOMAIN-SUFFIX,ice.go.kr
+  - DOMAIN-SUFFIX,icecgj.or.kr
+  - DOMAIN-SUFFIX,icfyouth.or.kr
+  - DOMAIN-SUFFIX,icheon-hrd.or.kr
   - DOMAIN-SUFFIX,icheon.go.kr
+  - DOMAIN-SUFFIX,icheonlib.go.kr
+  - DOMAIN-SUFFIX,ichonold.or.kr
   - DOMAIN-SUFFIX,icl.go.kr
   - DOMAIN-SUFFIX,icmc.or.kr
+  - DOMAIN-SUFFIX,icmsw.co.kr
   - DOMAIN-SUFFIX,icouncil.go.kr
+  - DOMAIN-SUFFIX,icpa.or.kr
+  - DOMAIN-SUFFIX,icpolice.go.kr
+  - DOMAIN-SUFFIX,icsakhalin.co.kr
   - DOMAIN-SUFFIX,icsinbo.or.kr
+  - DOMAIN-SUFFIX,icsw.or.kr
+  - DOMAIN-SUFFIX,ictf.or.kr
   - DOMAIN-SUFFIX,ictr.or.kr
+  - DOMAIN-SUFFIX,idolbom.go.kr
+  - DOMAIN-SUFFIX,idolreport.jp
   - DOMAIN-SUFFIX,idrc.or.kr
+  - DOMAIN-SUFFIX,idust.co.jp
   - DOMAIN-SUFFIX,ieatpe.org.tw
+  - DOMAIN-SUFFIX,ienc.co.kr
   - DOMAIN-SUFFIX,iendc.go.kr
   - DOMAIN-SUFFIX,ifac.or.kr
   - DOMAIN-SUFFIX,ifez.go.kr
   - DOMAIN-SUFFIX,iftm.edu.mo
   - DOMAIN-SUFFIX,ifwf.or.kr
   - DOMAIN-SUFFIX,igc.or.kr
+  - DOMAIN-SUFFIX,igreen.or.kr
+  - DOMAIN-SUFFIX,igsc.or.kr
   - DOMAIN-SUFFIX,ih.co.kr
+  - DOMAIN-SUFFIX,ihc.go.kr
   - DOMAIN-SUFFIX,ii.re.kr
+  - DOMAIN-SUFFIX,iii.org.tw
+  - DOMAIN-SUFFIX,iitp.kr
+  - DOMAIN-SUFFIX,ijnto.or.kr
   - DOMAIN-SUFFIX,ikcc.or.kr
+  - DOMAIN-SUFFIX,iksan.go.kr
+  - DOMAIN-SUFFIX,ikw.ac.kr
+  - DOMAIN-SUFFIX,iljarihub.or.kr
+  - DOMAIN-SUFFIX,ilmoa.go.kr
   - DOMAIN-SUFFIX,ilovegohyang.go.kr
+  - DOMAIN-SUFFIX,ilovewater.or.kr
+  - DOMAIN-SUFFIX,ilyo.co.kr
+  - DOMAIN-SUFFIX,imaker.or.kr
+  - DOMAIN-SUFFIX,imatama.jp
+  - DOMAIN-SUFFIX,imhc.co.kr
+  - DOMAIN-SUFFIX,immigration.go.kr
   - DOMAIN-SUFFIX,impress.co.jp
+  - DOMAIN-SUFFIX,imsil.go.kr
   - DOMAIN-SUFFIX,incheon.go.kr
   - DOMAIN-SUFFIX,incheonairport.kr
   - DOMAIN-SUFFIX,incheonlib.go.kr
   - DOMAIN-SUFFIX,incinemas.com.sg
   - DOMAIN-SUFFIX,index.go.kr
+  - DOMAIN-SUFFIX,induk.ac.kr
   - DOMAIN-SUFFIX,industryland.or.kr
+  - DOMAIN-SUFFIX,inet.co.jp
+  - DOMAIN-SUFFIX,inje.go.kr
   - DOMAIN-SUFFIX,innity.com
   - DOMAIN-SUFFIX,innovation.go.kr
+  - DOMAIN-SUFFIX,innovationacademy.kr
+  - DOMAIN-SUFFIX,ins.or.kr
+  - DOMAIN-SUFFIX,inscc.kr
   - DOMAIN-SUFFIX,insiseol.or.kr
+  - DOMAIN-SUFFIX,insurancesupport.or.kr
   - DOMAIN-SUFFIX,interpark.com
+  - DOMAIN-SUFFIX,invensync.kr
   - DOMAIN-SUFFIX,investkorea.org
+  - DOMAIN-SUFFIX,investpool.go.kr
   - DOMAIN-SUFFIX,investseoul.kr
+  - DOMAIN-SUFFIX,ioj.go.kr
+  - DOMAIN-SUFFIX,ip-navi.or.kr
+  - DOMAIN-SUFFIX,ipat.or.kr
+  - DOMAIN-SUFFIX,ipdh.co.kr
+  - DOMAIN-SUFFIX,ipedu.kr
+  - DOMAIN-SUFFIX,ipkorea.go.kr
   - DOMAIN-SUFFIX,ipm.edu.mo
   - DOMAIN-SUFFIX,ipm.mo
+  - DOMAIN-SUFFIX,ipmarket.or.kr
   - DOMAIN-SUFFIX,ips.go.kr
   - DOMAIN-SUFFIX,ir-service.net
+  - DOMAIN-SUFFIX,irb.or.kr
+  - DOMAIN-SUFFIX,iris.go.kr
+  - DOMAIN-SUFFIX,iros.go.kr
+  - DOMAIN-SUFFIX,isaak.or.kr
+  - DOMAIN-SUFFIX,iscf.kr
   - DOMAIN-SUFFIX,isct.ac.jp
   - DOMAIN-SUFFIX,isize.com
   - DOMAIN-SUFFIX,islandbiennale.or.kr
   - DOMAIN-SUFFIX,ismartcity.co.kr
   - DOMAIN-SUFFIX,isms-p.or.kr
+  - DOMAIN-SUFFIX,isms.jp
   - DOMAIN-SUFFIX,isplus.com
+  - DOMAIN-SUFFIX,issi.or.kr
+  - DOMAIN-SUFFIX,issl.go.kr
+  - DOMAIN-SUFFIX,isunfar.com.tw
+  - DOMAIN-SUFFIX,iswf.or.kr
+  - DOMAIN-SUFFIX,it-1.kr
+  - DOMAIN-SUFFIX,itkc.or.kr
   - DOMAIN-SUFFIX,itle.or.kr
   - DOMAIN-SUFFIX,ito.or.kr
   - DOMAIN-SUFFIX,itp.or.kr
+  - DOMAIN-SUFFIX,itrocks.kr
+  - DOMAIN-SUFFIX,its.ulsan.kr
   - DOMAIN-SUFFIX,itservice.or.kr
+  - DOMAIN-SUFFIX,iwest.co.kr
+  - DOMAIN-SUFFIX,iymca.or.kr
   - DOMAIN-SUFFIX,j-server.com
+  - DOMAIN-SUFFIX,jabinanum.or.kr
   - DOMAIN-SUFFIX,jal.co.jp
+  - DOMAIN-SUFFIX,jalan.jp
   - DOMAIN-SUFFIX,jalan.net
+  - DOMAIN-SUFFIX,jam.go.kr
+  - DOMAIN-SUFFIX,jams.or.kr
+  - DOMAIN-SUFFIX,jangheung.go.kr
+  - DOMAIN-SUFFIX,jangseong.go.kr
+  - DOMAIN-SUFFIX,jangsu.go.kr
   - DOMAIN-SUFFIX,japan.go.jp
   - DOMAIN-SUFFIX,japanpost.jp
   - DOMAIN-SUFFIX,jardines.com
+  - DOMAIN-SUFFIX,jares.go.kr
   - DOMAIN-SUFFIX,jasso.go.jp
+  - DOMAIN-SUFFIX,jawolspace.kr
+  - DOMAIN-SUFFIX,jbares.go.kr
+  - DOMAIN-SUFFIX,jbct.or.kr
+  - DOMAIN-SUFFIX,jbedu.kr
+  - DOMAIN-SUFFIX,jbnu.ac.kr
+  - DOMAIN-SUFFIX,jbstatecouncil.jeonbuk.kr
+  - DOMAIN-SUFFIX,jbwf.or.kr
   - DOMAIN-SUFFIX,jcb.co.jp
   - DOMAIN-SUFFIX,jcci.or.jp
+  - DOMAIN-SUFFIX,jcdm.or.kr
+  - DOMAIN-SUFFIX,jcia.or.kr
+  - DOMAIN-SUFFIX,jcid.or.kr
   - DOMAIN-SUFFIX,jd.hk
-  - DOMAIN-SUFFIX,jdonline.com.hk
+  - DOMAIN-SUFFIX,jdcon.co.kr
+  - DOMAIN-SUFFIX,jecheon.go.kr
+  - DOMAIN-SUFFIX,jeci.kr
+  - DOMAIN-SUFFIX,jees.or.jp
+  - DOMAIN-SUFFIX,jeipi.or.kr
   - DOMAIN-SUFFIX,jeju.go.kr
+  - DOMAIN-SUFFIX,jeju43peace.or.kr
   - DOMAIN-SUFFIX,jemulpo.go.kr
   - DOMAIN-SUFFIX,jeonbuk.go.kr
+  - DOMAIN-SUFFIX,jeongeup.go.kr
+  - DOMAIN-SUFFIX,jeongseon.go.kr
+  - DOMAIN-SUFFIX,jeonju.go.kr
   - DOMAIN-SUFFIX,jeonnam-gwangju.go.kr
   - DOMAIN-SUFFIX,jeonnam.go.kr
+  - DOMAIN-SUFFIX,jepa.kr
+  - DOMAIN-SUFFIX,jestina.co.kr
   - DOMAIN-SUFFIX,jetro.go.jp
+  - DOMAIN-SUFFIX,jewfri.kr
+  - DOMAIN-SUFFIX,jexport.or.kr
+  - DOMAIN-SUFFIX,jfac.kr
   - DOMAIN-SUFFIX,jftc.go.jp
+  - DOMAIN-SUFFIX,jgplus.go.kr
+  - DOMAIN-SUFFIX,jgsc1229.or.kr
   - DOMAIN-SUFFIX,jiankang.com
+  - DOMAIN-SUFFIX,jihe.go.kr
+  - DOMAIN-SUFFIX,jinan.go.kr
+  - DOMAIN-SUFFIX,jincheon.go.kr
+  - DOMAIN-SUFFIX,jindo.go.kr
   - DOMAIN-SUFFIX,jinji.go.jp
+  - DOMAIN-SUFFIX,jinju.go.kr
+  - DOMAIN-SUFFIX,jinsil.go.kr
+  - DOMAIN-SUFFIX,jipdec.or.jp
   - DOMAIN-SUFFIX,jis.go.kr
+  - DOMAIN-SUFFIX,jjpat.co.kr
   - DOMAIN-SUFFIX,jlpt.jp
   - DOMAIN-SUFFIX,jma.go.jp
+  - DOMAIN-SUFFIX,jncf.or.kr
+  - DOMAIN-SUFFIX,jncsw.or.kr
+  - DOMAIN-SUFFIX,jndc.co.kr
+  - DOMAIN-SUFFIX,jngjsobang.go.kr
+  - DOMAIN-SUFFIX,jnhs.kr
+  - DOMAIN-SUFFIX,jni.re.kr
+  - DOMAIN-SUFFIX,jnmall.kr
+  - DOMAIN-SUFFIX,jnrise.or.kr
+  - DOMAIN-SUFFIX,jnsad.or.kr
+  - DOMAIN-SUFFIX,jnsinbo.or.kr
+  - DOMAIN-SUFFIX,jnsobang.go.kr
+  - DOMAIN-SUFFIX,jnsp.re.kr
+  - DOMAIN-SUFFIX,jnsports.or.kr
+  - DOMAIN-SUFFIX,jntle.kr
+  - DOMAIN-SUFFIX,jntp.or.kr
+  - DOMAIN-SUFFIX,jnu.ac.kr
+  - DOMAIN-SUFFIX,jnvc1365.or.kr
+  - DOMAIN-SUFFIX,jnvsl.go.kr
+  - DOMAIN-SUFFIX,jnyouth.or.kr
+  - DOMAIN-SUFFIX,jnyouthcenter.kr
   - DOMAIN-SUFFIX,job853.com
   - DOMAIN-SUFFIX,jobaba.net
   - DOMAIN-SUFFIX,jobcnt.or.kr
   - DOMAIN-SUFFIX,jobforum.tw
   - DOMAIN-SUFFIX,jobkorea.co.kr
+  - DOMAIN-SUFFIX,jobnlab.co.kr
+  - DOMAIN-SUFFIX,jobplustv.or.kr
   - DOMAIN-SUFFIX,jobsalary.com.tw
   - DOMAIN-SUFFIX,jobsdb.com
   - DOMAIN-SUFFIX,jobstreet.com.sg
+  - DOMAIN-SUFFIX,jogyesa.kr
+  - DOMAIN-SUFFIX,joietravel.com.tw
   - DOMAIN-SUFFIX,jongno.go.kr
   - DOMAIN-SUFFIX,joongang.co.kr
   - DOMAIN-SUFFIX,jorsindo.com
+  - DOMAIN-SUFFIX,jp.go.kr
   - DOMAIN-SUFFIX,jp.indeed.com
   - DOMAIN-SUFFIX,jpdirect.jp
+  - DOMAIN-SUFFIX,jpg.or.kr
   - DOMAIN-SUFFIX,jpix.ad.jp
   - DOMAIN-SUFFIX,jpnap.net
   - DOMAIN-SUFFIX,jprs.co.jp
@@ -810,22 +1482,39 @@ payload:
   - DOMAIN-SUFFIX,jr-odekake.net
   - DOMAIN-SUFFIX,jreast.co.jp
   - DOMAIN-SUFFIX,jrkyushu.co.jp
+  - DOMAIN-SUFFIX,jryscc.co.jp
+  - DOMAIN-SUFFIX,jsmc.or.kr
   - DOMAIN-SUFFIX,jst.go.jp
   - DOMAIN-SUFFIX,jtb.co.jp
   - DOMAIN-SUFFIX,jtbc.co.kr
   - DOMAIN-SUFFIX,jtbgaiarec.co.jp
+  - DOMAIN-SUFFIX,jtei.or.kr
+  - DOMAIN-SUFFIX,jthink.kr
+  - DOMAIN-SUFFIX,jubuclub.or.kr
+  - DOMAIN-SUFFIX,juct.co.kr
   - DOMAIN-SUFFIX,juminegov.go.kr
   - DOMAIN-SUFFIX,jun2020.com
   - DOMAIN-SUFFIX,jung.daegu.kr
   - DOMAIN-SUFFIX,junggu.seoul.kr
+  - DOMAIN-SUFFIX,junggu.ulsan.kr
   - DOMAIN-SUFFIX,junggucouncil.daegu.kr
   - DOMAIN-SUFFIX,jungnang.go.kr
+  - DOMAIN-SUFFIX,juso.go.kr
+  - DOMAIN-SUFFIX,jwomen.or.kr
+  - DOMAIN-SUFFIX,jwri.kr
   - DOMAIN-SUFFIX,jype.com
   - DOMAIN-SUFFIX,jytsdkj.com
   - DOMAIN-SUFFIX,k-his.or.kr
   - DOMAIN-SUFFIX,k-medi.or.kr
+  - DOMAIN-SUFFIX,k-minwon.or.kr
   - DOMAIN-SUFFIX,k-pis.go.kr
+  - DOMAIN-SUFFIX,k-startup.go.kr
   - DOMAIN-SUFFIX,k-stat.go.kr
+  - DOMAIN-SUFFIX,k-vcast.kr
+  - DOMAIN-SUFFIX,k6000.or.kr
+  - DOMAIN-SUFFIX,kaeri.re.kr
+  - DOMAIN-SUFFIX,kafr.or.kr
+  - DOMAIN-SUFFIX,kahp.or.kr
   - DOMAIN-SUFFIX,kaia.re.kr
   - DOMAIN-SUFFIX,kaist.ac.kr
   - DOMAIN-SUFFIX,kakao.com
@@ -833,11 +1522,21 @@ payload:
   - DOMAIN-SUFFIX,kakaocdn.net
   - DOMAIN-SUFFIX,kakaot.com
   - DOMAIN-SUFFIX,kakaotalk.com
-  - DOMAIN-SUFFIX,kalebooster.com
+  - DOMAIN-SUFFIX,kalis.or.kr
+  - DOMAIN-SUFFIX,kama.or.kr
+  - DOMAIN-SUFFIX,kamis.or.kr
   - DOMAIN-SUFFIX,kantei.go.jp
   - DOMAIN-SUFFIX,kapid.org
+  - DOMAIN-SUFFIX,kari.re.kr
   - DOMAIN-SUFFIX,kasa.go.kr
+  - DOMAIN-SUFFIX,kasb.or.kr
+  - DOMAIN-SUFFIX,kasi.re.kr
+  - DOMAIN-SUFFIX,katon.or.kr
+  - DOMAIN-SUFFIX,katri.or.kr
   - DOMAIN-SUFFIX,kats.go.kr
+  - DOMAIN-SUFFIX,kawamoto-ind.co.jp
+  - DOMAIN-SUFFIX,kaws.or.kr
+  - DOMAIN-SUFFIX,kba.or.kr
   - DOMAIN-SUFFIX,kbanknow.com
   - DOMAIN-SUFFIX,kbcard.com
   - DOMAIN-SUFFIX,kbci.co.kr
@@ -851,155 +1550,327 @@ payload:
   - DOMAIN-SUFFIX,kbro.com.tw
   - DOMAIN-SUFFIX,kbs.co.kr
   - DOMAIN-SUFFIX,kbsec.co.kr
+  - DOMAIN-SUFFIX,kbsi.re.kr
   - DOMAIN-SUFFIX,kbstar.com
   - DOMAIN-SUFFIX,kca.go.kr
+  - DOMAIN-SUFFIX,kca.kr
   - DOMAIN-SUFFIX,kcar.com
   - DOMAIN-SUFFIX,kcarbon.or.kr
   - DOMAIN-SUFFIX,kcc.go.kr
+  - DOMAIN-SUFFIX,kccf.or.kr
+  - DOMAIN-SUFFIX,kcdrc.kr
   - DOMAIN-SUFFIX,kcg.go.kr
+  - DOMAIN-SUFFIX,kcga.go.kr
+  - DOMAIN-SUFFIX,kcgp.or.kr
+  - DOMAIN-SUFFIX,kci.go.kr
   - DOMAIN-SUFFIX,kcmf.or.kr
+  - DOMAIN-SUFFIX,kcomwel.or.kr
   - DOMAIN-SUFFIX,kcpass.or.kr
+  - DOMAIN-SUFFIX,kcta.or.kr
+  - DOMAIN-SUFFIX,kcva.or.kr
   - DOMAIN-SUFFIX,kdaa.or.kr
+  - DOMAIN-SUFFIX,kdb.co.kr
   - DOMAIN-SUFFIX,kdca.go.kr
+  - DOMAIN-SUFFIX,kddi-learning.jp
   - DOMAIN-SUFFIX,kddi.com
+  - DOMAIN-SUFFIX,kdemo.or.kr
+  - DOMAIN-SUFFIX,kdhc.co.kr
+  - DOMAIN-SUFFIX,kdi.re.kr
   - DOMAIN-SUFFIX,kdissw.or.kr
+  - DOMAIN-SUFFIX,kdra.or.kr
+  - DOMAIN-SUFFIX,kdream.or.kr
+  - DOMAIN-SUFFIX,kdsa.or.kr
+  - DOMAIN-SUFFIX,kduniv.ac.kr
   - DOMAIN-SUFFIX,kead.or.kr
   - DOMAIN-SUFFIX,kebhana.com
+  - DOMAIN-SUFFIX,keci.or.kr
+  - DOMAIN-SUFFIX,keco.or.kr
   - DOMAIN-SUFFIX,kedglobal.com
+  - DOMAIN-SUFFIX,kedi.re.kr
   - DOMAIN-SUFFIX,kedindex.com
   - DOMAIN-SUFFIX,keei.re.kr
+  - DOMAIN-SUFFIX,kehi.co.kr
+  - DOMAIN-SUFFIX,keia.or.kr
   - DOMAIN-SUFFIX,keidanren.or.jp
   - DOMAIN-SUFFIX,keio.ac.jp
+  - DOMAIN-SUFFIX,keis.or.kr
   - DOMAIN-SUFFIX,keit.re.kr
+  - DOMAIN-SUFFIX,keiti.re.kr
+  - DOMAIN-SUFFIX,keli.kr
   - DOMAIN-SUFFIX,kepco.co.jp
   - DOMAIN-SUFFIX,kepco.co.kr
+  - DOMAIN-SUFFIX,keri.re.kr
+  - DOMAIN-SUFFIX,keris.or.kr
   - DOMAIN-SUFFIX,kerrytj.com
   - DOMAIN-SUFFIX,kesco.or.kr
+  - DOMAIN-SUFFIX,ketep.re.kr
+  - DOMAIN-SUFFIX,keti.re.kr
   - DOMAIN-SUFFIX,kfb.or.kr
   - DOMAIN-SUFFIX,kfcpi.or.kr
+  - DOMAIN-SUFFIX,kfda1024.or.kr
+  - DOMAIN-SUFFIX,kfn1004.co.kr
+  - DOMAIN-SUFFIX,kfsp.or.kr
+  - DOMAIN-SUFFIX,kftc.or.kr
+  - DOMAIN-SUFFIX,kftcvan.or.kr
+  - DOMAIN-SUFFIX,kfvc.or.kr
   - DOMAIN-SUFFIX,kgcbrand.com
+  - DOMAIN-SUFFIX,kgcshop.co.kr
   - DOMAIN-SUFFIX,kgeu.org
   - DOMAIN-SUFFIX,kgi.com
   - DOMAIN-SUFFIX,kgs.or.kr
+  - DOMAIN-SUFFIX,kha.or.kr
   - DOMAIN-SUFFIX,khcert.or.kr
   - DOMAIN-SUFFIX,khealth.or.kr
+  - DOMAIN-SUFFIX,khepi.or.kr
   - DOMAIN-SUFFIX,khidi.or.kr
+  - DOMAIN-SUFFIX,khis.kr
   - DOMAIN-SUFFIX,khiss.go.kr
+  - DOMAIN-SUFFIX,khmc.or.kr
   - DOMAIN-SUFFIX,khnp.co.kr
+  - DOMAIN-SUFFIX,khoa.go.kr
+  - DOMAIN-SUFFIX,khp.re.kr
   - DOMAIN-SUFFIX,khs.go.kr
+  - DOMAIN-SUFFIX,khu.ac.kr
+  - DOMAIN-SUFFIX,khug.or.kr
   - DOMAIN-SUFFIX,kia.com
+  - DOMAIN-SUFFIX,kias.re.kr
   - DOMAIN-SUFFIX,kiat.or.kr
+  - DOMAIN-SUFFIX,kibo.or.kr
   - DOMAIN-SUFFIX,kic.kr
+  - DOMAIN-SUFFIX,kicece.or.kr
   - DOMAIN-SUFFIX,kicet.re.kr
   - DOMAIN-SUFFIX,kicox.or.kr
+  - DOMAIN-SUFFIX,kicpa.or.kr
   - DOMAIN-SUFFIX,kics.go.kr
+  - DOMAIN-SUFFIX,kida.re.kr
+  - DOMAIN-SUFFIX,kidi.or.kr
   - DOMAIN-SUFFIX,kidp.or.kr
+  - DOMAIN-SUFFIX,kiel.re.kr
+  - DOMAIN-SUFFIX,kiep.go.kr
+  - DOMAIN-SUFFIX,kiet.re.kr
+  - DOMAIN-SUFFIX,kigepe.or.kr
   - DOMAIN-SUFFIX,kihasa.re.kr
+  - DOMAIN-SUFFIX,kihasain.kr
+  - DOMAIN-SUFFIX,kihf.or.kr
+  - DOMAIN-SUFFIX,kiip.re.kr
+  - DOMAIN-SUFFIX,kimm.re.kr
+  - DOMAIN-SUFFIX,kims.or.kr
+  - DOMAIN-SUFFIX,kimst.re.kr
+  - DOMAIN-SUFFIX,kinac.re.kr
+  - DOMAIN-SUFFIX,kinfa.or.kr
   - DOMAIN-SUFFIX,kingbus.com.tw
   - DOMAIN-SUFFIX,kinmen.org.tw
+  - DOMAIN-SUFFIX,kins.re.kr
   - DOMAIN-SUFFIX,kintex.com
   - DOMAIN-SUFFIX,kinxcdn.com
+  - DOMAIN-SUFFIX,kioskui.or.kr
   - DOMAIN-SUFFIX,kiost.ac.kr
+  - DOMAIN-SUFFIX,kipfa.or.kr
+  - DOMAIN-SUFFIX,kipi.or.kr
   - DOMAIN-SUFFIX,kipo.go.kr
+  - DOMAIN-SUFFIX,kipris.or.kr
   - DOMAIN-SUFFIX,kips.kr
   - DOMAIN-SUFFIX,kisa.kr
   - DOMAIN-SUFFIX,kisa.or.kr
+  - DOMAIN-SUFFIX,kisdi.re.kr
+  - DOMAIN-SUFFIX,kised.or.kr
   - DOMAIN-SUFFIX,kisia.or.kr
   - DOMAIN-SUFFIX,kist.re.kr
+  - DOMAIN-SUFFIX,kista.re.kr
+  - DOMAIN-SUFFIX,kisti.re.kr
+  - DOMAIN-SUFFIX,kit.ac.kr
+  - DOMAIN-SUFFIX,kitech.re.kr
+  - DOMAIN-SUFFIX,kiwu.ac.kr
+  - DOMAIN-SUFFIX,kjgom.or.kr
   - DOMAIN-SUFFIX,kjscf.or.kr
+  - DOMAIN-SUFFIX,kjwc.or.kr
+  - DOMAIN-SUFFIX,kjywca.or.kr
   - DOMAIN-SUFFIX,kkbox.com
   - DOMAIN-SUFFIX,kkday.com
   - DOMAIN-SUFFIX,kktix.com
   - DOMAIN-SUFFIX,klac.or.kr
+  - DOMAIN-SUFFIX,kli.re.kr
+  - DOMAIN-SUFFIX,klid.or.kr
+  - DOMAIN-SUFFIX,klnet.co.kr
+  - DOMAIN-SUFFIX,klnews.co.kr
   - DOMAIN-SUFFIX,klook.com
+  - DOMAIN-SUFFIX,klout.co.kr
+  - DOMAIN-SUFFIX,klri.re.kr
   - DOMAIN-SUFFIX,kma.go.kr
   - DOMAIN-SUFFIX,kmcc.go.kr
+  - DOMAIN-SUFFIX,kmdia.or.kr
+  - DOMAIN-SUFFIX,kmedihub.re.kr
+  - DOMAIN-SUFFIX,kmfa.co.kr
   - DOMAIN-SUFFIX,kmi.re.kr
+  - DOMAIN-SUFFIX,kmooc.kr
+  - DOMAIN-SUFFIX,knia.or.kr
   - DOMAIN-SUFFIX,knmh.go.kr
   - DOMAIN-SUFFIX,knoc.co.kr
+  - DOMAIN-SUFFIX,knote.kr
+  - DOMAIN-SUFFIX,knrec.or.kr
   - DOMAIN-SUFFIX,knto.or.kr
   - DOMAIN-SUFFIX,koas.or.kr
+  - DOMAIN-SUFFIX,koat.or.kr
+  - DOMAIN-SUFFIX,kobc.or.kr
+  - DOMAIN-SUFFIX,kobia.kr
+  - DOMAIN-SUFFIX,kocca.kr
   - DOMAIN-SUFFIX,kocef.org
   - DOMAIN-SUFFIX,kocoal.or.kr
   - DOMAIN-SUFFIX,kocpc.com.tw
+  - DOMAIN-SUFFIX,kocsc.or.kr
   - DOMAIN-SUFFIX,koda1458.kr
+  - DOMAIN-SUFFIX,kodc.or.kr
   - DOMAIN-SUFFIX,koddi.or.kr
+  - DOMAIN-SUFFIX,kodensha.jp
+  - DOMAIN-SUFFIX,kodit.co.kr
+  - DOMAIN-SUFFIX,kodma.or.kr
+  - DOMAIN-SUFFIX,koelsa.or.kr
   - DOMAIN-SUFFIX,koem.or.kr
+  - DOMAIN-SUFFIX,koenergy.kr
+  - DOMAIN-SUFFIX,kofair.or.kr
   - DOMAIN-SUFFIX,kofia.or.kr
+  - DOMAIN-SUFFIX,kofod.or.kr
+  - DOMAIN-SUFFIX,kofons.or.kr
   - DOMAIN-SUFFIX,kogas-tech.or.kr
   - DOMAIN-SUFFIX,kogas.or.kr
   - DOMAIN-SUFFIX,kogl.or.kr
   - DOMAIN-SUFFIX,kohi.or.kr
+  - DOMAIN-SUFFIX,koiha.kr
   - DOMAIN-SUFFIX,koiha.or.kr
+  - DOMAIN-SUFFIX,koipa.re.kr
+  - DOMAIN-SUFFIX,kokusaifuto.co.jp
   - DOMAIN-SUFFIX,kolsa.or.kr
+  - DOMAIN-SUFFIX,komatagumi.co.jp
+  - DOMAIN-SUFFIX,komdi.or.kr
+  - DOMAIN-SUFFIX,komipo.co.kr
   - DOMAIN-SUFFIX,komir.or.kr
+  - DOMAIN-SUFFIX,komsa.or.kr
   - DOMAIN-SUFFIX,kongziyjy.org
   - DOMAIN-SUFFIX,konos.go.kr
+  - DOMAIN-SUFFIX,kookmin.ac.kr
   - DOMAIN-SUFFIX,kopico.go.kr
+  - DOMAIN-SUFFIX,kopo.ac.kr
+  - DOMAIN-SUFFIX,kopti.re.kr
   - DOMAIN-SUFFIX,korail.com
   - DOMAIN-SUFFIX,korcham.net
   - DOMAIN-SUFFIX,kordi.or.kr
   - DOMAIN-SUFFIX,korea.ac.kr
+  - DOMAIN-SUFFIX,korea.go.kr
   - DOMAIN-SUFFIX,korea.kr
+  - DOMAIN-SUFFIX,korea815.go.kr
+  - DOMAIN-SUFFIX,koreabio.or.kr
+  - DOMAIN-SUFFIX,koreacu.ac.kr
+  - DOMAIN-SUFFIX,koreadia.or.kr
+  - DOMAIN-SUFFIX,koreadokdo.or.kr
   - DOMAIN-SUFFIX,koreaexim.go.kr
+  - DOMAIN-SUFFIX,koreahana.or.kr
   - DOMAIN-SUFFIX,korean.go.kr
   - DOMAIN-SUFFIX,koreanair.com
+  - DOMAIN-SUFFIX,koreanbar.or.kr
   - DOMAIN-SUFFIX,koreancenter.or.kr
   - DOMAIN-SUFFIX,koreanextweb.kr
+  - DOMAIN-SUFFIX,koreannet.or.kr
+  - DOMAIN-SUFFIX,koreapeople.or.kr
   - DOMAIN-SUFFIX,koreapolarportal.or.kr
+  - DOMAIN-SUFFIX,koreaports.or.kr
   - DOMAIN-SUFFIX,koreapost.go.kr
   - DOMAIN-SUFFIX,koreasmartcard.com
+  - DOMAIN-SUFFIX,koreastudy.or.kr
+  - DOMAIN-SUFFIX,koreatech.ac.kr
+  - DOMAIN-SUFFIX,koref.or.kr
+  - DOMAIN-SUFFIX,koreg.or.kr
   - DOMAIN-SUFFIX,korfish.or.kr
   - DOMAIN-SUFFIX,koroad.or.kr
+  - DOMAIN-SUFFIX,kosaf.go.kr
   - DOMAIN-SUFFIX,kosha.or.kr
   - DOMAIN-SUFFIX,koshahub.or.kr
+  - DOMAIN-SUFFIX,kosi.re.kr
+  - DOMAIN-SUFFIX,kosin.ac.kr
   - DOMAIN-SUFFIX,kosis.kr
+  - DOMAIN-SUFFIX,kosmes.or.kr
+  - DOMAIN-SUFFIX,kospo.co.kr
   - DOMAIN-SUFFIX,kostat.go.kr
   - DOMAIN-SUFFIX,kosti.or.kr
   - DOMAIN-SUFFIX,kotra.or.kr
   - DOMAIN-SUFFIX,kotsa.or.kr
+  - DOMAIN-SUFFIX,koweps.re.kr
+  - DOMAIN-SUFFIX,kpaa.or.kr
+  - DOMAIN-SUFFIX,kpanet.or.kr
+  - DOMAIN-SUFFIX,kpbma.or.kr
   - DOMAIN-SUFFIX,kpetro.or.kr
+  - DOMAIN-SUFFIX,kpf.or.kr
+  - DOMAIN-SUFFIX,kplain.kr
+  - DOMAIN-SUFFIX,kportea.or.kr
+  - DOMAIN-SUFFIX,kpscorp.co.kr
   - DOMAIN-SUFFIX,kptb.kr
+  - DOMAIN-SUFFIX,kpx.or.kr
   - DOMAIN-SUFFIX,krafton.com
+  - DOMAIN-SUFFIX,kras.go.kr
   - DOMAIN-SUFFIX,krcert.or.kr
+  - DOMAIN-SUFFIX,krchcwc.or.kr
+  - DOMAIN-SUFFIX,kri.go.kr
+  - DOMAIN-SUFFIX,kriso.re.kr
+  - DOMAIN-SUFFIX,krivet.re.kr
+  - DOMAIN-SUFFIX,krnic.or.kr
   - DOMAIN-SUFFIX,krtc.com.tw
   - DOMAIN-SUFFIX,krx.co.kr
   - DOMAIN-SUFFIX,kscagg.or.kr
+  - DOMAIN-SUFFIX,ksd.or.kr
   - DOMAIN-SUFFIX,ksecurity.or.kr
+  - DOMAIN-SUFFIX,ksg.co.kr
+  - DOMAIN-SUFFIX,kshop.co.kr
+  - DOMAIN-SUFFIX,ksnet.co.kr
+  - DOMAIN-SUFFIX,ksocean.or.kr
   - DOMAIN-SUFFIX,ksp.go.kr
+  - DOMAIN-SUFFIX,kspo.or.kr
+  - DOMAIN-SUFFIX,ksponco.or.kr
+  - DOMAIN-SUFFIX,ksqa.or.kr
   - DOMAIN-SUFFIX,kssefair.kr
   - DOMAIN-SUFFIX,ksure.or.kr
   - DOMAIN-SUFFIX,kt.com
+  - DOMAIN-SUFFIX,kta.or.jp
   - DOMAIN-SUFFIX,ktc.go.kr
+  - DOMAIN-SUFFIX,ktcs.co.kr
   - DOMAIN-SUFFIX,ktl.re.kr
+  - DOMAIN-SUFFIX,ktnet.co.kr
+  - DOMAIN-SUFFIX,kttaa.or.kr
   - DOMAIN-SUFFIX,ktv.go.kr
   - DOMAIN-SUFFIX,kuai8.com
+  - DOMAIN-SUFFIX,kudo.co.jp
   - DOMAIN-SUFFIX,kudostat.com
   - DOMAIN-SUFFIX,kuksiwon.or.kr
+  - DOMAIN-SUFFIX,kumc.or.kr
   - DOMAIN-SUFFIX,kurly.com
   - DOMAIN-SUFFIX,kuronekoyamato.co.jp
+  - DOMAIN-SUFFIX,kvca.or.kr
+  - DOMAIN-SUFFIX,kvic.or.kr
   - DOMAIN-SUFFIX,kvoting.go.kr
   - DOMAIN-SUFFIX,kwacc.or.kr
   - DOMAIN-SUFFIX,kwater.or.kr
+  - DOMAIN-SUFFIX,kwcu.or.kr
   - DOMAIN-SUFFIX,kwdi.re.kr
+  - DOMAIN-SUFFIX,kyci.or.kr
   - DOMAIN-SUFFIX,kyobobook.co.kr
+  - DOMAIN-SUFFIX,kyoto-np.co.jp
   - DOMAIN-SUFFIX,kyoto-u.ac.jp
+  - DOMAIN-SUFFIX,kyungnam.ac.kr
+  - DOMAIN-SUFFIX,kywa.or.kr
   - DOMAIN-SUFFIX,labors.or.kr
   - DOMAIN-SUFFIX,laiis.go.kr
+  - DOMAIN-SUFFIX,landbank.go.kr
   - DOMAIN-SUFFIX,law.go.kr
+  - DOMAIN-SUFFIX,lawinfo.or.kr
+  - DOMAIN-SUFFIX,lawmaking.go.kr
+  - DOMAIN-SUFFIX,lawnorder.go.kr
   - DOMAIN-SUFFIX,lawson.co.jp
-  - DOMAIN-SUFFIX,lazada.co.id
-  - DOMAIN-SUFFIX,lazada.co.th
-  - DOMAIN-SUFFIX,lazada.com
-  - DOMAIN-SUFFIX,lazada.com.my
-  - DOMAIN-SUFFIX,lazada.com.ph
+  - DOMAIN-SUFFIX,lawson.jp
   - DOMAIN-SUFFIX,lazada.sg
-  - DOMAIN-SUFFIX,lazada.vn
-  - DOMAIN-SUFFIX,lazlogistics.sg
   - DOMAIN-SUFFIX,lbj.tw
   - DOMAIN-SUFFIX,lccak.or.kr
+  - DOMAIN-SUFFIX,learning.go.kr
   - DOMAIN-SUFFIX,lfmall.co.kr
   - DOMAIN-SUFFIX,lg.co.kr
+  - DOMAIN-SUFFIX,lgad.co.kr
   - DOMAIN-SUFFIX,lgbr.co.kr
   - DOMAIN-SUFFIX,lge.co.kr
   - DOMAIN-SUFFIX,lguplus.com
@@ -1007,31 +1878,41 @@ payload:
   - DOMAIN-SUFFIX,liangdiansiwang.com
   - DOMAIN-SUFFIX,library.kr
   - DOMAIN-SUFFIX,librarygo.kr
+  - DOMAIN-SUFFIX,libyj.go.kr
+  - DOMAIN-SUFFIX,lifendeath.or.kr
   - DOMAIN-SUFFIX,lihkg.com
   - DOMAIN-SUFFIX,lin.ee
   - DOMAIN-SUFFIX,line.me
   - DOMAIN-SUFFIX,linebank.com.tw
   - DOMAIN-SUFFIX,link-forest.jp
   - DOMAIN-SUFFIX,liontravel.com
+  - DOMAIN-SUFFIX,lisa.or.kr
+  - DOMAIN-SUFFIX,lishanlife.com.tw
   - DOMAIN-SUFFIX,livedoor.jp
+  - DOMAIN-SUFFIX,liveinkorea.kr
+  - DOMAIN-SUFFIX,livinglife.com.tw
   - DOMAIN-SUFFIX,lllcard.kr
   - DOMAIN-SUFFIX,ln.edu.hk
   - DOMAIN-SUFFIX,loasis.co.kr
   - DOMAIN-SUFFIX,localdata.kr
+  - DOMAIN-SUFFIX,lofa.or.kr
   - DOMAIN-SUFFIX,lofin365.go.kr
   - DOMAIN-SUFFIX,logger.co.kr
   - DOMAIN-SUFFIX,loginside.co.kr
   - DOMAIN-SUFFIX,lolipop.jp
   - DOMAIN-SUFFIX,londonermacao.com
   - DOMAIN-SUFFIX,longtermcare.or.kr
-  - DOMAIN-SUFFIX,longzhu.com
+  - DOMAIN-SUFFIX,lookc.co.kr
   - DOMAIN-SUFFIX,lotte.co.kr
   - DOMAIN-SUFFIX,lotte.com
   - DOMAIN-SUFFIX,lotteeatz.com
   - DOMAIN-SUFFIX,lotteimall.com
   - DOMAIN-SUFFIX,lotteon.com
+  - DOMAIN-SUFFIX,lst.go.kr
   - DOMAIN-SUFFIX,ltldgroup.com
   - DOMAIN-SUFFIX,ltn.com.tw
+  - DOMAIN-SUFFIX,lumine.ne.jp
+  - DOMAIN-SUFFIX,lwp.jp
   - DOMAIN-SUFFIX,lx.or.kr
   - DOMAIN-SUFFIX,m1.com.sg
   - DOMAIN-SUFFIX,macaobbs.com
@@ -1043,24 +1924,31 @@ payload:
   - DOMAIN-SUFFIX,macau.com
   - DOMAIN-SUFFIX,macaudaily.com
   - DOMAIN-SUFFIX,macaudailytimes.com.mo
+  - DOMAIN-SUFFIX,macaugoodhands.com
   - DOMAIN-SUFFIX,macauhub.com
   - DOMAIN-SUFFIX,macaumemory.mo
   - DOMAIN-SUFFIX,macaupass.com
   - DOMAIN-SUFFIX,macauspin.mo
+  - DOMAIN-SUFFIX,macco.or.kr
+  - DOMAIN-SUFFIX,maeulings.or.kr
   - DOMAIN-SUFFIX,maff.go.jp
   - DOMAIN-SUFFIX,mafra.go.kr
+  - DOMAIN-SUFFIX,magoksafety.kr
   - DOMAIN-SUFFIX,mail2000.com.tw
   - DOMAIN-SUFFIX,mainichi-hanbai.jp
   - DOMAIN-SUFFIX,mainichi-kotoba.jp
   - DOMAIN-SUFFIX,mainichi.jp
+  - DOMAIN-SUFFIX,majubom.kr
   - DOMAIN-SUFFIX,makeshop.co.kr
   - DOMAIN-SUFFIX,malltail.com
   - DOMAIN-SUFFIX,mapo.go.kr
   - DOMAIN-SUFFIX,marmot-cloud.com
+  - DOMAIN-SUFFIX,maruzenshowa.co.jp
   - DOMAIN-SUFFIX,mastvnet.com
   - DOMAIN-SUFFIX,match.net.tw
   - DOMAIN-SUFFIX,mbc.co.kr
   - DOMAIN-SUFFIX,mbn.co.kr
+  - DOMAIN-SUFFIX,mbnrep.co.kr
   - DOMAIN-SUFFIX,mcdonalds.co.jp
   - DOMAIN-SUFFIX,mcee.go.kr
   - DOMAIN-SUFFIX,mci1.co.kr
@@ -1069,6 +1957,8 @@ payload:
   - DOMAIN-SUFFIX,mediatek.com
   - DOMAIN-SUFFIX,medical.or.kr
   - DOMAIN-SUFFIX,medicitydaegu.com
+  - DOMAIN-SUFFIX,mediin.or.kr
+  - DOMAIN-SUFFIX,meetyc.or.kr
   - DOMAIN-SUFFIX,megabank.com.tw
   - DOMAIN-SUFFIX,megabox.co.kr
   - DOMAIN-SUFFIX,megadata.co.kr
@@ -1077,7 +1967,13 @@ payload:
   - DOMAIN-SUFFIX,megatime.com.tw
   - DOMAIN-SUFFIX,melon.co.kr
   - DOMAIN-SUFFIX,melon.com
+  - DOMAIN-SUFFIX,memoire-group.jp
+  - DOMAIN-SUFFIX,memuplay.com
+  - DOMAIN-SUFFIX,mentalhealth.go.kr
+  - DOMAIN-SUFFIX,mentalhealth.or.kr
+  - DOMAIN-SUFFIX,mentor-ing.or.kr
   - DOMAIN-SUFFIX,mercari.com
+  - DOMAIN-SUFFIX,met.kr
   - DOMAIN-SUFFIX,meti.go.jp
   - DOMAIN-SUFFIX,metro.taipei
   - DOMAIN-SUFFIX,metro.tokyo.lg.jp
@@ -1087,23 +1983,39 @@ payload:
   - DOMAIN-SUFFIX,mhlw.go.jp
   - DOMAIN-SUFFIX,michuhol.go.kr
   - DOMAIN-SUFFIX,mif.com.mo
+  - DOMAIN-SUFFIX,minervaacademy.co.kr
   - DOMAIN-SUFFIX,mingdong.com
   - DOMAIN-SUFFIX,mingpao.com
   - DOMAIN-SUFFIX,minimumwage.go.kr
+  - DOMAIN-SUFFIX,minwon.go.kr
+  - DOMAIN-SUFFIX,mirairo.co.jp
+  - DOMAIN-SUFFIX,mirapartners.co.kr
+  - DOMAIN-SUFFIX,mire.re.kr
+  - DOMAIN-SUFFIX,miryang.go.kr
+  - DOMAIN-SUFFIX,misawa-dk.co.jp
+  - DOMAIN-SUFFIX,missingchild.or.kr
   - DOMAIN-SUFFIX,mitsubishielectric.co.jp
+  - DOMAIN-SUFFIX,mitsuifudosan.co.jp
   - DOMAIN-SUFFIX,mizuho.co.jp
   - DOMAIN-SUFFIX,mizuhobank.co.jp
   - DOMAIN-SUFFIX,mk.co.kr
   - DOMAIN-SUFFIX,mkhealth.co.kr
   - DOMAIN-SUFFIX,mlit.go.jp
   - DOMAIN-SUFFIX,mlm.com.mo
+  - DOMAIN-SUFFIX,mlmunion.or.kr
+  - DOMAIN-SUFFIX,mm21dhc.co.jp
+  - DOMAIN-SUFFIX,mm21railway.co.jp
   - DOMAIN-SUFFIX,mma.go.kr
   - DOMAIN-SUFFIX,mnd.go.kr
+  - DOMAIN-SUFFIX,mnd.mil.kr
+  - DOMAIN-SUFFIX,mnuri.kr
+  - DOMAIN-SUFFIX,mnz.co.kr
   - DOMAIN-SUFFIX,moa-studio.com
   - DOMAIN-SUFFIX,mobile01.com
   - DOMAIN-SUFFIX,mod.go.jp
   - DOMAIN-SUFFIX,modooground.com
   - DOMAIN-SUFFIX,mods.go.kr
+  - DOMAIN-SUFFIX,modu.go.kr
   - DOMAIN-SUFFIX,moe.go.kr
   - DOMAIN-SUFFIX,moef.go.kr
   - DOMAIN-SUFFIX,moel.go.kr
@@ -1118,15 +2030,20 @@ payload:
   - DOMAIN-SUFFIX,moip.go.kr
   - DOMAIN-SUFFIX,mois.go.kr
   - DOMAIN-SUFFIX,moj.go.kr
+  - DOMAIN-SUFFIX,mojawon.or.kr
+  - DOMAIN-SUFFIX,mokpo.go.kr
   - DOMAIN-SUFFIX,moleg.go.kr
   - DOMAIN-SUFFIX,molit.go.kr
   - DOMAIN-SUFFIX,momo.com.tw
   - DOMAIN-SUFFIX,momoshop.com.tw
+  - DOMAIN-SUFFIX,monami.or.kr
   - DOMAIN-SUFFIX,money-plus.co.kr
   - DOMAIN-SUFFIX,moneydj.com
+  - DOMAIN-SUFFIX,moneyedu.org.tw
   - DOMAIN-SUFFIX,moneyweekly.com.tw
   - DOMAIN-SUFFIX,monic.mo
   - DOMAIN-SUFFIX,moomoo.com
+  - DOMAIN-SUFFIX,moren.co.kr
   - DOMAIN-SUFFIX,mothership.sg
   - DOMAIN-SUFFIX,motie.go.kr
   - DOMAIN-SUFFIX,motir.go.kr
@@ -1142,31 +2059,56 @@ payload:
   - DOMAIN-SUFFIX,mt.co.kr
   - DOMAIN-SUFFIX,mtel.mo
   - DOMAIN-SUFFIX,mtr.com.hk
+  - DOMAIN-SUFFIX,mtrace.go.kr
+  - DOMAIN-SUFFIX,muan.go.kr
   - DOMAIN-SUFFIX,muji.com
+  - DOMAIN-SUFFIX,muju.go.kr
+  - DOMAIN-SUFFIX,museum.go.kr
   - DOMAIN-SUFFIX,musinsa.com
   - DOMAIN-SUFFIX,must.edu.mo
   - DOMAIN-SUFFIX,must.org.tw
   - DOMAIN-SUFFIX,myangel.co.kr
   - DOMAIN-SUFFIX,mybank.com.tw
+  - DOMAIN-SUFFIX,mybudget.go.kr
   - DOMAIN-SUFFIX,myca.cards
+  - DOMAIN-SUFFIX,mycf.or.kr
+  - DOMAIN-SUFFIX,mychart.kr
+  - DOMAIN-SUFFIX,mydatasafe.kr
   - DOMAIN-SUFFIX,myfone.com.tw
+  - DOMAIN-SUFFIX,myhealthway.go.kr
+  - DOMAIN-SUFFIX,myhome.go.kr
+  - DOMAIN-SUFFIX,myjcom.jp
   - DOMAIN-SUFFIX,mylink.com.tw
+  - DOMAIN-SUFFIX,mysangjo.or.kr
+  - DOMAIN-SUFFIX,myvehicle.com.tw
   - DOMAIN-SUFFIX,myvideo.net.tw
   - DOMAIN-SUFFIX,mz6.net
+  - DOMAIN-SUFFIX,mzec.co.jp
   - DOMAIN-SUFFIX,na.go.kr
   - DOMAIN-SUFFIX,naacc.go.kr
+  - DOMAIN-SUFFIX,naas.go.kr
   - DOMAIN-SUFFIX,nagoya-u.ac.jp
+  - DOMAIN-SUFFIX,naju.go.kr
   - DOMAIN-SUFFIX,najumh.go.kr
   - DOMAIN-SUFFIX,nakanohito.jp
   - DOMAIN-SUFFIX,nam.daegu.kr
+  - DOMAIN-SUFFIX,namdogallery.or.kr
+  - DOMAIN-SUFFIX,namdomarket.or.kr
   - DOMAIN-SUFFIX,namdong.go.kr
   - DOMAIN-SUFFIX,nameschina.com
-  - DOMAIN-SUFFIX,nameslink.com
+  - DOMAIN-SUFFIX,namgu.gwangju.kr
+  - DOMAIN-SUFFIX,namgu.incheon.kr
+  - DOMAIN-SUFFIX,namguedu.kr
+  - DOMAIN-SUFFIX,namhae.go.kr
   - DOMAIN-SUFFIX,namk.or.kr
   - DOMAIN-SUFFIX,namu.wiki
+  - DOMAIN-SUFFIX,namwon.go.kr
+  - DOMAIN-SUFFIX,nanet.go.kr
   - DOMAIN-SUFFIX,naqs.go.kr
+  - DOMAIN-SUFFIX,narabill.kr
   - DOMAIN-SUFFIX,narastat.kr
   - DOMAIN-SUFFIX,nate.com
+  - DOMAIN-SUFFIX,nati.or.kr
   - DOMAIN-SUFFIX,naver.com
   - DOMAIN-SUFFIX,naver.me
   - DOMAIN-SUFFIX,naver.net
@@ -1177,60 +2119,123 @@ payload:
   - DOMAIN-SUFFIX,nchc.org.tw
   - DOMAIN-SUFFIX,ncmh.go.kr
   - DOMAIN-SUFFIX,ncrc.or.kr
+  - DOMAIN-SUFFIX,ncs.go.kr
   - DOMAIN-SUFFIX,ncsoft.com
   - DOMAIN-SUFFIX,nctc.go.kr
+  - DOMAIN-SUFFIX,ncyok.or.kr
   - DOMAIN-SUFFIX,ndmi.go.kr
+  - DOMAIN-SUFFIX,ndsoft.co.kr
+  - DOMAIN-SUFFIX,ndti.go.kr
   - DOMAIN-SUFFIX,nec.co.jp
   - DOMAIN-SUFFIX,nec.go.kr
   - DOMAIN-SUFFIX,neca.re.kr
-  - DOMAIN-SUFFIX,neigbuy.com
+  - DOMAIN-SUFFIX,neeti.go.kr
   - DOMAIN-SUFFIX,nesdc.go.kr
   - DOMAIN-SUFFIX,netmarble.com
+  - DOMAIN-SUFFIX,netzerogj.kr
   - DOMAIN-SUFFIX,new6.art
+  - DOMAIN-SUFFIX,newf.or.kr
   - DOMAIN-SUFFIX,newhua.com
   - DOMAIN-SUFFIX,newskentei.jp
+  - DOMAIN-SUFFIX,newspark.jp
+  - DOMAIN-SUFFIX,newstool.co.kr
   - DOMAIN-SUFFIX,newtonpress.co.jp
   - DOMAIN-SUFFIX,nexon.com
+  - DOMAIN-SUFFIX,nextrans.co.kr
   - DOMAIN-SUFFIX,nfa.go.kr
+  - DOMAIN-SUFFIX,nfcf.or.kr
+  - DOMAIN-SUFFIX,nfm.go.kr
+  - DOMAIN-SUFFIX,nfs.go.kr
+  - DOMAIN-SUFFIX,nfsa.go.kr
+  - DOMAIN-SUFFIX,nftc.jp
   - DOMAIN-SUFFIX,ngacn.cc
+  - DOMAIN-SUFFIX,ngenglish.co.kr
   - DOMAIN-SUFFIX,ngii.go.kr
   - DOMAIN-SUFFIX,nhbank.com
+  - DOMAIN-SUFFIX,nhelife.co.kr
+  - DOMAIN-SUFFIX,nhi.go.kr
+  - DOMAIN-SUFFIX,nhic.or.kr
   - DOMAIN-SUFFIX,nhis.or.kr
   - DOMAIN-SUFFIX,nhk.or.jp
+  - DOMAIN-SUFFIX,nia.or.kr
+  - DOMAIN-SUFFIX,nias.go.kr
   - DOMAIN-SUFFIX,nibp.kr
+  - DOMAIN-SUFFIX,niceinfo.co.kr
+  - DOMAIN-SUFFIX,nics.go.kr
+  - DOMAIN-SUFFIX,nid.or.kr
+  - DOMAIN-SUFFIX,nids.or.kr
   - DOMAIN-SUFFIX,nie.jp
+  - DOMAIN-SUFFIX,nier.go.kr
+  - DOMAIN-SUFFIX,nifds.go.kr
   - DOMAIN-SUFFIX,nifs.go.kr
+  - DOMAIN-SUFFIX,nihhs.go.kr
   - DOMAIN-SUFFIX,nikkei.com
   - DOMAIN-SUFFIX,nikom.or.kr
+  - DOMAIN-SUFFIX,nims.or.kr
   - DOMAIN-SUFFIX,nintendo.co.jp
   - DOMAIN-SUFFIX,nintendo.jp
+  - DOMAIN-SUFFIX,nipa.kr
   - DOMAIN-SUFFIX,nippon-kigyo.jp
   - DOMAIN-SUFFIX,nippon-maru.or.jp
   - DOMAIN-SUFFIX,nipponexpress.com
+  - DOMAIN-SUFFIX,nirs.go.kr
   - DOMAIN-SUFFIX,nis.go.kr
+  - DOMAIN-SUFFIX,nise.kr
+  - DOMAIN-SUFFIX,nissen-hd.co.jp
   - DOMAIN-SUFFIX,nissen.co.jp
   - DOMAIN-SUFFIX,nitori-net.jp
+  - DOMAIN-SUFFIX,nittai-since1957.co.jp
+  - DOMAIN-SUFFIX,nkis.re.kr
+  - DOMAIN-SUFFIX,nl.go.kr
+  - DOMAIN-SUFFIX,nld.go.kr
   - DOMAIN-SUFFIX,nlobbygo.kr
+  - DOMAIN-SUFFIX,nlrc.go.kr
   - DOMAIN-SUFFIX,nmc.or.kr
   - DOMAIN-SUFFIX,nmhc.go.kr
+  - DOMAIN-SUFFIX,nokcheongja.or.kr
   - DOMAIN-SUFFIX,nomura.co.jp
   - DOMAIN-SUFFIX,nonghyup.com
   - DOMAIN-SUFFIX,nongsarang.co.kr
+  - DOMAIN-SUFFIX,nongsaro.go.kr
   - DOMAIN-SUFFIX,nonsan.go.kr
   - DOMAIN-SUFFIX,nosmokeguide.go.kr
   - DOMAIN-SUFFIX,nownews.com
+  - DOMAIN-SUFFIX,nowon-addiction.or.kr
   - DOMAIN-SUFFIX,nowon.kr
+  - DOMAIN-SUFFIX,nowonbokjisaem.co.kr
+  - DOMAIN-SUFFIX,nowondolbom.or.kr
+  - DOMAIN-SUFFIX,nowonedu.kr
+  - DOMAIN-SUFFIX,nowonedu.or.kr
+  - DOMAIN-SUFFIX,nowonhouse.kr
+  - DOMAIN-SUFFIX,nowonjob.or.kr
+  - DOMAIN-SUFFIX,nowonjobplus.or.kr
+  - DOMAIN-SUFFIX,nowonlib.kr
+  - DOMAIN-SUFFIX,nowonmakers1.or.kr
+  - DOMAIN-SUFFIX,nowonmind.or.kr
+  - DOMAIN-SUFFIX,nowonsc.kr
+  - DOMAIN-SUFFIX,nowonsenior.or.kr
+  - DOMAIN-SUFFIX,nowonseniorhappiness.co.kr
+  - DOMAIN-SUFFIX,nowonshare.kr
+  - DOMAIN-SUFFIX,nowonyouthsafenet.kr
   - DOMAIN-SUFFIX,nowtv.now.com
   - DOMAIN-SUFFIX,np-labo.com
   - DOMAIN-SUFFIX,npa.go.jp
+  - DOMAIN-SUFFIX,npost.kr
   - DOMAIN-SUFFIX,nps.or.kr
   - DOMAIN-SUFFIX,npsonair.kr
   - DOMAIN-SUFFIX,nrc.go.kr
+  - DOMAIN-SUFFIX,nrc.re.kr
+  - DOMAIN-SUFFIX,nrf.re.kr
+  - DOMAIN-SUFFIX,nsart.or.kr
   - DOMAIN-SUFFIX,nsk.com
   - DOMAIN-SUFFIX,nsmall.com
+  - DOMAIN-SUFFIX,nsrm.or.kr
+  - DOMAIN-SUFFIX,nssao.or.kr
   - DOMAIN-SUFFIX,nssc.go.kr
   - DOMAIN-SUFFIX,nst.re.kr
   - DOMAIN-SUFFIX,nta.go.jp
+  - DOMAIN-SUFFIX,ntest.kr
+  - DOMAIN-SUFFIX,ntis.go.kr
   - DOMAIN-SUFFIX,ntmetro.com.tw
   - DOMAIN-SUFFIX,nts.go.kr
   - DOMAIN-SUFFIX,ntt-east.co.jp
@@ -1241,61 +2246,127 @@ payload:
   - DOMAIN-SUFFIX,ntu.edu.sg
   - DOMAIN-SUFFIX,nuflare.co.jp
   - DOMAIN-SUFFIX,nus.edu.sg
+  - DOMAIN-SUFFIX,nwcc.or.kr
+  - DOMAIN-SUFFIX,nwcounsel.kr
+  - DOMAIN-SUFFIX,nwecocenter.or.kr
+  - DOMAIN-SUFFIX,nwenglish.co.kr
+  - DOMAIN-SUFFIX,nwgreen.or.kr
+  - DOMAIN-SUFFIX,nwsc1297.or.kr
+  - DOMAIN-SUFFIX,nwscc.or.kr
   - DOMAIN-SUFFIX,nyj.go.kr
+  - DOMAIN-SUFFIX,nypi.re.kr
+  - DOMAIN-SUFFIX,oasis.co.kr
+  - DOMAIN-SUFFIX,oc.go.kr
   - DOMAIN-SUFFIX,ocbc.com
   - DOMAIN-SUFFIX,ocbc.com.cn
   - DOMAIN-SUFFIX,ocbc.com.mo
   - DOMAIN-SUFFIX,ocbc.com.my
   - DOMAIN-SUFFIX,ocbc.com.sg
+  - DOMAIN-SUFFIX,ocean-group.co.jp
   - DOMAIN-SUFFIX,oceanpark.com.hk
   - DOMAIN-SUFFIX,ocs-js.co.jp
   - DOMAIN-SUFFIX,octopus.com.hk
+  - DOMAIN-SUFFIX,ocu.ac.kr
+  - DOMAIN-SUFFIX,odii.kr
   - DOMAIN-SUFFIX,ofhi.go.kr
+  - DOMAIN-SUFFIX,ohob.or.kr
   - DOMAIN-SUFFIX,oico.co.kr
+  - DOMAIN-SUFFIX,ojwelfare.or.kr
   - DOMAIN-SUFFIX,oka.go.kr
-  - DOMAIN-SUFFIX,oklink.com
+  - DOMAIN-SUFFIX,okposub.co.kr
   - DOMAIN-SUFFIX,oliveyoung.co.kr
+  - DOMAIN-SUFFIX,on-apt.kr
   - DOMAIN-SUFFIX,on.cc
+  - DOMAIN-SUFFIX,onbid.co.kr
   - DOMAIN-SUFFIX,oneshot.or.kr
+  - DOMAIN-SUFFIX,onggi.or.kr
   - DOMAIN-SUFFIX,ongjin.go.kr
+  - DOMAIN-SUFFIX,ongjin.or.kr
+  - DOMAIN-SUFFIX,ongjinmall.co.kr
   - DOMAIN-SUFFIX,onikuru.jp
+  - DOMAIN-SUFFIX,onmydata.go.kr
   - DOMAIN-SUFFIX,onnoon.com
   - DOMAIN-SUFFIX,onseng.jp
+  - DOMAIN-SUFFIX,onyangmuseum.or.kr
   - DOMAIN-SUFFIX,open.go.kr
   - DOMAIN-SUFFIX,openatom.org
+  - DOMAIN-SUFFIX,openfiscaldata.go.kr
   - DOMAIN-SUFFIX,openrice.com
+  - DOMAIN-SUFFIX,opinet.co.kr
   - DOMAIN-SUFFIX,opm.go.kr
   - DOMAIN-SUFFIX,oricon.co.jp
   - DOMAIN-SUFFIX,osaka-u.ac.jp
+  - DOMAIN-SUFFIX,osan.ac.kr
   - DOMAIN-SUFFIX,osan.go.kr
   - DOMAIN-SUFFIX,oschk.org
   - DOMAIN-SUFFIX,osmb.go.kr
   - DOMAIN-SUFFIX,otsukastone.co.jp
+  - DOMAIN-SUFFIX,pa.go.kr
+  - DOMAIN-SUFFIX,pac.or.kr
+  - DOMAIN-SUFFIX,pacifico.co.jp
   - DOMAIN-SUFFIX,paju.go.kr
+  - DOMAIN-SUFFIX,pajucc.or.kr
+  - DOMAIN-SUFFIX,pajucf.or.kr
+  - DOMAIN-SUFFIX,pajucouncil.go.kr
+  - DOMAIN-SUFFIX,pajufpia.co.kr
+  - DOMAIN-SUFFIX,pajujc.or.kr
+  - DOMAIN-SUFFIX,pajurehab.or.kr
+  - DOMAIN-SUFFIX,pajuro.or.kr
+  - DOMAIN-SUFFIX,pajuscc.or.kr
+  - DOMAIN-SUFFIX,pajusenior.or.kr
+  - DOMAIN-SUFFIX,pajuuc.or.kr
+  - DOMAIN-SUFFIX,pajuvc.or.kr
   - DOMAIN-SUFFIX,panasonic.jp
+  - DOMAIN-SUFFIX,pancon.co.kr
+  - DOMAIN-SUFFIX,panmuntour.go.kr
   - DOMAIN-SUFFIX,paopaoche.net
   - DOMAIN-SUFFIX,parisianmacao.com
   - DOMAIN-SUFFIX,pasoken.or.jp
+  - DOMAIN-SUFFIX,passport.go.kr
   - DOMAIN-SUFFIX,pasthistory.go.kr
+  - DOMAIN-SUFFIX,patent.go.kr
+  - DOMAIN-SUFFIX,paulfrenz.co.kr
+  - DOMAIN-SUFFIX,payinfo.or.kr
+  - DOMAIN-SUFFIX,pc.go.kr
+  - DOMAIN-SUFFIX,pcc.or.kr
+  - DOMAIN-SUFFIX,pcccr.go.kr
   - DOMAIN-SUFFIX,pccw.com
+  - DOMAIN-SUFFIX,pcfac.or.kr
   - DOMAIN-SUFFIX,pchome.com.tw
   - DOMAIN-SUFFIX,pcstore.com.tw
+  - DOMAIN-SUFFIX,pcy.or.kr
+  - DOMAIN-SUFFIX,peacehome.or.kr
+  - DOMAIN-SUFFIX,peachfestival.co.kr
+  - DOMAIN-SUFFIX,peti.go.kr
   - DOMAIN-SUFFIX,pharm114.or.kr
   - DOMAIN-SUFFIX,phishingcheck.tw
   - DOMAIN-SUFFIX,phototaiwan.com
   - DOMAIN-SUFFIX,piapp.com.tw
   - DOMAIN-SUFFIX,pipc.go.kr
+  - DOMAIN-SUFFIX,pipc.or.kr
   - DOMAIN-SUFFIX,pixnet.net
+  - DOMAIN-SUFFIX,pjgoaa.or.kr
+  - DOMAIN-SUFFIX,pjlabor.co.kr
+  - DOMAIN-SUFFIX,pjsg.hs.kr
   - DOMAIN-SUFFIX,placehold.jp
   - DOMAIN-SUFFIX,plainkorean.kr
   - DOMAIN-SUFFIX,platformchinaplp.mo
+  - DOMAIN-SUFFIX,pmaa.or.kr
+  - DOMAIN-SUFFIX,pmc.or.kr
   - DOMAIN-SUFFIX,pmda.go.jp
+  - DOMAIN-SUFFIX,poba.or.kr
+  - DOMAIN-SUFFIX,pocheon-mom.or.kr
   - DOMAIN-SUFFIX,pocheon.go.kr
+  - DOMAIN-SUFFIX,pohang.go.kr
+  - DOMAIN-SUFFIX,pointseoul.or.kr
   - DOMAIN-SUFFIX,police.go.kr
   - DOMAIN-SUFFIX,polyu.edu.hk
+  - DOMAIN-SUFFIX,portbusan.go.kr
+  - DOMAIN-SUFFIX,portservice.jp
   - DOMAIN-SUFFIX,posb.com.sg
   - DOMAIN-SUFFIX,posco.co.kr
   - DOMAIN-SUFFIX,postech.ac.kr
+  - DOMAIN-SUFFIX,postmall.com.tw
   - DOMAIN-SUFFIX,ppc.go.jp
   - DOMAIN-SUFFIX,ppomppu.co.kr
   - DOMAIN-SUFFIX,pps.go.kr
@@ -1304,143 +2375,242 @@ payload:
   - DOMAIN-SUFFIX,pref.kanagawa.jp
   - DOMAIN-SUFFIX,pref.osaka.lg.jp
   - DOMAIN-SUFFIX,pref.saitama.lg.jp
+  - DOMAIN-SUFFIX,premierpartners.co.kr
+  - DOMAIN-SUFFIX,president.jp
+  - DOMAIN-SUFFIX,pressnet.jp
   - DOMAIN-SUFFIX,pressnet.or.jp
+  - DOMAIN-SUFFIX,price.go.kr
   - DOMAIN-SUFFIX,prism.go.kr
   - DOMAIN-SUFFIX,privacy.go.kr
   - DOMAIN-SUFFIX,privacymark.jp
   - DOMAIN-SUFFIX,propertyguru.com.sg
+  - DOMAIN-SUFFIX,provin.chungbuk.kr
   - DOMAIN-SUFFIX,psa.sg
   - DOMAIN-SUFFIX,psg.or.kr
+  - DOMAIN-SUFFIX,psgju.co.kr
   - DOMAIN-SUFFIX,pss.go.kr
   - DOMAIN-SUFFIX,pstatic.net
   - DOMAIN-SUFFIX,pts.org.tw
   - DOMAIN-SUFFIX,ptt.cc
   - DOMAIN-SUFFIX,ptt2.cc
   - DOMAIN-SUFFIX,purmee.kr
+  - DOMAIN-SUFFIX,pusan.ac.kr
+  - DOMAIN-SUFFIX,pwf.or.kr
   - DOMAIN-SUFFIX,pyeongtaek.go.kr
+  - DOMAIN-SUFFIX,q-net.or.kr
+  - DOMAIN-SUFFIX,qia.go.kr
   - DOMAIN-SUFFIX,qianggen.com
   - DOMAIN-SUFFIX,qiuyi.cn
   - DOMAIN-SUFFIX,quanta.com.tw
-  - DOMAIN-SUFFIX,qwencloud.com
   - DOMAIN-SUFFIX,r-staffing.co.jp
   - DOMAIN-SUFFIX,rakuen-hitsuji.jp
   - DOMAIN-SUFFIX,rakuten.co.jp
   - DOMAIN-SUFFIX,rakuya.com.tw
+  - DOMAIN-SUFFIX,rapa.or.kr
+  - DOMAIN-SUFFIX,rbinsight.co.kr
+  - DOMAIN-SUFFIX,rcda.or.kr
+  - DOMAIN-SUFFIX,rch.or.kr
   - DOMAIN-SUFFIX,rda.go.kr
+  - DOMAIN-SUFFIX,re.or.kr
+  - DOMAIN-SUFFIX,readin.or.kr
+  - DOMAIN-SUFFIX,realsound.jp
   - DOMAIN-SUFFIX,realtyprice.kr
   - DOMAIN-SUFFIX,reb.or.kr
   - DOMAIN-SUFFIX,reconstruction.go.jp
+  - DOMAIN-SUFFIX,record.or.kr
   - DOMAIN-SUFFIX,recruit-card.jp
+  - DOMAIN-SUFFIX,recyclenw.co.kr
   - DOMAIN-SUFFIX,recycling-info.or.kr
   - DOMAIN-SUFFIX,redcross.or.kr
+  - DOMAIN-SUFFIX,redcross21.or.kr
+  - DOMAIN-SUFFIX,redis.go.kr
   - DOMAIN-SUFFIX,rednote.com
   - DOMAIN-SUFFIX,redwhistle.org
+  - DOMAIN-SUFFIX,refarmgg.or.kr
+  - DOMAIN-SUFFIX,relaycall.or.kr
+  - DOMAIN-SUFFIX,rescue.go.kr
   - DOMAIN-SUFFIX,resona-gr.co.jp
   - DOMAIN-SUFFIX,retailadconsortium.jp
+  - DOMAIN-SUFFIX,rfz.go.kr
+  - DOMAIN-SUFFIX,ricefestival.or.kr
   - DOMAIN-SUFFIX,richart.tw
   - DOMAIN-SUFFIX,riken.jp
   - DOMAIN-SUFFIX,rikunabi.com
+  - DOMAIN-SUFFIX,rincos.co.kr
+  - DOMAIN-SUFFIX,risecenter.kr
+  - DOMAIN-SUFFIX,rist.re.kr
+  - DOMAIN-SUFFIX,rnbd.kr
+  - DOMAIN-SUFFIX,rndip.or.kr
   - DOMAIN-SUFFIX,rocsf.org.tw
+  - DOMAIN-SUFFIX,romancetour.co.kr
+  - DOMAIN-SUFFIX,rose.or.kr
+  - DOMAIN-SUFFIX,royalhall.co.jp
+  - DOMAIN-SUFFIX,rra.go.kr
   - DOMAIN-SUFFIX,rsc-web.jp
   - DOMAIN-SUFFIX,rthk.hk
   - DOMAIN-SUFFIX,rti.org.tw
-  - DOMAIN-SUFFIX,ruijie.co.jp
   - DOMAIN-SUFFIX,ruliweb.com
   - DOMAIN-SUFFIX,ruten.com.tw
   - DOMAIN-SUFFIX,ryokoyomiuri.co.jp
   - DOMAIN-SUFFIX,s-artstage.com
+  - DOMAIN-SUFFIX,sac.ac.kr
+  - DOMAIN-SUFFIX,sacheon.go.kr
   - DOMAIN-SUFFIX,saemangeum.go.kr
   - DOMAIN-SUFFIX,safe182.go.kr
   - DOMAIN-SUFFIX,safekorea.go.kr
   - DOMAIN-SUFFIX,safemap.go.kr
   - DOMAIN-SUFFIX,safetv.go.kr
+  - DOMAIN-SUFFIX,safetykorea.kr
   - DOMAIN-SUFFIX,safetyreport.go.kr
   - DOMAIN-SUFFIX,sagawa-exp.co.jp
   - DOMAIN-SUFFIX,saif.or.kr
+  - DOMAIN-SUFFIX,sakakura-kk.co.jp
   - DOMAIN-SUFFIX,sakura.ad.jp
+  - DOMAIN-SUFFIX,samcheok.go.kr
+  - DOMAIN-SUFFIX,samick.co.kr
   - DOMAIN-SUFFIX,samsung.co.kr
   - DOMAIN-SUFFIX,samsung.com
   - DOMAIN-SUFFIX,samsungsds.com
+  - DOMAIN-SUFFIX,sanbo-center.co.jp
+  - DOMAIN-SUFFIX,sancheong.go.kr
   - DOMAIN-SUFFIX,sands.com.mo
   - DOMAIN-SUFFIX,sandschina.com
   - DOMAIN-SUFFIX,sandsmacao.com
   - DOMAIN-SUFFIX,sandsresortsmacao.com
   - DOMAIN-SUFFIX,sandsrewards.com
   - DOMAIN-SUFFIX,sanghun.go.kr
+  - DOMAIN-SUFFIX,sangju.go.kr
+  - DOMAIN-SUFFIX,sangnokresort.co.kr
   - DOMAIN-SUFFIX,sankei.com
   - DOMAIN-SUFFIX,sankeien.or.jp
   - DOMAIN-SUFFIX,saramin.co.kr
   - DOMAIN-SUFFIX,sasatto.jp
+  - DOMAIN-SUFFIX,sasw.or.kr
+  - DOMAIN-SUFFIX,savesafe.com.tw
+  - DOMAIN-SUFFIX,sawoman.or.kr
   - DOMAIN-SUFFIX,sb.go.kr
   - DOMAIN-SUFFIX,sba.kr
   - DOMAIN-SUFFIX,sba.seoul.kr
   - DOMAIN-SUFFIX,sbigroup.co.jp
+  - DOMAIN-SUFFIX,sbik.co.kr
   - DOMAIN-SUFFIX,sbiz.or.kr
+  - DOMAIN-SUFFIX,sbiz24.kr
+  - DOMAIN-SUFFIX,sblabor.or.kr
   - DOMAIN-SUFFIX,sbs.co.kr
   - DOMAIN-SUFFIX,sbstransit.com.sg
+  - DOMAIN-SUFFIX,sc.ac.kr
   - DOMAIN-SUFFIX,sc.com
+  - DOMAIN-SUFFIX,sci.go.kr
   - DOMAIN-SUFFIX,sciencestation.or.kr
   - DOMAIN-SUFFIX,scmp.com
   - DOMAIN-SUFFIX,scourt.go.kr
+  - DOMAIN-SUFFIX,scrapmaster.co.kr
   - DOMAIN-SUFFIX,scsb.com.tw
   - DOMAIN-SUFFIX,scupio.com
   - DOMAIN-SUFFIX,sd.go.kr
+  - DOMAIN-SUFFIX,sdco.or.kr
+  - DOMAIN-SUFFIX,sdf-incu.or.kr
+  - DOMAIN-SUFFIX,sdlabor.or.kr
+  - DOMAIN-SUFFIX,sdm-amllove.or.kr
   - DOMAIN-SUFFIX,sdm.go.kr
+  - DOMAIN-SUFFIX,sdmcouncil.go.kr
+  - DOMAIN-SUFFIX,sdu.ac.kr
+  - DOMAIN-SUFFIX,sealedairkorea.co.kr
+  - DOMAIN-SUFFIX,seapower.or.kr
   - DOMAIN-SUFFIX,securecore.co.jp
   - DOMAIN-SUFFIX,seec.or.kr
+  - DOMAIN-SUFFIX,seed.go.kr
   - DOMAIN-SUFFIX,sega.co.jp
   - DOMAIN-SUFFIX,sejong.go.kr
   - DOMAIN-SUFFIX,sejongpac.or.kr
   - DOMAIN-SUFFIX,sekh.or.kr
+  - DOMAIN-SUFFIX,semas.or.kr
+  - DOMAIN-SUFFIX,semyung.ac.kr
+  - DOMAIN-SUFFIX,sen.go.kr
+  - DOMAIN-SUFFIX,sen.hs.kr
   - DOMAIN-SUFFIX,seniorro.or.kr
-  - DOMAIN-SUFFIX,sensemartgo.com
+  - DOMAIN-SUFFIX,seniwork.or.kr
   - DOMAIN-SUFFIX,sentosa.com.sg
+  - DOMAIN-SUFFIX,senyo.co.jp
+  - DOMAIN-SUFFIX,seo.incheon.kr
   - DOMAIN-SUFFIX,seocheon.go.kr
   - DOMAIN-SUFFIX,seocho.go.kr
+  - DOMAIN-SUFFIX,seogu.gwangju.kr
+  - DOMAIN-SUFFIX,seoguyouth.or.kr
   - DOMAIN-SUFFIX,seohae.go.kr
+  - DOMAIN-SUFFIX,seojahwal.or.kr
+  - DOMAIN-SUFFIX,seojeong.ac.kr
   - DOMAIN-SUFFIX,seongnam.go.kr
   - DOMAIN-SUFFIX,seosan.go.kr
   - DOMAIN-SUFFIX,seosanmc.or.kr
+  - DOMAIN-SUFFIX,seoul-designweek.or.kr
   - DOMAIN-SUFFIX,seoul.go.kr
   - DOMAIN-SUFFIX,seoul1366.or.kr
   - DOMAIN-SUFFIX,seoulaihub.kr
   - DOMAIN-SUFFIX,seoulbiennale.org
   - DOMAIN-SUFFIX,seoulbiohub.kr
+  - DOMAIN-SUFFIX,seoulcareerup.or.kr
   - DOMAIN-SUFFIX,seoulchildrensmuseum.org
   - DOMAIN-SUFFIX,seouldesign.or.kr
   - DOMAIN-SUFFIX,seoulfc.or.kr
   - DOMAIN-SUFFIX,seoulfoodstartup.org
+  - DOMAIN-SUFFIX,seoulfriend.or.kr
   - DOMAIN-SUFFIX,seoulfuture.or.kr
+  - DOMAIN-SUFFIX,seoulfuture365.kr
   - DOMAIN-SUFFIX,seoulhanbumo.or.kr
+  - DOMAIN-SUFFIX,seoullabor.or.kr
   - DOMAIN-SUFFIX,seoulmc.or.kr
+  - DOMAIN-SUFFIX,seoulmccenter.kr
   - DOMAIN-SUFFIX,seoulmetro.co.kr
   - DOMAIN-SUFFIX,seoulnoin.or.kr
   - DOMAIN-SUFFIX,seoulphil.or.kr
   - DOMAIN-SUFFIX,seoulsbdc.or.kr
   - DOMAIN-SUFFIX,seoulshinbo.co.kr
   - DOMAIN-SUFFIX,seoulsports.or.kr
+  - DOMAIN-SUFFIX,seoultoy.or.kr
+  - DOMAIN-SUFFIX,seoulup.or.kr
+  - DOMAIN-SUFFIX,seoulvc.kr
+  - DOMAIN-SUFFIX,seoulwithu.kr
   - DOMAIN-SUFFIX,seoulwomanup.or.kr
   - DOMAIN-SUFFIX,seoulwomen.or.kr
+  - DOMAIN-SUFFIX,seoulworkfamilybalance.or.kr
+  - DOMAIN-SUFFIX,service.go.kr
+  - DOMAIN-SUFFIX,sesac.seoul.kr
   - DOMAIN-SUFFIX,setn.com
+  - DOMAIN-SUFFIX,sexoffender.go.kr
   - DOMAIN-SUFFIX,sfac.or.kr
   - DOMAIN-SUFFIX,sfc.hk
+  - DOMAIN-SUFFIX,sftf.or.kr
   - DOMAIN-SUFFIX,sfu.edu.hk
+  - DOMAIN-SUFFIX,sg1365.kr
   - DOMAIN-SUFFIX,sgix.sg
   - DOMAIN-SUFFIX,sgnic.sg
+  - DOMAIN-SUFFIX,sgsilver.or.kr
+  - DOMAIN-SUFFIX,sgsswc.or.kr
   - DOMAIN-SUFFIX,sgx.com
+  - DOMAIN-SUFFIX,share.go.kr
+  - DOMAIN-SUFFIX,shimz.co.jp
+  - DOMAIN-SUFFIX,shinan.go.kr
   - DOMAIN-SUFFIX,shingakunet.com
   - DOMAIN-SUFFIX,shinhan.com
   - DOMAIN-SUFFIX,shinsegae.com
   - DOMAIN-SUFFIX,shinsegaetvshopping.com
+  - DOMAIN-SUFFIX,shipowners.or.kr
+  - DOMAIN-SUFFIX,shippingdaily.co.kr
+  - DOMAIN-SUFFIX,shiraigumi.co.jp
   - DOMAIN-SUFFIX,shjw.or.kr
-  - DOMAIN-SUFFIX,shop.com.mm
+  - DOMAIN-SUFFIX,shop-kodensha.jp
   - DOMAIN-SUFFIX,shopee.sg
   - DOMAIN-SUFFIX,shopee.tw
   - DOMAIN-SUFFIX,shopeemobile.com
+  - DOMAIN-SUFFIX,shoplinker.co.kr
+  - DOMAIN-SUFFIX,shu.ac.kr
   - DOMAIN-SUFFIX,shuanghui.com
   - DOMAIN-SUFFIX,si.re.kr
   - DOMAIN-SUFFIX,siheung.go.kr
+  - DOMAIN-SUFFIX,silvertimes.co.kr
   - DOMAIN-SUFFIX,simpan.go.kr
+  - DOMAIN-SUFFIX,sin-act.co.jp
   - DOMAIN-SUFFIX,singaporeair.com
   - DOMAIN-SUFFIX,singaporetech.edu.sg
   - DOMAIN-SUFFIX,singtao.com
@@ -1449,46 +2619,77 @@ payload:
   - DOMAIN-SUFFIX,sinopac.com
   - DOMAIN-SUFFIX,sinotrade.com.tw
   - DOMAIN-SUFFIX,sinunse.com
+  - DOMAIN-SUFFIX,sinyi-rema.com.tw
   - DOMAIN-SUFFIX,sinyi.com.tw
+  - DOMAIN-SUFFIX,sinyiculture.org.tw
+  - DOMAIN-SUFFIX,sinyinews.com.tw
+  - DOMAIN-SUFFIX,sinyischool.org.tw
   - DOMAIN-SUFFIX,sistic.com.sg
   - DOMAIN-SUFFIX,sisul.or.kr
+  - DOMAIN-SUFFIX,sitm.or.kr
+  - DOMAIN-SUFFIX,sj.go.kr
   - DOMAIN-SUFFIX,sjarip.or.kr
+  - DOMAIN-SUFFIX,sjcf.or.kr
+  - DOMAIN-SUFFIX,sjcidc.or.kr
+  - DOMAIN-SUFFIX,sjnews.co.kr
+  - DOMAIN-SUFFIX,sjnuri.or.kr
   - DOMAIN-SUFFIX,sk-inc.com
   - DOMAIN-SUFFIX,sk.co.kr
   - DOMAIN-SUFFIX,sk.com
+  - DOMAIN-SUFFIX,skax.co.kr
   - DOMAIN-SUFFIX,skbank.com.tw
   - DOMAIN-SUFFIX,skbroadband.com
+  - DOMAIN-SUFFIX,skc.kr
   - DOMAIN-SUFFIX,skku.ac.kr
   - DOMAIN-SUFFIX,skl.com.tw
   - DOMAIN-SUFFIX,skplanet.com
+  - DOMAIN-SUFFIX,skreit.co.kr
   - DOMAIN-SUFFIX,skstoa.com
   - DOMAIN-SUFFIX,sktelecom.com
+  - DOMAIN-SUFFIX,sleepmoney.or.kr
+  - DOMAIN-SUFFIX,slight.co.kr
+  - DOMAIN-SUFFIX,smart-factory.kr
   - DOMAIN-SUFFIX,smartnews.com
   - DOMAIN-SUFFIX,smartone.com
   - DOMAIN-SUFFIX,smartone.com.mo
+  - DOMAIN-SUFFIX,smartrnd.co.kr
   - DOMAIN-SUFFIX,smbc-card.com
   - DOMAIN-SUFFIX,smbc.co.jp
+  - DOMAIN-SUFFIX,smbd.co.kr
   - DOMAIN-SUFFIX,smc.seoul.kr
   - DOMAIN-SUFFIX,smeg.org.tw
+  - DOMAIN-SUFFIX,smes.go.kr
   - DOMAIN-SUFFIX,smile.seoul.kr
   - DOMAIN-SUFFIX,smilegate.com
+  - DOMAIN-SUFFIX,smnuri.or.kr
   - DOMAIN-SUFFIX,smpa.go.kr
+  - DOMAIN-SUFFIX,smpp.go.kr
   - DOMAIN-SUFFIX,smrt.com.sg
+  - DOMAIN-SUFFIX,smtech.go.kr
   - DOMAIN-SUFFIX,smtown.com
   - DOMAIN-SUFFIX,smtownandstore.com
   - DOMAIN-SUFFIX,smu.edu.sg
-  - DOMAIN-SUFFIX,snowbeer.cn
+  - DOMAIN-SUFFIX,snak.or.kr
+  - DOMAIN-SUFFIX,snjc.ac.kr
   - DOMAIN-SUFFIX,snsnb.com
   - DOMAIN-SUFFIX,snu.ac.kr
   - DOMAIN-SUFFIX,snu.or.kr
   - DOMAIN-SUFFIX,snua.or.kr
   - DOMAIN-SUFFIX,snumall.com
   - DOMAIN-SUFFIX,snumoa.org
+  - DOMAIN-SUFFIX,sobang.kr
   - DOMAIN-SUFFIX,socialenterprise.or.kr
   - DOMAIN-SUFFIX,socialservice.or.kr
   - DOMAIN-SUFFIX,softbank.jp
+  - DOMAIN-SUFFIX,softel.co.jp
+  - DOMAIN-SUFFIX,sogang.ac.kr
+  - DOMAIN-SUFFIX,sogo.com.tw
+  - DOMAIN-SUFFIX,sokcho.go.kr
+  - DOMAIN-SUFFIX,sokchocf.or.kr
   - DOMAIN-SUFFIX,sompo-museum.org
   - DOMAIN-SUFFIX,songpa.go.kr
+  - DOMAIN-SUFFIX,songwon.ac.kr
+  - DOMAIN-SUFFIX,sonosa.or.kr
   - DOMAIN-SUFFIX,sony.co.jp
   - DOMAIN-SUFFIX,sooplive.co.kr
   - DOMAIN-SUFFIX,sooplive.com
@@ -1496,74 +2697,128 @@ payload:
   - DOMAIN-SUFFIX,sos1379.go.kr
   - DOMAIN-SUFFIX,sotong.go.kr
   - DOMAIN-SUFFIX,soumu.go.jp
+  - DOMAIN-SUFFIX,soyarang.kr
+  - DOMAIN-SUFFIX,spac.or.kr
   - DOMAIN-SUFFIX,spatic.go.kr
+  - DOMAIN-SUFFIX,spec.ed.jp
+  - DOMAIN-SUFFIX,specialworkplus.kr
   - DOMAIN-SUFFIX,spgroup.com.sg
   - DOMAIN-SUFFIX,sphdigital.com.sg
   - DOMAIN-SUFFIX,spo.go.kr
   - DOMAIN-SUFFIX,sponichi.co.jp
+  - DOMAIN-SUFFIX,sponichi.jp
+  - DOMAIN-SUFFIX,sponichipartner.co.jp
+  - DOMAIN-SUFFIX,sponichiprime.jp
   - DOMAIN-SUFFIX,square-enix.co.jp
+  - DOMAIN-SUFFIX,srmc.go.kr
   - DOMAIN-SUFFIX,ssc.go.kr
+  - DOMAIN-SUFFIX,sscf.or.kr
+  - DOMAIN-SUFFIX,sscmc.or.kr
   - DOMAIN-SUFFIX,ssg.com
   - DOMAIN-SUFFIX,ssis.or.kr
+  - DOMAIN-SUFFIX,sslaf.kr
   - DOMAIN-SUFFIX,st-hatena.com
   - DOMAIN-SUFFIX,starhub.com
+  - DOMAIN-SUFFIX,startbiz.go.kr
   - DOMAIN-SUFFIX,starteamec.com
   - DOMAIN-SUFFIX,startup-plus.kr
-  - DOMAIN-SUFFIX,starworldmacau.com
   - DOMAIN-SUFFIX,staticfile.org
+  - DOMAIN-SUFFIX,stepi.re.kr
   - DOMAIN-SUFFIX,sth.org.hk
   - DOMAIN-SUFFIX,stheadline.com
   - DOMAIN-SUFFIX,stj.or.kr
   - DOMAIN-SUFFIX,stnn.cc
   - DOMAIN-SUFFIX,sto.or.kr
+  - DOMAIN-SUFFIX,stop.or.kr
   - DOMAIN-SUFFIX,storm.mg
   - DOMAIN-SUFFIX,stpaul.org.hk
   - DOMAIN-SUFFIX,straitstimes.com
   - DOMAIN-SUFFIX,streetdirectory.com
   - DOMAIN-SUFFIX,study.daegu.kr
+  - DOMAIN-SUFFIX,success-corp.co.jp
   - DOMAIN-SUFFIX,suhyup.co.kr
   - DOMAIN-SUFFIX,suido-pro.kanagawa.jp
+  - DOMAIN-SUFFIX,sunchang.go.kr
+  - DOMAIN-SUFFIX,suncheon.go.kr
+  - DOMAIN-SUFFIX,sunflowercenter.or.kr
+  - DOMAIN-SUFFIX,sunnygo.com.tw
   - DOMAIN-SUFFIX,suntory.co.jp
   - DOMAIN-SUFFIX,superatm.tw
+  - DOMAIN-SUFFIX,suraknoin.or.kr
   - DOMAIN-SUFFIX,surveys.kr
+  - DOMAIN-SUFFIX,suseong.daegu.kr
   - DOMAIN-SUFFIX,suseong.kr
+  - DOMAIN-SUFFIX,suseong.or.kr
+  - DOMAIN-SUFFIX,suseongij.or.kr
+  - DOMAIN-SUFFIX,suseongyouth.kr
+  - DOMAIN-SUFFIX,suseongyouth.or.kr
   - DOMAIN-SUFFIX,sutd.edu.sg
   - DOMAIN-SUFFIX,suumo.jp
+  - DOMAIN-SUFFIX,suvc1365.kr
   - DOMAIN-SUFFIX,suwanenergy.co.kr
   - DOMAIN-SUFFIX,suwon.go.kr
+  - DOMAIN-SUFFIX,svybx.kr
   - DOMAIN-SUFFIX,swr.or.kr
+  - DOMAIN-SUFFIX,synex.co.kr
+  - DOMAIN-SUFFIX,sysjust.com.tw
   - DOMAIN-SUFFIX,szfw.org
   - DOMAIN-SUFFIX,t-cat.com.tw
   - DOMAIN-SUFFIX,tabelog.com
+  - DOMAIN-SUFFIX,tabiho.jp
   - DOMAIN-SUFFIX,tabroom.jp
   - DOMAIN-SUFFIX,taean.go.kr
+  - DOMAIN-SUFFIX,taebaek.go.kr
   - DOMAIN-SUFFIX,tago.go.kr
   - DOMAIN-SUFFIX,taifungbank.com
   - DOMAIN-SUFFIX,tailg.com
+  - DOMAIN-SUFFIX,tainex.com.tw
   - DOMAIN-SUFFIX,taipower.com.tw
+  - DOMAIN-SUFFIX,taisei.co.jp
   - DOMAIN-SUFFIX,taishinbank.com.tw
   - DOMAIN-SUFFIX,taishinyouth.org.tw
   - DOMAIN-SUFFIX,taisyokustep.co.jp
+  - DOMAIN-SUFFIX,taitra.org.tw
   - DOMAIN-SUFFIX,taiwan.net.tw
+  - DOMAIN-SUFFIX,taiwan4718.tw
+  - DOMAIN-SUFFIX,taiwanbike.tw
+  - DOMAIN-SUFFIX,taiwancloud.com.tw
   - DOMAIN-SUFFIX,taiwanlife.com
   - DOMAIN-SUFFIX,taiwanmobile.com
+  - DOMAIN-SUFFIX,taiwanstay.net.tw
+  - DOMAIN-SUFFIX,taiwantrip.com.tw
   - DOMAIN-SUFFIX,takashimaya.co.jp
   - DOMAIN-SUFFIX,takungpao.com
   - DOMAIN-SUFFIX,tami.org.tw
+  - DOMAIN-SUFFIX,taodocs.com
   - DOMAIN-SUFFIX,taoyuan-airport.com
+  - DOMAIN-SUFFIX,tapacross.co.kr
   - DOMAIN-SUFFIX,tasker.com.tw
   - DOMAIN-SUFFIX,tavis.tw
+  - DOMAIN-SUFFIX,tbn.or.kr
   - DOMAIN-SUFFIX,tbs.co.jp
+  - DOMAIN-SUFFIX,tbs.seoul.kr
   - DOMAIN-SUFFIX,tca.org.tw
   - DOMAIN-SUFFIX,tcb-bank.com.tw
   - DOMAIN-SUFFIX,tcm.com.mo
+  - DOMAIN-SUFFIX,tcsc.or.kr
   - DOMAIN-SUFFIX,tdm.com.mo
+  - DOMAIN-SUFFIX,techmarket.kr
   - DOMAIN-SUFFIX,teema.org.tw
+  - DOMAIN-SUFFIX,teenup.or.kr
+  - DOMAIN-SUFFIX,tems.co.jp
+  - DOMAIN-SUFFIX,tenasia.co.kr
   - DOMAIN-SUFFIX,tencentcloud.com
   - DOMAIN-SUFFIX,tepco.co.jp
   - DOMAIN-SUFFIX,tesat.or.kr
+  - DOMAIN-SUFFIX,tesna.co.kr
+  - DOMAIN-SUFFIX,textile.or.kr
+  - DOMAIN-SUFFIX,tfn.net.tw
   - DOMAIN-SUFFIX,theclub.com.hk
   - DOMAIN-SUFFIX,thehyundai.com
+  - DOMAIN-SUFFIX,thekahala.jp
+  - DOMAIN-SUFFIX,theksa.or.kr
+  - DOMAIN-SUFFIX,thelec.kr
+  - DOMAIN-SUFFIX,theminjoo.kr
   - DOMAIN-SUFFIX,themusical.co.kr
   - DOMAIN-SUFFIX,theplace.shop
   - DOMAIN-SUFFIX,theplazamacao.com
@@ -1571,13 +2826,14 @@ payload:
   - DOMAIN-SUFFIX,three.com.hk
   - DOMAIN-SUFFIX,three.com.mo
   - DOMAIN-SUFFIX,thsrc.com.tw
-  - DOMAIN-SUFFIX,tibetology.ac.cn
   - DOMAIN-SUFFIX,tibetpermit.com
   - DOMAIN-SUFFIX,tibettour.com
+  - DOMAIN-SUFFIX,ticec.com.tw
   - DOMAIN-SUFFIX,timescar.jp
   - DOMAIN-SUFFIX,timesclub.jp
   - DOMAIN-SUFFIX,timesmobi.co.jp
-  - DOMAIN-SUFFIX,timessupport.co.jp
+  - DOMAIN-SUFFIX,tineco.com.sg
+  - DOMAIN-SUFFIX,tipa.or.kr
   - DOMAIN-SUFFIX,tistory.com
   - DOMAIN-SUFFIX,titech.ac.jp
   - DOMAIN-SUFFIX,tkec.com.tw
@@ -1586,6 +2842,7 @@ payload:
   - DOMAIN-SUFFIX,tmon.co.kr
   - DOMAIN-SUFFIX,tmoney.co.kr
   - DOMAIN-SUFFIX,tmrt.com.tw
+  - DOMAIN-SUFFIX,toa-const.co.jp
   - DOMAIN-SUFFIX,toast.com
   - DOMAIN-SUFFIX,todayonline.com
   - DOMAIN-SUFFIX,tohoku.ac.jp
@@ -1593,15 +2850,25 @@ payload:
   - DOMAIN-SUFFIX,tokyo-np.co.jp
   - DOMAIN-SUFFIX,tokyo-np.shop
   - DOMAIN-SUFFIX,tokyometro.jp
-  - DOMAIN-SUFFIX,tom.com
+  - DOMAIN-SUFFIX,tongtong.go.kr
+  - DOMAIN-SUFFIX,tongyeong.go.kr
+  - DOMAIN-SUFFIX,topik.go.kr
   - DOMAIN-SUFFIX,toshiba.co.jp
   - DOMAIN-SUFFIX,toss.im
+  - DOMAIN-SUFFIX,touraz.kr
+  - DOMAIN-SUFFIX,tourinfo.or.kr
+  - DOMAIN-SUFFIX,townnews.co.jp
   - DOMAIN-SUFFIX,townwork.net
+  - DOMAIN-SUFFIX,toyo-const.co.jp
   - DOMAIN-SUFFIX,toyota.co.jp
   - DOMAIN-SUFFIX,tpipas.org.tw
+  - DOMAIN-SUFFIX,tradesecret.or.kr
+  - DOMAIN-SUFFIX,training.go.kr
   - DOMAIN-SUFFIX,transmac.com.mo
   - DOMAIN-SUFFIX,trip.com
+  - DOMAIN-SUFFIX,trusbill.or.kr
   - DOMAIN-SUFFIX,trust.org.tw
+  - DOMAIN-SUFFIX,ts2020.kr
   - DOMAIN-SUFFIX,tsda.com.tw
   - DOMAIN-SUFFIX,tsholdings.com.tw
   - DOMAIN-SUFFIX,tsit.com.tw
@@ -1616,20 +2883,26 @@ payload:
   - DOMAIN-SUFFIX,tungwah.org.hk
   - DOMAIN-SUFFIX,tvb.com
   - DOMAIN-SUFFIX,tvbs.com.tw
+  - DOMAIN-SUFFIX,tvhub.co.kr
   - DOMAIN-SUFFIX,tving.com
   - DOMAIN-SUFFIX,tvn.co.kr
   - DOMAIN-SUFFIX,twc.edu.hk
   - DOMAIN-SUFFIX,twca.com.tw
+  - DOMAIN-SUFFIX,twcafine.com.tw
   - DOMAIN-SUFFIX,twdrp.tw
   - DOMAIN-SUFFIX,twgrants.tw
   - DOMAIN-SUFFIX,twia.org.tw
+  - DOMAIN-SUFFIX,twidrp.org.tw
   - DOMAIN-SUFFIX,twmsolution.com
   - DOMAIN-SUFFIX,twnic.tw
+  - DOMAIN-SUFFIX,twport.com.tw
   - DOMAIN-SUFFIX,twse.com.tw
   - DOMAIN-SUFFIX,twtc.com.tw
   - DOMAIN-SUFFIX,tww.com.tw
   - DOMAIN-SUFFIX,u-mall.com.tw
   - DOMAIN-SUFFIX,u-tokyo.ac.jp
+  - DOMAIN-SUFFIX,uacf.or.kr
+  - DOMAIN-SUFFIX,ubcc.or.kr
   - DOMAIN-SUFFIX,ubpi.or.kr
   - DOMAIN-SUFFIX,ubus.com.tw
   - DOMAIN-SUFFIX,ucloud-global.com
@@ -1639,16 +2912,25 @@ payload:
   - DOMAIN-SUFFIX,udngroup.com
   - DOMAIN-SUFFIX,udngroup.com.tw
   - DOMAIN-SUFFIX,udomain.com
+  - DOMAIN-SUFFIX,ueco.or.kr
   - DOMAIN-SUFFIX,uepa.or.kr
   - DOMAIN-SUFFIX,uhdc.kr
   - DOMAIN-SUFFIX,ui4u.go.kr
   - DOMAIN-SUFFIX,uic.or.kr
   - DOMAIN-SUFFIX,uipa.or.kr
+  - DOMAIN-SUFFIX,uiryeong.go.kr
   - DOMAIN-SUFFIX,uiwang.go.kr
   - DOMAIN-SUFFIX,ujf.or.kr
+  - DOMAIN-SUFFIX,uljin.go.kr
+  - DOMAIN-SUFFIX,ulju.ulsan.kr
+  - DOMAIN-SUFFIX,ulleung.go.kr
   - DOMAIN-SUFFIX,ulsan.go.kr
   - DOMAIN-SUFFIX,ulsan1365.or.kr
+  - DOMAIN-SUFFIX,ulsanart.or.kr
+  - DOMAIN-SUFFIX,ulsanbus.or.kr
+  - DOMAIN-SUFFIX,ulsancidc.or.kr
   - DOMAIN-SUFFIX,ulsanculture.kr
+  - DOMAIN-SUFFIX,ulsangch.hs.kr
   - DOMAIN-SUFFIX,ulsannamgu.go.kr
   - DOMAIN-SUFFIX,ulsanshinbo.co.kr
   - DOMAIN-SUFFIX,ultari.go.kr
@@ -1656,16 +2938,27 @@ payload:
   - DOMAIN-SUFFIX,um.edu.mo
   - DOMAIN-SUFFIX,umac.mo
   - DOMAIN-SUFFIX,umca.co.kr
+  - DOMAIN-SUFFIX,umff.kr
+  - DOMAIN-SUFFIX,unct.co.kr
   - DOMAIN-SUFFIX,unhyeongung.or.kr
+  - DOMAIN-SUFFIX,uniedu.go.kr
   - DOMAIN-SUFFIX,unikorea.go.kr
+  - DOMAIN-SUFFIX,unilaw.go.kr
   - DOMAIN-SUFFIX,unipluscenter.go.kr
   - DOMAIN-SUFFIX,uniqlo.com
+  - DOMAIN-SUFFIX,unison.co.kr
+  - DOMAIN-SUFFIX,universe.go.kr
+  - DOMAIN-SUFFIX,unote.kr
   - DOMAIN-SUFFIX,uob.com.sg
   - DOMAIN-SUFFIX,uos.ac.kr
   - DOMAIN-SUFFIX,uowchk.edu.hk
   - DOMAIN-SUFFIX,upa.or.kr
   - DOMAIN-SUFFIX,uqwimax.jp
   - DOMAIN-SUFFIX,uri.re.kr
+  - DOMAIN-SUFFIX,usarte.or.kr
+  - DOMAIN-SUFFIX,usc.go.kr
+  - DOMAIN-SUFFIX,usculture.or.kr
+  - DOMAIN-SUFFIX,use.go.kr
   - DOMAIN-SUFFIX,usfr.or.kr
   - DOMAIN-SUFFIX,ushg.co.kr
   - DOMAIN-SUFFIX,usj.edu.mo
@@ -1676,44 +2969,81 @@ payload:
   - DOMAIN-SUFFIX,utm.edu.mo
   - DOMAIN-SUFFIX,utp.or.kr
   - DOMAIN-SUFFIX,uwants.com
+  - DOMAIN-SUFFIX,uwcf.or.kr
+  - DOMAIN-SUFFIX,uyeno-group.co.jp
   - DOMAIN-SUFFIX,v-blood-red.games
+  - DOMAIN-SUFFIX,vcs.go.kr
+  - DOMAIN-SUFFIX,veatlaw.kr
   - DOMAIN-SUFFIX,venetianmacao.com
+  - DOMAIN-SUFFIX,virtualsmg.go.kr
+  - DOMAIN-SUFFIX,visa.go.kr
   - DOMAIN-SUFFIX,visitkorea.or.kr
   - DOMAIN-SUFFIX,visitseoul.net
   - DOMAIN-SUFFIX,visitsingapore.com
+  - DOMAIN-SUFFIX,vitallink.or.kr
+  - DOMAIN-SUFFIX,vivatv.com.tw
   - DOMAIN-SUFFIX,vivoglobal.com
+  - DOMAIN-SUFFIX,voucher.go.kr
   - DOMAIN-SUFFIX,vtc.edu.hk
+  - DOMAIN-SUFFIX,vtongjin.or.kr
+  - DOMAIN-SUFFIX,vworld.kr
   - DOMAIN-SUFFIX,w-shopping.co.kr
   - DOMAIN-SUFFIX,w1.or.kr
   - DOMAIN-SUFFIX,wa.or.kr
   - DOMAIN-SUFFIX,wadiz.kr
+  - DOMAIN-SUFFIX,wagework.go.kr
   - DOMAIN-SUFFIX,wagmap.jp
+  - DOMAIN-SUFFIX,wakachiku.co.jp
   - DOMAIN-SUFFIX,wakool.net
   - DOMAIN-SUFFIX,walkerland.com.tw
+  - DOMAIN-SUFFIX,wando.go.kr
+  - DOMAIN-SUFFIX,wanju.go.kr
   - DOMAIN-SUFFIX,waseda.jp
+  - DOMAIN-SUFFIX,watercluster.or.kr
   - DOMAIN-SUFFIX,watsons.com.hk
   - DOMAIN-SUFFIX,watsons.com.tw
+  - DOMAIN-SUFFIX,wbiz.or.kr
   - DOMAIN-SUFFIX,weather.go.kr
   - DOMAIN-SUFFIX,weathernews.jp
+  - DOMAIN-SUFFIX,website.co.kr
   - DOMAIN-SUFFIX,webtoons.com
   - DOMAIN-SUFFIX,webwatch.or.kr
+  - DOMAIN-SUFFIX,wee.go.kr
   - DOMAIN-SUFFIX,weifasiwang.com
-  - DOMAIN-SUFFIX,weihai.tv
   - DOMAIN-SUFFIX,welfare.seoul.kr
+  - DOMAIN-SUFFIX,well-corp.jp
+  - DOMAIN-SUFFIX,well-dying.kr
   - DOMAIN-SUFFIX,wemakeprice.com
   - DOMAIN-SUFFIX,wenweipo.com
+  - DOMAIN-SUFFIX,west263.hk
+  - DOMAIN-SUFFIX,westhub.kr
   - DOMAIN-SUFFIX,westjr.co.jp
   - DOMAIN-SUFFIX,westkowloon.hk
   - DOMAIN-SUFFIX,wetax.go.kr
+  - DOMAIN-SUFFIX,wfps.or.kr
+  - DOMAIN-SUFFIX,wg2006.kr
+  - DOMAIN-SUFFIX,wgcwc.or.kr
   - DOMAIN-SUFFIX,wharf-holdings.com
   - DOMAIN-SUFFIX,wharfholdings.com
   - DOMAIN-SUFFIX,whataulsan.com
   - DOMAIN-SUFFIX,wheelockcompany.com
-  - DOMAIN-SUFFIX,winbaicai.com
+  - DOMAIN-SUFFIX,win-win.or.kr
+  - DOMAIN-SUFFIX,win.org.tw
+  - DOMAIN-SUFFIX,winbook.kr
   - DOMAIN-SUFFIX,winglungbank.com
   - DOMAIN-SUFFIX,wingontravel.com
+  - DOMAIN-SUFFIX,winwinnuri.or.kr
+  - DOMAIN-SUFFIX,winwinpay.or.kr
   - DOMAIN-SUFFIX,wiseuser.go.kr
+  - DOMAIN-SUFFIX,withpeople.go.kr
   - DOMAIN-SUFFIX,withponta.jp
+  - DOMAIN-SUFFIX,womanhouse.or.kr
+  - DOMAIN-SUFFIX,women1366.kr
+  - DOMAIN-SUFFIX,women1366.or.kr
+  - DOMAIN-SUFFIX,women21.or.kr
+  - DOMAIN-SUFFIX,womenfund.or.kr
+  - DOMAIN-SUFFIX,womennews.co.kr
+  - DOMAIN-SUFFIX,wonju.go.kr
   - DOMAIN-SUFFIX,wooriam.kr
   - DOMAIN-SUFFIX,wooriat.com
   - DOMAIN-SUFFIX,wooribank.com
@@ -1721,8 +3051,10 @@ payload:
   - DOMAIN-SUFFIX,wooricredit.com
   - DOMAIN-SUFFIX,woorifcapital.com
   - DOMAIN-SUFFIX,woorifis.com
+  - DOMAIN-SUFFIX,woorifni.co.kr
   - DOMAIN-SUFFIX,woorifoundation.or.kr
   - DOMAIN-SUFFIX,woorifs.co.kr
+  - DOMAIN-SUFFIX,woorifuturefoundation.or.kr
   - DOMAIN-SUFFIX,wooriib.com
   - DOMAIN-SUFFIX,woorimiso.or.kr
   - DOMAIN-SUFFIX,wooripe.com
@@ -1730,42 +3062,73 @@ payload:
   - DOMAIN-SUFFIX,wooriwonmobile.com
   - DOMAIN-SUFFIX,work.go.kr
   - DOMAIN-SUFFIX,work24.go.kr
+  - DOMAIN-SUFFIX,workingmom.or.kr
+  - DOMAIN-SUFFIX,worklife.kr
+  - DOMAIN-SUFFIX,workplus.go.kr
+  - DOMAIN-SUFFIX,worktoday.co.kr
+  - DOMAIN-SUFFIX,worldjob.or.kr
+  - DOMAIN-SUFFIX,wownet.co.kr
   - DOMAIN-SUFFIX,wowtv.co.kr
   - DOMAIN-SUFFIX,wse.org
   - DOMAIN-SUFFIX,xdomain.ne.jp
   - DOMAIN-SUFFIX,xiaohei.com
   - DOMAIN-SUFFIX,xiecheng.com
+  - DOMAIN-SUFFIX,xn--2027-y24rx2w.kr
+  - DOMAIN-SUFFIX,xn--2z1bw8k1pjz5ccumkb.kr
+  - DOMAIN-SUFFIX,xn--3-3u6ey6lv7rsa.kr
   - DOMAIN-SUFFIX,xn--5rt1pr1svu1b.jp
+  - DOMAIN-SUFFIX,xn--939a1gp0ad81bd6bz8j55cxtpzb55xp00a0ph.kr
+  - DOMAIN-SUFFIX,xn--9m1bn7qmydv7d.kr
   - DOMAIN-SUFFIX,xn--eckp2g630nf3ful9an9b.jp
   - DOMAIN-SUFFIX,xn--eckp2gv83n91zd.jp
   - DOMAIN-SUFFIX,xn--gmqs0ew0c0z5h.jp
+  - DOMAIN-SUFFIX,xn--hc0by27bu6atul3dc6t.kr
   - DOMAIN-SUFFIX,xn--i5wq75dpjj.jp
   - DOMAIN-SUFFIX,xn--jprs-en4c6f6lb8833j45bl69n.jp
   - DOMAIN-SUFFIX,xn--kjvxs982i.jp
+  - DOMAIN-SUFFIX,xn--now-po7lf48dlsm0ya109f.kr
   - DOMAIN-SUFFIX,xn--oct34u4y7b.jp
   - DOMAIN-SUFFIX,xn--oy2b29bd3a601b.kr
+  - DOMAIN-SUFFIX,xn--pq1bl4lp0i.kr
   - DOMAIN-SUFFIX,xn--t8j1jxa1j0176byui.jp
   - DOMAIN-SUFFIX,xn--u9jxb009mixgdp9b.jp
   - DOMAIN-SUFFIX,xn--wgv71a119e.jp
   - DOMAIN-SUFFIX,xserver.co.jp
   - DOMAIN-SUFFIX,xserver.ne.jp
   - DOMAIN-SUFFIX,xsjk.net
-  - DOMAIN-SUFFIX,xtep.com.hk
+  - DOMAIN-SUFFIX,yacf.or.kr
   - DOMAIN-SUFFIX,yadvertising.com.hk
   - DOMAIN-SUFFIX,yahoo.co.jp
   - DOMAIN-SUFFIX,yahoo.com.hk
   - DOMAIN-SUFFIX,yahoo.com.tw
   - DOMAIN-SUFFIX,yahoo.jp
   - DOMAIN-SUFFIX,yamada-denki.jp
+  - DOMAIN-SUFFIX,yanggu.go.kr
   - DOMAIN-SUFFIX,yangju.go.kr
+  - DOMAIN-SUFFIX,yangjuhm.or.kr
+  - DOMAIN-SUFFIX,yangsan.go.kr
+  - DOMAIN-SUFFIX,yangyang.go.kr
   - DOMAIN-SUFFIX,yanolja.com
   - DOMAIN-SUFFIX,yata.hk
+  - DOMAIN-SUFFIX,ybht.co.jp
+  - DOMAIN-SUFFIX,yc.go.kr
   - DOMAIN-SUFFIX,yc1.co.jp
+  - DOMAIN-SUFFIX,ycg.kr
+  - DOMAIN-SUFFIX,yctf.or.kr
+  - DOMAIN-SUFFIX,yd.go.kr
+  - DOMAIN-SUFFIX,yd21.go.kr
   - DOMAIN-SUFFIX,ydp.go.kr
+  - DOMAIN-SUFFIX,yebigun1.mil.kr
+  - DOMAIN-SUFFIX,yechong.or.kr
+  - DOMAIN-SUFFIX,yeogiro24.co.kr
   - DOMAIN-SUFFIX,yeoju.go.kr
   - DOMAIN-SUFFIX,yeoncheon.go.kr
+  - DOMAIN-SUFFIX,yeongam.go.kr
+  - DOMAIN-SUFFIX,yeonggwang.go.kr
   - DOMAIN-SUFFIX,yeongjong.go.kr
+  - DOMAIN-SUFFIX,yeongju.go.kr
   - DOMAIN-SUFFIX,yeonsu.go.kr
+  - DOMAIN-SUFFIX,yeosu.go.kr
   - DOMAIN-SUFFIX,yeosun1019.go.kr
   - DOMAIN-SUFFIX,yes123.com.tw
   - DOMAIN-SUFFIX,yes24.com
@@ -1773,19 +3136,40 @@ payload:
   - DOMAIN-SUFFIX,yessign.or.kr
   - DOMAIN-SUFFIX,yesstyle.com
   - DOMAIN-SUFFIX,yestrade.go.kr
+  - DOMAIN-SUFFIX,yewon.ac.kr
+  - DOMAIN-SUFFIX,yflc.ac.kr
   - DOMAIN-SUFFIX,ygentertainment.com
   - DOMAIN-SUFFIX,ygfamily.com
+  - DOMAIN-SUFFIX,ygpa.or.kr
   - DOMAIN-SUFFIX,ygselect.com
+  - DOMAIN-SUFFIX,yit.ac.kr
   - DOMAIN-SUFFIX,yj.pn
+  - DOMAIN-SUFFIX,yjcf.or.kr
+  - DOMAIN-SUFFIX,yjdream.kr
+  - DOMAIN-SUFFIX,yjhcsenior.or.kr
+  - DOMAIN-SUFFIX,yjsad.or.kr
+  - DOMAIN-SUFFIX,yjscic.or.kr
+  - DOMAIN-SUFFIX,yjsports.kr
   - DOMAIN-SUFFIX,yjtag.jp
+  - DOMAIN-SUFFIX,yju.ac.kr
+  - DOMAIN-SUFFIX,yjuc.or.kr
+  - DOMAIN-SUFFIX,yjv1365.or.kr
+  - DOMAIN-SUFFIX,yjwel.or.kr
+  - DOMAIN-SUFFIX,ymcakorea.kr
   - DOMAIN-SUFFIX,ymobile.jp
   - DOMAIN-SUFFIX,yna.co.kr
   - DOMAIN-SUFFIX,ync.ne.jp
   - DOMAIN-SUFFIX,yodobashi.com
+  - DOMAIN-SUFFIX,yokohama-cruising.jp
   - DOMAIN-SUFFIX,yokohama-sparkling-twilight.com
+  - DOMAIN-SUFFIX,yokohamaporta.jp
+  - DOMAIN-SUFFIX,yokoray.co.jp
   - DOMAIN-SUFFIX,yomiarsa.co.jp
   - DOMAIN-SUFFIX,yomikyo.or.jp
+  - DOMAIN-SUFFIX,yomisen.co.jp
   - DOMAIN-SUFFIX,yomiuri-clinic.jp
+  - DOMAIN-SUFFIX,yomiuri-golf.co.jp
+  - DOMAIN-SUFFIX,yomiuri-heart.co.jp
   - DOMAIN-SUFFIX,yomiuri-johkai.co.jp
   - DOMAIN-SUFFIX,yomiuri-kiko.or.jp
   - DOMAIN-SUFFIX,yomiuri-pm.co.jp
@@ -1796,8 +3180,11 @@ payload:
   - DOMAIN-SUFFIX,yongsan.go.kr
   - DOMAIN-SUFFIX,yonhapnewstv.co.kr
   - DOMAIN-SUFFIX,yonsei.ac.kr
+  - DOMAIN-SUFFIX,you1st.kr
   - DOMAIN-SUFFIX,youbike.com.tw
+  - DOMAIN-SUFFIX,youth.go.kr
   - DOMAIN-SUFFIX,youthculturepass.or.kr
+  - DOMAIN-SUFFIX,youthnet.or.kr
   - DOMAIN-SUFFIX,yp.mo
   - DOMAIN-SUFFIX,yp21.go.kr
   - DOMAIN-SUFFIX,ysgoshopping.com
@@ -1810,9 +3197,12 @@ payload:
   - DOMAIN-SUFFIX,yuantalife.com.tw
   - DOMAIN-SUFFIX,yuncha.com
   - DOMAIN-SUFFIX,yungching.com.tw
+  - DOMAIN-SUFFIX,yw.go.kr
+  - DOMAIN-SUFFIX,ywca.or.kr
+  - DOMAIN-SUFFIX,yyg.go.kr
   - DOMAIN-SUFFIX,za.group
   - DOMAIN-SUFFIX,zaobao.com.sg
-  - DOMAIN-SUFFIX,zatech.com
+  - DOMAIN-SUFFIX,zdnet.co.kr
   - DOMAIN-SUFFIX,zeus.go.kr
   - DOMAIN-SUFFIX,zexy.net
   - DOMAIN-SUFFIX,zjsenyu.com
@@ -1826,6 +3216,7 @@ payload:
   - IP-CIDR,1.16.0.0/14,no-resolve
   - IP-CIDR,1.160.0.0/12,no-resolve
   - IP-CIDR,1.176.0.0/15,no-resolve
+  - IP-CIDR,1.178.32.0/19,no-resolve
   - IP-CIDR,1.200.0.0/16,no-resolve
   - IP-CIDR,1.201.0.0/16,no-resolve
   - IP-CIDR,1.208.0.0/12,no-resolve
@@ -1881,44 +3272,11 @@ payload:
   - IP-CIDR,101.235.0.0/16,no-resolve
   - IP-CIDR,101.250.0.0/16,no-resolve
   - IP-CIDR,101.3.0.0/16,no-resolve
-  - IP-CIDR,101.32.0.0/18,no-resolve
-  - IP-CIDR,101.32.100.0/22,no-resolve
-  - IP-CIDR,101.32.104.0/21,no-resolve
-  - IP-CIDR,101.32.112.0/20,no-resolve
-  - IP-CIDR,101.32.128.0/19,no-resolve
-  - IP-CIDR,101.32.160.0/20,no-resolve
-  - IP-CIDR,101.32.176.0/20,no-resolve
-  - IP-CIDR,101.32.192.0/20,no-resolve
-  - IP-CIDR,101.32.208.0/22,no-resolve
-  - IP-CIDR,101.32.212.0/23,no-resolve
-  - IP-CIDR,101.32.214.0/23,no-resolve
-  - IP-CIDR,101.32.216.0/21,no-resolve
-  - IP-CIDR,101.32.224.0/19,no-resolve
-  - IP-CIDR,101.32.64.0/22,no-resolve
-  - IP-CIDR,101.32.80.0/20,no-resolve
-  - IP-CIDR,101.32.96.0/23,no-resolve
-  - IP-CIDR,101.32.98.0/23,no-resolve
+  - IP-CIDR,101.32.0.0/16,no-resolve
   - IP-CIDR,101.33.0.0/17,no-resolve
   - IP-CIDR,101.36.96.0/19,no-resolve
-  - IP-CIDR,101.44.128.0/20,no-resolve
-  - IP-CIDR,101.44.160.0/20,no-resolve
-  - IP-CIDR,101.44.212.0/22,no-resolve
-  - IP-CIDR,101.44.224.0/22,no-resolve
-  - IP-CIDR,101.44.232.0/22,no-resolve
-  - IP-CIDR,101.44.236.0/22,no-resolve
-  - IP-CIDR,101.44.248.0/22,no-resolve
-  - IP-CIDR,101.44.64.0/18,no-resolve
-  - IP-CIDR,101.46.0.0/20,no-resolve
-  - IP-CIDR,101.46.16.0/20,no-resolve
-  - IP-CIDR,101.46.216.0/21,no-resolve
-  - IP-CIDR,101.46.228.0/22,no-resolve
-  - IP-CIDR,101.46.236.0/22,no-resolve
-  - IP-CIDR,101.46.240.0/22,no-resolve
-  - IP-CIDR,101.46.248.0/22,no-resolve
-  - IP-CIDR,101.46.252.0/24,no-resolve
-  - IP-CIDR,101.46.254.0/24,no-resolve
-  - IP-CIDR,101.46.96.0/19,no-resolve
-  - IP-CIDR,101.47.0.0/16,no-resolve
+  - IP-CIDR,101.44.0.0/16,no-resolve
+  - IP-CIDR,101.46.0.0/15,no-resolve
   - IP-CIDR,101.50.128.0/17,no-resolve
   - IP-CIDR,101.50.32.0/20,no-resolve
   - IP-CIDR,101.50.4.0/22,no-resolve
@@ -1989,7 +3347,6 @@ payload:
   - IP-CIDR,103.101.238.0/24,no-resolve
   - IP-CIDR,103.101.248.0/24,no-resolve
   - IP-CIDR,103.101.72.0/22,no-resolve
-  - IP-CIDR,103.102.218.0/23,no-resolve
   - IP-CIDR,103.102.235.0/24,no-resolve
   - IP-CIDR,103.102.3.0/24,no-resolve
   - IP-CIDR,103.102.32.0/22,no-resolve
@@ -2148,7 +3505,8 @@ payload:
   - IP-CIDR,103.119.132.0/23,no-resolve
   - IP-CIDR,103.119.148.0/22,no-resolve
   - IP-CIDR,103.119.174.0/23,no-resolve
-  - IP-CIDR,103.119.212.0/22,no-resolve
+  - IP-CIDR,103.119.212.0/24,no-resolve
+  - IP-CIDR,103.119.214.0/23,no-resolve
   - IP-CIDR,103.119.44.0/22,no-resolve
   - IP-CIDR,103.119.88.0/22,no-resolve
   - IP-CIDR,103.12.0.0/24,no-resolve
@@ -2329,7 +3687,6 @@ payload:
   - IP-CIDR,103.135.140.0/22,no-resolve
   - IP-CIDR,103.135.144.0/22,no-resolve
   - IP-CIDR,103.135.16.0/21,no-resolve
-  - IP-CIDR,103.135.210.0/23,no-resolve
   - IP-CIDR,103.135.240.0/22,no-resolve
   - IP-CIDR,103.135.244.0/24,no-resolve
   - IP-CIDR,103.135.40.0/22,no-resolve
@@ -2792,7 +4149,6 @@ payload:
   - IP-CIDR,103.167.54.0/23,no-resolve
   - IP-CIDR,103.167.60.0/23,no-resolve
   - IP-CIDR,103.167.64.0/23,no-resolve
-  - IP-CIDR,103.168.154.0/23,no-resolve
   - IP-CIDR,103.168.230.0/23,no-resolve
   - IP-CIDR,103.168.70.0/23,no-resolve
   - IP-CIDR,103.168.88.0/23,no-resolve
@@ -3003,7 +4359,7 @@ payload:
   - IP-CIDR,103.196.129.0/24,no-resolve
   - IP-CIDR,103.196.131.0/24,no-resolve
   - IP-CIDR,103.196.140.0/22,no-resolve
-  - IP-CIDR,103.196.172.0/22,no-resolve
+  - IP-CIDR,103.196.172.0/23,no-resolve
   - IP-CIDR,103.196.252.0/22,no-resolve
   - IP-CIDR,103.196.26.0/23,no-resolve
   - IP-CIDR,103.196.36.0/22,no-resolve
@@ -3514,6 +4870,7 @@ payload:
   - IP-CIDR,103.240.12.0/22,no-resolve
   - IP-CIDR,103.240.128.0/22,no-resolve
   - IP-CIDR,103.240.140.0/22,no-resolve
+  - IP-CIDR,103.240.156.0/22,no-resolve
   - IP-CIDR,103.240.196.0/22,no-resolve
   - IP-CIDR,103.240.20.0/22,no-resolve
   - IP-CIDR,103.240.252.0/22,no-resolve
@@ -3724,6 +5081,7 @@ payload:
   - IP-CIDR,103.255.32.0/22,no-resolve
   - IP-CIDR,103.255.40.0/22,no-resolve
   - IP-CIDR,103.255.44.0/22,no-resolve
+  - IP-CIDR,103.255.60.0/22,no-resolve
   - IP-CIDR,103.26.120.0/22,no-resolve
   - IP-CIDR,103.26.152.0/22,no-resolve
   - IP-CIDR,103.26.164.0/22,no-resolve
@@ -3897,6 +5255,7 @@ payload:
   - IP-CIDR,103.4.48.0/22,no-resolve
   - IP-CIDR,103.4.68.0/22,no-resolve
   - IP-CIDR,103.4.78.0/23,no-resolve
+  - IP-CIDR,103.40.100.0/22,no-resolve
   - IP-CIDR,103.40.104.0/22,no-resolve
   - IP-CIDR,103.40.110.0/23,no-resolve
   - IP-CIDR,103.40.112.0/22,no-resolve
@@ -4584,11 +5943,9 @@ payload:
   - IP-CIDR,110.233.0.0/16,no-resolve
   - IP-CIDR,110.234.0.0/16,no-resolve
   - IP-CIDR,110.235.0.0/17,no-resolve
-  - IP-CIDR,110.238.104.0/21,no-resolve
-  - IP-CIDR,110.238.120.0/22,no-resolve
-  - IP-CIDR,110.238.97.0/24,no-resolve
-  - IP-CIDR,110.239.184.0/22,no-resolve
-  - IP-CIDR,110.239.96.0/19,no-resolve
+  - IP-CIDR,110.238.64.0/18,no-resolve
+  - IP-CIDR,110.239.184.0/21,no-resolve
+  - IP-CIDR,110.239.64.0/18,no-resolve
   - IP-CIDR,110.24.0.0/13,no-resolve
   - IP-CIDR,110.34.56.0/21,no-resolve
   - IP-CIDR,110.34.64.0/18,no-resolve
@@ -4934,9 +6291,7 @@ payload:
   - IP-CIDR,115.166.160.0/19,no-resolve
   - IP-CIDR,115.166.192.0/18,no-resolve
   - IP-CIDR,115.167.128.0/17,no-resolve
-  - IP-CIDR,115.167.32.0/21,no-resolve
-  - IP-CIDR,115.167.40.0/22,no-resolve
-  - IP-CIDR,115.167.46.0/23,no-resolve
+  - IP-CIDR,115.167.32.0/20,no-resolve
   - IP-CIDR,115.167.80.0/20,no-resolve
   - IP-CIDR,115.176.128.0/18,no-resolve
   - IP-CIDR,115.177.192.0/18,no-resolve
@@ -4952,6 +6307,7 @@ payload:
   - IP-CIDR,115.187.92.0/22,no-resolve
   - IP-CIDR,115.30.0.0/19,no-resolve
   - IP-CIDR,115.30.128.0/17,no-resolve
+  - IP-CIDR,115.30.32.0/19,no-resolve
   - IP-CIDR,115.30.64.0/18,no-resolve
   - IP-CIDR,115.31.0.0/18,no-resolve
   - IP-CIDR,115.31.192.0/19,no-resolve
@@ -5271,13 +6627,10 @@ payload:
   - IP-CIDR,119.104.0.0/14,no-resolve
   - IP-CIDR,119.110.88.0/21,no-resolve
   - IP-CIDR,119.12.160.0/20,no-resolve
-  - IP-CIDR,119.13.112.0/20,no-resolve
   - IP-CIDR,119.13.160.0/20,no-resolve
   - IP-CIDR,119.13.248.0/21,no-resolve
   - IP-CIDR,119.13.32.0/20,no-resolve
-  - IP-CIDR,119.13.76.0/22,no-resolve
-  - IP-CIDR,119.13.80.0/20,no-resolve
-  - IP-CIDR,119.13.96.0/20,no-resolve
+  - IP-CIDR,119.13.64.0/18,no-resolve
   - IP-CIDR,119.14.0.0/16,no-resolve
   - IP-CIDR,119.148.104.0/21,no-resolve
   - IP-CIDR,119.148.112.0/20,no-resolve
@@ -5364,26 +6717,14 @@ payload:
   - IP-CIDR,119.75.64.0/18,no-resolve
   - IP-CIDR,119.77.128.0/17,no-resolve
   - IP-CIDR,119.77.96.0/19,no-resolve
-  - IP-CIDR,119.8.16.0/23,no-resolve
-  - IP-CIDR,119.8.160.0/19,no-resolve
-  - IP-CIDR,119.8.18.0/24,no-resolve
-  - IP-CIDR,119.8.19.0/24,no-resolve
-  - IP-CIDR,119.8.20.0/24,no-resolve
-  - IP-CIDR,119.8.21.0/24,no-resolve
-  - IP-CIDR,119.8.22.0/23,no-resolve
-  - IP-CIDR,119.8.225.0/24,no-resolve
-  - IP-CIDR,119.8.226.0/24,no-resolve
-  - IP-CIDR,119.8.232.0/21,no-resolve
-  - IP-CIDR,119.8.24.0/21,no-resolve
-  - IP-CIDR,119.8.240.0/21,no-resolve
-  - IP-CIDR,119.8.251.0/24,no-resolve
-  - IP-CIDR,119.8.254.0/23,no-resolve
-  - IP-CIDR,119.8.32.0/19,no-resolve
-  - IP-CIDR,119.8.96.0/19,no-resolve
+  - IP-CIDR,119.8.0.0/16,no-resolve
   - IP-CIDR,119.81.0.0/16,no-resolve
   - IP-CIDR,119.82.152.0/21,no-resolve
+  - IP-CIDR,119.82.16.0/24,no-resolve
   - IP-CIDR,119.82.160.0/19,no-resolve
+  - IP-CIDR,119.82.18.0/23,no-resolve
   - IP-CIDR,119.82.192.0/20,no-resolve
+  - IP-CIDR,119.82.20.0/22,no-resolve
   - IP-CIDR,119.82.24.0/21,no-resolve
   - IP-CIDR,119.82.32.0/19,no-resolve
   - IP-CIDR,119.82.8.0/21,no-resolve
@@ -5401,7 +6742,7 @@ payload:
   - IP-CIDR,120.143.160.0/19,no-resolve
   - IP-CIDR,120.143.192.0/18,no-resolve
   - IP-CIDR,120.160.0.0/12,no-resolve
-  - IP-CIDR,120.176.0.0/13,no-resolve
+  - IP-CIDR,120.176.0.0/14,no-resolve
   - IP-CIDR,120.29.128.0/20,no-resolve
   - IP-CIDR,120.29.144.0/21,no-resolve
   - IP-CIDR,120.29.160.0/19,no-resolve
@@ -5456,13 +6797,7 @@ payload:
   - IP-CIDR,121.202.0.0/15,no-resolve
   - IP-CIDR,121.252.0.0/15,no-resolve
   - IP-CIDR,121.254.0.0/18,no-resolve
-  - IP-CIDR,121.254.128.0/21,no-resolve
-  - IP-CIDR,121.254.137.0/24,no-resolve
-  - IP-CIDR,121.254.138.0/23,no-resolve
-  - IP-CIDR,121.254.140.0/22,no-resolve
-  - IP-CIDR,121.254.144.0/20,no-resolve
-  - IP-CIDR,121.254.160.0/19,no-resolve
-  - IP-CIDR,121.254.192.0/18,no-resolve
+  - IP-CIDR,121.254.128.0/17,no-resolve
   - IP-CIDR,121.254.64.0/18,no-resolve
   - IP-CIDR,121.46.116.0/22,no-resolve
   - IP-CIDR,121.46.72.0/23,no-resolve
@@ -5499,7 +6834,9 @@ payload:
   - IP-CIDR,121.80.0.0/13,no-resolve
   - IP-CIDR,121.88.0.0/16,no-resolve
   - IP-CIDR,121.91.136.0/21,no-resolve
+  - IP-CIDR,121.91.152.0/21,no-resolve
   - IP-CIDR,121.91.168.0/21,no-resolve
+  - IP-CIDR,121.91.200.0/21,no-resolve
   - IP-CIDR,121.91.88.0/21,no-resolve
   - IP-CIDR,121.92.0.0/16,no-resolve
   - IP-CIDR,121.93.192.0/18,no-resolve
@@ -5617,6 +6954,7 @@ payload:
   - IP-CIDR,122.50.16.0/20,no-resolve
   - IP-CIDR,122.50.32.0/19,no-resolve
   - IP-CIDR,122.50.64.0/18,no-resolve
+  - IP-CIDR,122.8.128.0/18,no-resolve
   - IP-CIDR,122.99.0.0/18,no-resolve
   - IP-CIDR,122.99.104.0/21,no-resolve
   - IP-CIDR,122.99.128.0/17,no-resolve
@@ -5758,13 +7096,7 @@ payload:
   - IP-CIDR,124.155.0.0/17,no-resolve
   - IP-CIDR,124.155.128.0/18,no-resolve
   - IP-CIDR,124.155.192.0/19,no-resolve
-  - IP-CIDR,124.156.0.0/18,no-resolve
-  - IP-CIDR,124.156.128.0/18,no-resolve
-  - IP-CIDR,124.156.192.0/20,no-resolve
-  - IP-CIDR,124.156.208.0/20,no-resolve
-  - IP-CIDR,124.156.224.0/20,no-resolve
-  - IP-CIDR,124.156.64.0/19,no-resolve
-  - IP-CIDR,124.156.96.0/19,no-resolve
+  - IP-CIDR,124.156.0.0/16,no-resolve
   - IP-CIDR,124.158.192.0/19,no-resolve
   - IP-CIDR,124.158.64.0/19,no-resolve
   - IP-CIDR,124.159.0.0/16,no-resolve
@@ -5830,6 +7162,7 @@ payload:
   - IP-CIDR,124.66.224.0/19,no-resolve
   - IP-CIDR,124.8.0.0/14,no-resolve
   - IP-CIDR,124.80.0.0/16,no-resolve
+  - IP-CIDR,124.81.0.0/16,no-resolve
   - IP-CIDR,124.83.128.0/17,no-resolve
   - IP-CIDR,124.84.0.0/14,no-resolve
   - IP-CIDR,124.96.0.0/13,no-resolve
@@ -5877,7 +7210,11 @@ payload:
   - IP-CIDR,125.4.0.0/16,no-resolve
   - IP-CIDR,125.48.0.0/13,no-resolve
   - IP-CIDR,125.56.0.0/17,no-resolve
-  - IP-CIDR,125.56.128.0/18,no-resolve
+  - IP-CIDR,125.56.128.0/19,no-resolve
+  - IP-CIDR,125.56.160.0/20,no-resolve
+  - IP-CIDR,125.56.176.0/21,no-resolve
+  - IP-CIDR,125.56.186.0/23,no-resolve
+  - IP-CIDR,125.56.188.0/22,no-resolve
   - IP-CIDR,125.57.0.0/16,no-resolve
   - IP-CIDR,125.58.64.0/18,no-resolve
   - IP-CIDR,125.59.0.0/16,no-resolve
@@ -5915,7 +7252,7 @@ payload:
   - IP-CIDR,126.48.0.0/14,no-resolve
   - IP-CIDR,126.52.0.0/17,no-resolve
   - IP-CIDR,126.52.160.0/19,no-resolve
-  - IP-CIDR,126.52.192.0/18,no-resolve
+  - IP-CIDR,126.52.192.0/19,no-resolve
   - IP-CIDR,126.53.0.0/16,no-resolve
   - IP-CIDR,126.54.0.0/15,no-resolve
   - IP-CIDR,126.56.0.0/13,no-resolve
@@ -5928,20 +7265,7 @@ payload:
   - IP-CIDR,128.53.0.0/16,no-resolve
   - IP-CIDR,129.126.0.0/16,no-resolve
   - IP-CIDR,129.136.0.0/16,no-resolve
-  - IP-CIDR,129.226.0.0/21,no-resolve
-  - IP-CIDR,129.226.128.0/20,no-resolve
-  - IP-CIDR,129.226.144.0/20,no-resolve
-  - IP-CIDR,129.226.16.0/20,no-resolve
-  - IP-CIDR,129.226.160.0/19,no-resolve
-  - IP-CIDR,129.226.192.0/19,no-resolve
-  - IP-CIDR,129.226.224.0/19,no-resolve
-  - IP-CIDR,129.226.32.0/20,no-resolve
-  - IP-CIDR,129.226.48.0/20,no-resolve
-  - IP-CIDR,129.226.64.0/20,no-resolve
-  - IP-CIDR,129.226.8.0/21,no-resolve
-  - IP-CIDR,129.226.80.0/20,no-resolve
-  - IP-CIDR,129.226.96.0/19,no-resolve
-  - IP-CIDR,129.227.0.0/16,no-resolve
+  - IP-CIDR,129.226.0.0/15,no-resolve
   - IP-CIDR,129.249.0.0/16,no-resolve
   - IP-CIDR,129.254.0.0/16,no-resolve
   - IP-CIDR,129.60.0.0/16,no-resolve
@@ -6066,10 +7390,6 @@ payload:
   - IP-CIDR,139.5.200.0/22,no-resolve
   - IP-CIDR,139.5.224.0/22,no-resolve
   - IP-CIDR,139.59.0.0/16,no-resolve
-  - IP-CIDR,139.95.128.0/22,no-resolve
-  - IP-CIDR,139.95.136.0/21,no-resolve
-  - IP-CIDR,139.95.144.0/20,no-resolve
-  - IP-CIDR,139.95.96.0/22,no-resolve
   - IP-CIDR,14.0.128.0/17,no-resolve
   - IP-CIDR,14.0.32.0/19,no-resolve
   - IP-CIDR,14.0.64.0/18,no-resolve
@@ -6092,18 +7412,7 @@ payload:
   - IP-CIDR,14.129.0.0/16,no-resolve
   - IP-CIDR,14.132.0.0/15,no-resolve
   - IP-CIDR,14.136.0.0/16,no-resolve
-  - IP-CIDR,14.137.128.0/22,no-resolve
-  - IP-CIDR,14.137.144.0/21,no-resolve
-  - IP-CIDR,14.137.152.0/23,no-resolve
-  - IP-CIDR,14.137.154.0/24,no-resolve
-  - IP-CIDR,14.137.155.0/24,no-resolve
-  - IP-CIDR,14.137.158.0/23,no-resolve
-  - IP-CIDR,14.137.160.0/24,no-resolve
-  - IP-CIDR,14.137.162.0/24,no-resolve
-  - IP-CIDR,14.137.164.0/22,no-resolve
-  - IP-CIDR,14.137.168.0/24,no-resolve
-  - IP-CIDR,14.137.184.0/22,no-resolve
-  - IP-CIDR,14.137.188.0/23,no-resolve
+  - IP-CIDR,14.137.128.0/18,no-resolve
   - IP-CIDR,14.137.224.0/19,no-resolve
   - IP-CIDR,14.137.32.0/19,no-resolve
   - IP-CIDR,14.138.0.0/16,no-resolve
@@ -6214,7 +7523,6 @@ payload:
   - IP-CIDR,146.99.0.0/16,no-resolve
   - IP-CIDR,147.124.12.0/22,no-resolve
   - IP-CIDR,147.136.128.0/18,no-resolve
-  - IP-CIDR,147.139.0.0/17,no-resolve
   - IP-CIDR,147.157.0.0/16,no-resolve
   - IP-CIDR,147.161.32.0/19,no-resolve
   - IP-CIDR,147.176.0.0/16,no-resolve
@@ -6227,15 +7535,7 @@ payload:
   - IP-CIDR,147.92.128.0/17,no-resolve
   - IP-CIDR,147.92.32.0/20,no-resolve
   - IP-CIDR,148.109.0.0/16,no-resolve
-  - IP-CIDR,148.145.128.0/19,no-resolve
-  - IP-CIDR,148.145.176.0/20,no-resolve
-  - IP-CIDR,148.145.224.0/23,no-resolve
-  - IP-CIDR,148.145.226.0/23,no-resolve
-  - IP-CIDR,148.145.228.0/22,no-resolve
-  - IP-CIDR,148.145.232.0/21,no-resolve
-  - IP-CIDR,148.145.240.0/21,no-resolve
-  - IP-CIDR,148.145.248.0/23,no-resolve
-  - IP-CIDR,148.145.252.0/23,no-resolve
+  - IP-CIDR,148.145.128.0/17,no-resolve
   - IP-CIDR,148.161.0.0/16,no-resolve
   - IP-CIDR,148.222.160.0/20,no-resolve
   - IP-CIDR,148.222.64.0/20,no-resolve
@@ -6247,10 +7547,8 @@ payload:
   - IP-CIDR,148.66.48.0/20,no-resolve
   - IP-CIDR,148.67.0.0/16,no-resolve
   - IP-CIDR,148.68.0.0/16,no-resolve
-  - IP-CIDR,149.129.0.0/20,no-resolve
-  - IP-CIDR,149.129.24.0/21,no-resolve
-  - IP-CIDR,149.129.32.0/19,no-resolve
-  - IP-CIDR,149.129.64.0/18,no-resolve
+  - IP-CIDR,149.129.0.0/16,no-resolve
+  - IP-CIDR,149.232.128.0/19,no-resolve
   - IP-CIDR,149.234.128.0/19,no-resolve
   - IP-CIDR,149.234.160.0/20,no-resolve
   - IP-CIDR,149.234.176.0/21,no-resolve
@@ -6272,20 +7570,7 @@ payload:
   - IP-CIDR,150.107.64.0/22,no-resolve
   - IP-CIDR,150.107.68.0/22,no-resolve
   - IP-CIDR,150.107.80.0/21,no-resolve
-  - IP-CIDR,150.109.0.0/19,no-resolve
-  - IP-CIDR,150.109.132.0/22,no-resolve
-  - IP-CIDR,150.109.136.0/23,no-resolve
-  - IP-CIDR,150.109.140.0/23,no-resolve
-  - IP-CIDR,150.109.144.0/20,no-resolve
-  - IP-CIDR,150.109.192.0/20,no-resolve
-  - IP-CIDR,150.109.208.0/20,no-resolve
-  - IP-CIDR,150.109.224.0/19,no-resolve
-  - IP-CIDR,150.109.32.0/19,no-resolve
-  - IP-CIDR,150.109.64.0/20,no-resolve
-  - IP-CIDR,150.109.80.0/21,no-resolve
-  - IP-CIDR,150.109.88.0/23,no-resolve
-  - IP-CIDR,150.109.92.0/22,no-resolve
-  - IP-CIDR,150.109.96.0/19,no-resolve
+  - IP-CIDR,150.109.0.0/16,no-resolve
   - IP-CIDR,150.116.0.0/15,no-resolve
   - IP-CIDR,150.12.0.0/14,no-resolve
   - IP-CIDR,150.129.152.0/22,no-resolve
@@ -6305,7 +7590,6 @@ payload:
   - IP-CIDR,150.16.0.0/12,no-resolve
   - IP-CIDR,150.183.0.0/16,no-resolve
   - IP-CIDR,150.197.0.0/16,no-resolve
-  - IP-CIDR,150.2.0.0/15,no-resolve
   - IP-CIDR,150.242.100.0/22,no-resolve
   - IP-CIDR,150.242.124.0/22,no-resolve
   - IP-CIDR,150.242.132.0/22,no-resolve
@@ -6316,6 +7600,7 @@ payload:
   - IP-CIDR,150.242.36.0/22,no-resolve
   - IP-CIDR,150.246.0.0/16,no-resolve
   - IP-CIDR,150.249.0.0/16,no-resolve
+  - IP-CIDR,150.3.0.0/16,no-resolve
   - IP-CIDR,150.32.0.0/13,no-resolve
   - IP-CIDR,150.4.0.0/16,no-resolve
   - IP-CIDR,150.40.0.0/18,no-resolve
@@ -6389,26 +7674,17 @@ payload:
   - IP-CIDR,153.20.0.0/16,no-resolve
   - IP-CIDR,153.79.80.0/20,no-resolve
   - IP-CIDR,154.10.0.0/16,no-resolve
-  - IP-CIDR,154.220.192.0/19,no-resolve
   - IP-CIDR,154.33.0.0/16,no-resolve
   - IP-CIDR,154.34.0.0/16,no-resolve
   - IP-CIDR,154.8.112.0/21,no-resolve
   - IP-CIDR,154.8.124.0/22,no-resolve
   - IP-CIDR,154.8.48.0/20,no-resolve
   - IP-CIDR,154.8.64.0/19,no-resolve
-  - IP-CIDR,154.81.16.0/20,no-resolve
-  - IP-CIDR,154.86.32.0/19,no-resolve
-  - IP-CIDR,155.102.102.0/24,no-resolve
   - IP-CIDR,155.137.128.0/17,no-resolve
   - IP-CIDR,155.160.0.0/16,no-resolve
   - IP-CIDR,155.230.0.0/16,no-resolve
   - IP-CIDR,155.69.0.0/16,no-resolve
   - IP-CIDR,156.147.0.0/16,no-resolve
-  - IP-CIDR,156.230.40.0/21,no-resolve
-  - IP-CIDR,156.230.64.0/18,no-resolve
-  - IP-CIDR,156.232.16.0/20,no-resolve
-  - IP-CIDR,156.240.128.0/18,no-resolve
-  - IP-CIDR,156.253.16.0/20,no-resolve
   - IP-CIDR,156.59.0.0/16,no-resolve
   - IP-CIDR,157.1.0.0/16,no-resolve
   - IP-CIDR,157.10.162.0/23,no-resolve
@@ -6507,16 +7783,7 @@ payload:
   - IP-CIDR,159.117.64.0/19,no-resolve
   - IP-CIDR,159.117.96.0/21,no-resolve
   - IP-CIDR,159.13.128.0/18,no-resolve
-  - IP-CIDR,159.138.0.0/18,no-resolve
-  - IP-CIDR,159.138.120.0/21,no-resolve
-  - IP-CIDR,159.138.128.0/19,no-resolve
-  - IP-CIDR,159.138.184.0/24,no-resolve
-  - IP-CIDR,159.138.222.0/23,no-resolve
-  - IP-CIDR,159.138.64.0/21,no-resolve
-  - IP-CIDR,159.138.72.0/22,no-resolve
-  - IP-CIDR,159.138.76.0/23,no-resolve
-  - IP-CIDR,159.138.80.0/20,no-resolve
-  - IP-CIDR,159.138.96.0/20,no-resolve
+  - IP-CIDR,159.138.0.0/16,no-resolve
   - IP-CIDR,159.211.0.0/16,no-resolve
   - IP-CIDR,159.228.0.0/16,no-resolve
   - IP-CIDR,159.242.16.0/20,no-resolve
@@ -6648,7 +7915,7 @@ payload:
   - IP-CIDR,160.25.141.0/24,no-resolve
   - IP-CIDR,160.25.173.0/24,no-resolve
   - IP-CIDR,160.25.216.0/23,no-resolve
-  - IP-CIDR,160.25.220.0/23,no-resolve
+  - IP-CIDR,160.25.221.0/24,no-resolve
   - IP-CIDR,160.25.254.0/23,no-resolve
   - IP-CIDR,160.25.92.0/23,no-resolve
   - IP-CIDR,160.250.110.0/24,no-resolve
@@ -6729,22 +7996,10 @@ payload:
   - IP-CIDR,162.4.92.0/24,no-resolve
   - IP-CIDR,162.4.98.0/23,no-resolve
   - IP-CIDR,162.43.0.0/17,no-resolve
-  - IP-CIDR,162.62.0.0/21,no-resolve
-  - IP-CIDR,162.62.12.0/23,no-resolve
-  - IP-CIDR,162.62.130.0/23,no-resolve
-  - IP-CIDR,162.62.156.0/22,no-resolve
-  - IP-CIDR,162.62.16.0/20,no-resolve
-  - IP-CIDR,162.62.160.0/19,no-resolve
-  - IP-CIDR,162.62.192.0/20,no-resolve
-  - IP-CIDR,162.62.240.0/20,no-resolve
-  - IP-CIDR,162.62.32.0/20,no-resolve
-  - IP-CIDR,162.62.8.0/23,no-resolve
-  - IP-CIDR,162.62.80.0/22,no-resolve
-  - IP-CIDR,162.62.88.0/21,no-resolve
+  - IP-CIDR,162.62.0.0/16,no-resolve
   - IP-CIDR,163.128.0.0/23,no-resolve
   - IP-CIDR,163.128.100.0/23,no-resolve
   - IP-CIDR,163.128.118.0/24,no-resolve
-  - IP-CIDR,163.128.120.0/23,no-resolve
   - IP-CIDR,163.128.154.0/23,no-resolve
   - IP-CIDR,163.128.170.0/23,no-resolve
   - IP-CIDR,163.128.172.0/23,no-resolve
@@ -6768,7 +8023,6 @@ payload:
   - IP-CIDR,163.152.0.0/16,no-resolve
   - IP-CIDR,163.16.0.0/12,no-resolve
   - IP-CIDR,163.180.0.0/16,no-resolve
-  - IP-CIDR,163.181.41.0/24,no-resolve
   - IP-CIDR,163.208.0.0/14,no-resolve
   - IP-CIDR,163.212.0.0/16,no-resolve
   - IP-CIDR,163.213.0.0/16,no-resolve
@@ -6968,8 +8222,7 @@ payload:
   - IP-CIDR,169.140.0.0/16,no-resolve
   - IP-CIDR,169.155.112.0/21,no-resolve
   - IP-CIDR,169.208.0.0/12,no-resolve
-  - IP-CIDR,170.106.216.0/21,no-resolve
-  - IP-CIDR,170.106.224.0/19,no-resolve
+  - IP-CIDR,170.106.0.0/16,no-resolve
   - IP-CIDR,170.199.246.0/24,no-resolve
   - IP-CIDR,170.249.64.0/21,no-resolve
   - IP-CIDR,170.249.96.0/19,no-resolve
@@ -7043,6 +8296,7 @@ payload:
   - IP-CIDR,175.45.168.0/21,no-resolve
   - IP-CIDR,175.45.192.0/18,no-resolve
   - IP-CIDR,175.96.0.0/14,no-resolve
+  - IP-CIDR,176.52.128.0/19,no-resolve
   - IP-CIDR,177.0.128.0/20,no-resolve
   - IP-CIDR,177.2.16.0/20,no-resolve
   - IP-CIDR,177.2.176.0/20,no-resolve
@@ -7197,11 +8451,8 @@ payload:
   - IP-CIDR,182.16.224.0/21,no-resolve
   - IP-CIDR,182.16.232.0/22,no-resolve
   - IP-CIDR,182.16.236.0/22,no-resolve
-  - IP-CIDR,182.160.0.0/20,no-resolve
+  - IP-CIDR,182.160.0.0/18,no-resolve
   - IP-CIDR,182.160.192.0/18,no-resolve
-  - IP-CIDR,182.160.32.0/22,no-resolve
-  - IP-CIDR,182.160.51.0/24,no-resolve
-  - IP-CIDR,182.160.56.0/21,no-resolve
   - IP-CIDR,182.161.128.0/17,no-resolve
   - IP-CIDR,182.161.32.0/21,no-resolve
   - IP-CIDR,182.161.66.0/24,no-resolve
@@ -7344,10 +8595,12 @@ payload:
   - IP-CIDR,187.54.48.0/20,no-resolve
   - IP-CIDR,187.55.112.0/20,no-resolve
   - IP-CIDR,187.79.192.0/18,no-resolve
+  - IP-CIDR,188.119.192.0/18,no-resolve
   - IP-CIDR,188.239.0.0/18,no-resolve
   - IP-CIDR,188.95.8.0/22,no-resolve
   - IP-CIDR,189.1.192.0/18,no-resolve
   - IP-CIDR,189.10.48.0/20,no-resolve
+  - IP-CIDR,189.28.96.0/19,no-resolve
   - IP-CIDR,189.49.0.0/18,no-resolve
   - IP-CIDR,189.72.224.0/20,no-resolve
   - IP-CIDR,189.73.160.0/19,no-resolve
@@ -7359,8 +8612,7 @@ payload:
   - IP-CIDR,189.75.0.0/20,no-resolve
   - IP-CIDR,189.75.144.0/20,no-resolve
   - IP-CIDR,189.75.240.0/20,no-resolve
-  - IP-CIDR,190.92.192.0/19,no-resolve
-  - IP-CIDR,190.92.224.0/19,no-resolve
+  - IP-CIDR,190.92.192.0/18,no-resolve
   - IP-CIDR,191.1.0.0/16,no-resolve
   - IP-CIDR,191.124.0.0/16,no-resolve
   - IP-CIDR,191.141.0.0/16,no-resolve
@@ -7380,7 +8632,6 @@ payload:
   - IP-CIDR,192.104.15.0/24,no-resolve
   - IP-CIDR,192.104.172.0/24,no-resolve
   - IP-CIDR,192.104.247.0/24,no-resolve
-  - IP-CIDR,192.104.252.0/24,no-resolve
   - IP-CIDR,192.122.131.0/24,no-resolve
   - IP-CIDR,192.122.132.0/22,no-resolve
   - IP-CIDR,192.122.136.0/22,no-resolve
@@ -7650,6 +8901,7 @@ payload:
   - IP-CIDR,201.15.214.0/23,no-resolve
   - IP-CIDR,201.15.216.0/21,no-resolve
   - IP-CIDR,201.5.0.0/16,no-resolve
+  - IP-CIDR,201.77.32.0/20,no-resolve
   - IP-CIDR,202.0.104.0/24,no-resolve
   - IP-CIDR,202.0.126.0/23,no-resolve
   - IP-CIDR,202.0.149.0/24,no-resolve
@@ -8869,6 +10121,7 @@ payload:
   - IP-CIDR,203.123.128.0/18,no-resolve
   - IP-CIDR,203.123.192.0/19,no-resolve
   - IP-CIDR,203.123.48.0/21,no-resolve
+  - IP-CIDR,203.123.80.0/20,no-resolve
   - IP-CIDR,203.124.0.0/22,no-resolve
   - IP-CIDR,203.124.4.0/23,no-resolve
   - IP-CIDR,203.124.6.0/23,no-resolve
@@ -9001,8 +10254,7 @@ payload:
   - IP-CIDR,203.166.158.0/23,no-resolve
   - IP-CIDR,203.166.208.0/21,no-resolve
   - IP-CIDR,203.166.220.0/22,no-resolve
-  - IP-CIDR,203.167.20.0/23,no-resolve
-  - IP-CIDR,203.167.23.0/24,no-resolve
+  - IP-CIDR,203.167.20.0/22,no-resolve
   - IP-CIDR,203.167.32.0/19,no-resolve
   - IP-CIDR,203.168.132.0/22,no-resolve
   - IP-CIDR,203.168.220.0/22,no-resolve
@@ -9376,8 +10628,8 @@ payload:
   - IP-CIDR,203.99.72.0/21,no-resolve
   - IP-CIDR,204.110.8.0/21,no-resolve
   - IP-CIDR,204.152.224.0/21,no-resolve
+  - IP-CIDR,204.229.0.0/19,no-resolve
   - IP-CIDR,205.177.0.0/16,no-resolve
-  - IP-CIDR,205.204.125.0/24,no-resolve
   - IP-CIDR,205.210.164.0/22,no-resolve
   - IP-CIDR,205.252.0.0/16,no-resolve
   - IP-CIDR,206.109.68.0/22,no-resolve
@@ -9729,8 +10981,10 @@ payload:
   - IP-CIDR,211.79.64.0/19,no-resolve
   - IP-CIDR,211.79.96.0/21,no-resolve
   - IP-CIDR,212.237.152.0/21,no-resolve
+  - IP-CIDR,212.34.192.0/19,no-resolve
   - IP-CIDR,213.139.232.0/22,no-resolve
   - IP-CIDR,213.18.0.0/17,no-resolve
+  - IP-CIDR,213.250.128.0/18,no-resolve
   - IP-CIDR,213.255.200.0/22,no-resolve
   - IP-CIDR,213.255.228.0/22,no-resolve
   - IP-CIDR,216.107.240.0/20,no-resolve
@@ -9833,15 +11087,7 @@ payload:
   - IP-CIDR,219.77.0.0/16,no-resolve
   - IP-CIDR,219.78.0.0/15,no-resolve
   - IP-CIDR,219.80.0.0/15,no-resolve
-  - IP-CIDR,219.83.116.0/23,no-resolve
-  - IP-CIDR,219.83.120.0/23,no-resolve
-  - IP-CIDR,219.83.124.0/22,no-resolve
-  - IP-CIDR,219.83.48.0/20,no-resolve
-  - IP-CIDR,219.83.64.0/21,no-resolve
-  - IP-CIDR,219.83.72.0/22,no-resolve
-  - IP-CIDR,219.83.78.0/23,no-resolve
-  - IP-CIDR,219.83.80.0/20,no-resolve
-  - IP-CIDR,219.83.96.0/20,no-resolve
+  - IP-CIDR,219.83.0.0/17,no-resolve
   - IP-CIDR,219.84.0.0/14,no-resolve
   - IP-CIDR,219.90.0.0/18,no-resolve
   - IP-CIDR,219.90.112.0/20,no-resolve
@@ -10223,9 +11469,7 @@ payload:
   - IP-CIDR,27.232.0.0/13,no-resolve
   - IP-CIDR,27.240.0.0/13,no-resolve
   - IP-CIDR,27.253.128.0/17,no-resolve
-  - IP-CIDR,27.255.22.0/23,no-resolve
-  - IP-CIDR,27.255.54.0/23,no-resolve
-  - IP-CIDR,27.255.60.0/22,no-resolve
+  - IP-CIDR,27.255.0.0/18,no-resolve
   - IP-CIDR,27.255.64.0/18,no-resolve
   - IP-CIDR,27.34.128.0/19,no-resolve
   - IP-CIDR,27.34.160.0/20,no-resolve
@@ -10331,194 +11575,11 @@ payload:
   - IP-CIDR,42.83.0.0/18,no-resolve
   - IP-CIDR,42.98.0.0/16,no-resolve
   - IP-CIDR,42.99.128.0/17,no-resolve
-  - IP-CIDR,43.0.0.0/10,no-resolve
-  - IP-CIDR,43.100.0.0/15,no-resolve
-  - IP-CIDR,43.102.0.0/19,no-resolve
-  - IP-CIDR,43.102.128.0/18,no-resolve
-  - IP-CIDR,43.102.192.0/19,no-resolve
-  - IP-CIDR,43.102.224.0/19,no-resolve
-  - IP-CIDR,43.102.32.0/19,no-resolve
-  - IP-CIDR,43.103.0.0/16,no-resolve
-  - IP-CIDR,43.104.0.0/15,no-resolve
-  - IP-CIDR,43.106.0.0/15,no-resolve
-  - IP-CIDR,43.108.0.0/17,no-resolve
-  - IP-CIDR,43.108.128.0/17,no-resolve
-  - IP-CIDR,43.109.0.0/16,no-resolve
-  - IP-CIDR,43.115.128.0/17,no-resolve
-  - IP-CIDR,43.116.128.0/19,no-resolve
-  - IP-CIDR,43.116.160.0/20,no-resolve
-  - IP-CIDR,43.116.176.0/21,no-resolve
-  - IP-CIDR,43.116.184.0/21,no-resolve
-  - IP-CIDR,43.116.64.0/18,no-resolve
-  - IP-CIDR,43.117.0.0/18,no-resolve
-  - IP-CIDR,43.117.128.0/18,no-resolve
-  - IP-CIDR,43.117.192.0/18,no-resolve
-  - IP-CIDR,43.117.64.0/18,no-resolve
-  - IP-CIDR,43.118.128.0/17,no-resolve
-  - IP-CIDR,43.119.0.0/16,no-resolve
-  - IP-CIDR,43.122.0.0/16,no-resolve
-  - IP-CIDR,43.123.192.0/18,no-resolve
-  - IP-CIDR,43.125.0.0/16,no-resolve
-  - IP-CIDR,43.126.128.0/17,no-resolve
-  - IP-CIDR,43.127.0.0/18,no-resolve
-  - IP-CIDR,43.127.128.0/18,no-resolve
-  - IP-CIDR,43.127.192.0/18,no-resolve
-  - IP-CIDR,43.127.64.0/18,no-resolve
-  - IP-CIDR,43.128.0.0/20,no-resolve
-  - IP-CIDR,43.128.128.0/19,no-resolve
-  - IP-CIDR,43.128.16.0/23,no-resolve
-  - IP-CIDR,43.128.160.0/19,no-resolve
-  - IP-CIDR,43.128.18.0/23,no-resolve
-  - IP-CIDR,43.128.20.0/22,no-resolve
-  - IP-CIDR,43.128.224.0/19,no-resolve
-  - IP-CIDR,43.128.24.0/21,no-resolve
-  - IP-CIDR,43.128.32.0/19,no-resolve
-  - IP-CIDR,43.128.64.0/18,no-resolve
-  - IP-CIDR,43.129.0.0/23,no-resolve
-  - IP-CIDR,43.129.104.0/22,no-resolve
-  - IP-CIDR,43.129.108.0/23,no-resolve
-  - IP-CIDR,43.129.110.0/24,no-resolve
-  - IP-CIDR,43.129.111.0/24,no-resolve
-  - IP-CIDR,43.129.112.0/23,no-resolve
-  - IP-CIDR,43.129.114.0/24,no-resolve
-  - IP-CIDR,43.129.115.0/24,no-resolve
-  - IP-CIDR,43.129.116.0/22,no-resolve
-  - IP-CIDR,43.129.120.0/21,no-resolve
-  - IP-CIDR,43.129.128.0/21,no-resolve
-  - IP-CIDR,43.129.136.0/23,no-resolve
-  - IP-CIDR,43.129.138.0/23,no-resolve
-  - IP-CIDR,43.129.140.0/22,no-resolve
-  - IP-CIDR,43.129.144.0/21,no-resolve
-  - IP-CIDR,43.129.152.0/23,no-resolve
-  - IP-CIDR,43.129.154.0/23,no-resolve
-  - IP-CIDR,43.129.156.0/22,no-resolve
-  - IP-CIDR,43.129.16.0/20,no-resolve
-  - IP-CIDR,43.129.160.0/19,no-resolve
-  - IP-CIDR,43.129.192.0/19,no-resolve
-  - IP-CIDR,43.129.2.0/24,no-resolve
-  - IP-CIDR,43.129.224.0/20,no-resolve
-  - IP-CIDR,43.129.240.0/21,no-resolve
-  - IP-CIDR,43.129.248.0/22,no-resolve
-  - IP-CIDR,43.129.252.0/23,no-resolve
-  - IP-CIDR,43.129.254.0/23,no-resolve
-  - IP-CIDR,43.129.3.0/24,no-resolve
-  - IP-CIDR,43.129.4.0/22,no-resolve
-  - IP-CIDR,43.129.64.0/19,no-resolve
-  - IP-CIDR,43.129.8.0/21,no-resolve
-  - IP-CIDR,43.129.96.0/21,no-resolve
-  - IP-CIDR,43.130.137.0/24,no-resolve
-  - IP-CIDR,43.130.189.0/24,no-resolve
-  - IP-CIDR,43.130.191.0/24,no-resolve
-  - IP-CIDR,43.130.192.0/19,no-resolve
-  - IP-CIDR,43.130.224.0/19,no-resolve
-  - IP-CIDR,43.130.30.0/24,no-resolve
-  - IP-CIDR,43.130.8.0/24,no-resolve
-  - IP-CIDR,43.131.128.0/18,no-resolve
-  - IP-CIDR,43.131.192.0/19,no-resolve
-  - IP-CIDR,43.131.224.0/19,no-resolve
-  - IP-CIDR,43.131.64.0/18,no-resolve
-  - IP-CIDR,43.132.0.0/18,no-resolve
-  - IP-CIDR,43.132.128.0/21,no-resolve
-  - IP-CIDR,43.132.136.0/22,no-resolve
-  - IP-CIDR,43.132.140.0/24,no-resolve
-  - IP-CIDR,43.132.141.0/24,no-resolve
-  - IP-CIDR,43.132.142.0/23,no-resolve
-  - IP-CIDR,43.132.144.0/20,no-resolve
-  - IP-CIDR,43.132.160.0/19,no-resolve
-  - IP-CIDR,43.132.192.0/18,no-resolve
-  - IP-CIDR,43.132.64.0/19,no-resolve
-  - IP-CIDR,43.132.96.0/19,no-resolve
-  - IP-CIDR,43.133.0.0/19,no-resolve
-  - IP-CIDR,43.133.160.0/19,no-resolve
-  - IP-CIDR,43.133.192.0/19,no-resolve
-  - IP-CIDR,43.133.224.0/19,no-resolve
-  - IP-CIDR,43.133.32.0/19,no-resolve
-  - IP-CIDR,43.133.64.0/19,no-resolve
-  - IP-CIDR,43.134.0.0/17,no-resolve
-  - IP-CIDR,43.134.128.0/18,no-resolve
-  - IP-CIDR,43.134.192.0/19,no-resolve
-  - IP-CIDR,43.134.224.0/19,no-resolve
-  - IP-CIDR,43.135.0.0/18,no-resolve
-  - IP-CIDR,43.135.104.0/24,no-resolve
-  - IP-CIDR,43.135.105.0/24,no-resolve
-  - IP-CIDR,43.135.106.0/23,no-resolve
-  - IP-CIDR,43.135.108.0/24,no-resolve
-  - IP-CIDR,43.135.109.0/24,no-resolve
-  - IP-CIDR,43.135.110.0/23,no-resolve
-  - IP-CIDR,43.135.112.0/20,no-resolve
-  - IP-CIDR,43.135.191.0/24,no-resolve
-  - IP-CIDR,43.135.224.0/19,no-resolve
-  - IP-CIDR,43.135.64.0/19,no-resolve
-  - IP-CIDR,43.135.96.0/21,no-resolve
+  - IP-CIDR,43.0.0.0/9,no-resolve
+  - IP-CIDR,43.128.0.0/13,no-resolve
   - IP-CIDR,43.146.0.0/15,no-resolve
-  - IP-CIDR,43.152.0.0/17,no-resolve
-  - IP-CIDR,43.152.128.0/18,no-resolve
-  - IP-CIDR,43.152.192.0/19,no-resolve
-  - IP-CIDR,43.153.127.0/24,no-resolve
-  - IP-CIDR,43.153.128.0/18,no-resolve
-  - IP-CIDR,43.153.192.0/18,no-resolve
-  - IP-CIDR,43.154.0.0/17,no-resolve
-  - IP-CIDR,43.154.128.0/18,no-resolve
-  - IP-CIDR,43.154.192.0/19,no-resolve
-  - IP-CIDR,43.154.224.0/20,no-resolve
-  - IP-CIDR,43.154.240.0/24,no-resolve
-  - IP-CIDR,43.154.241.0/24,no-resolve
-  - IP-CIDR,43.154.242.0/23,no-resolve
-  - IP-CIDR,43.154.244.0/22,no-resolve
-  - IP-CIDR,43.154.248.0/22,no-resolve
-  - IP-CIDR,43.154.252.0/24,no-resolve
-  - IP-CIDR,43.154.253.0/24,no-resolve
-  - IP-CIDR,43.154.254.0/24,no-resolve
-  - IP-CIDR,43.154.255.0/24,no-resolve
-  - IP-CIDR,43.155.0.0/18,no-resolve
-  - IP-CIDR,43.155.112.0/21,no-resolve
-  - IP-CIDR,43.155.120.0/22,no-resolve
-  - IP-CIDR,43.155.124.0/23,no-resolve
-  - IP-CIDR,43.155.126.0/23,no-resolve
-  - IP-CIDR,43.155.128.0/17,no-resolve
-  - IP-CIDR,43.155.64.0/19,no-resolve
-  - IP-CIDR,43.155.96.0/20,no-resolve
-  - IP-CIDR,43.156.0.0/16,no-resolve
-  - IP-CIDR,43.157.73.0/24,no-resolve
-  - IP-CIDR,43.157.74.0/24,no-resolve
-  - IP-CIDR,43.158.128.0/17,no-resolve
-  - IP-CIDR,43.159.0.0/20,no-resolve
-  - IP-CIDR,43.159.158.0/24,no-resolve
-  - IP-CIDR,43.159.16.0/20,no-resolve
-  - IP-CIDR,43.159.160.0/24,no-resolve
-  - IP-CIDR,43.159.192.0/19,no-resolve
-  - IP-CIDR,43.159.224.0/21,no-resolve
-  - IP-CIDR,43.159.232.0/24,no-resolve
-  - IP-CIDR,43.159.233.0/24,no-resolve
-  - IP-CIDR,43.159.234.0/23,no-resolve
-  - IP-CIDR,43.159.236.0/22,no-resolve
-  - IP-CIDR,43.159.240.0/20,no-resolve
-  - IP-CIDR,43.159.32.0/19,no-resolve
-  - IP-CIDR,43.159.64.0/18,no-resolve
-  - IP-CIDR,43.160.0.0/16,no-resolve
-  - IP-CIDR,43.161.0.0/18,no-resolve
-  - IP-CIDR,43.161.128.0/17,no-resolve
-  - IP-CIDR,43.161.64.0/18,no-resolve
-  - IP-CIDR,43.162.128.0/17,no-resolve
-  - IP-CIDR,43.163.0.0/17,no-resolve
-  - IP-CIDR,43.163.128.0/24,no-resolve
-  - IP-CIDR,43.163.129.0/24,no-resolve
-  - IP-CIDR,43.163.130.0/23,no-resolve
-  - IP-CIDR,43.163.132.0/22,no-resolve
-  - IP-CIDR,43.163.136.0/21,no-resolve
-  - IP-CIDR,43.163.144.0/20,no-resolve
-  - IP-CIDR,43.163.160.0/19,no-resolve
-  - IP-CIDR,43.163.192.0/18,no-resolve
-  - IP-CIDR,43.164.128.0/18,no-resolve
-  - IP-CIDR,43.164.96.0/19,no-resolve
-  - IP-CIDR,43.165.128.0/18,no-resolve
-  - IP-CIDR,43.166.0.0/18,no-resolve
-  - IP-CIDR,43.166.192.0/19,no-resolve
-  - IP-CIDR,43.167.0.0/16,no-resolve
-  - IP-CIDR,43.168.0.0/14,no-resolve
-  - IP-CIDR,43.172.0.0/16,no-resolve
-  - IP-CIDR,43.173.128.0/18,no-resolve
-  - IP-CIDR,43.174.0.0/15,no-resolve
+  - IP-CIDR,43.152.0.0/13,no-resolve
+  - IP-CIDR,43.160.0.0/12,no-resolve
   - IP-CIDR,43.222.0.0/15,no-resolve
   - IP-CIDR,43.224.104.0/22,no-resolve
   - IP-CIDR,43.224.140.0/22,no-resolve
@@ -10538,6 +11599,7 @@ payload:
   - IP-CIDR,43.225.100.0/22,no-resolve
   - IP-CIDR,43.225.104.0/22,no-resolve
   - IP-CIDR,43.225.132.0/22,no-resolve
+  - IP-CIDR,43.225.140.0/22,no-resolve
   - IP-CIDR,43.225.152.0/22,no-resolve
   - IP-CIDR,43.225.156.0/22,no-resolve
   - IP-CIDR,43.225.196.0/22,no-resolve
@@ -10565,7 +11627,7 @@ payload:
   - IP-CIDR,43.228.212.0/22,no-resolve
   - IP-CIDR,43.228.216.0/22,no-resolve
   - IP-CIDR,43.228.224.0/22,no-resolve
-  - IP-CIDR,43.228.232.0/22,no-resolve
+  - IP-CIDR,43.228.234.0/23,no-resolve
   - IP-CIDR,43.228.88.0/22,no-resolve
   - IP-CIDR,43.229.0.0/22,no-resolve
   - IP-CIDR,43.229.108.0/22,no-resolve
@@ -10577,14 +11639,15 @@ payload:
   - IP-CIDR,43.229.212.0/22,no-resolve
   - IP-CIDR,43.229.240.0/21,no-resolve
   - IP-CIDR,43.229.28.0/22,no-resolve
-  - IP-CIDR,43.229.32.0/22,no-resolve
+  - IP-CIDR,43.229.34.0/23,no-resolve
   - IP-CIDR,43.229.36.0/23,no-resolve
   - IP-CIDR,43.229.38.0/24,no-resolve
   - IP-CIDR,43.229.4.0/22,no-resolve
   - IP-CIDR,43.229.52.0/22,no-resolve
   - IP-CIDR,43.229.84.0/22,no-resolve
   - IP-CIDR,43.230.0.0/22,no-resolve
-  - IP-CIDR,43.230.112.0/21,no-resolve
+  - IP-CIDR,43.230.115.0/24,no-resolve
+  - IP-CIDR,43.230.116.0/22,no-resolve
   - IP-CIDR,43.230.145.0/24,no-resolve
   - IP-CIDR,43.230.146.0/23,no-resolve
   - IP-CIDR,43.230.16.0/22,no-resolve
@@ -10761,6 +11824,7 @@ payload:
   - IP-CIDR,43.254.216.0/22,no-resolve
   - IP-CIDR,43.254.244.0/22,no-resolve
   - IP-CIDR,43.255.100.0/22,no-resolve
+  - IP-CIDR,43.255.104.0/22,no-resolve
   - IP-CIDR,43.255.116.0/22,no-resolve
   - IP-CIDR,43.255.12.0/22,no-resolve
   - IP-CIDR,43.255.120.0/22,no-resolve
@@ -10776,18 +11840,6 @@ payload:
   - IP-CIDR,43.255.56.0/22,no-resolve
   - IP-CIDR,43.255.80.0/22,no-resolve
   - IP-CIDR,43.255.88.0/21,no-resolve
-  - IP-CIDR,43.64.0.0/12,no-resolve
-  - IP-CIDR,43.80.0.0/13,no-resolve
-  - IP-CIDR,43.88.0.0/15,no-resolve
-  - IP-CIDR,43.90.0.0/16,no-resolve
-  - IP-CIDR,43.92.0.0/17,no-resolve
-  - IP-CIDR,43.92.128.0/17,no-resolve
-  - IP-CIDR,43.94.128.0/17,no-resolve
-  - IP-CIDR,43.94.64.0/18,no-resolve
-  - IP-CIDR,43.95.0.0/16,no-resolve
-  - IP-CIDR,43.96.0.0/15,no-resolve
-  - IP-CIDR,43.98.0.0/16,no-resolve
-  - IP-CIDR,43.99.0.0/16,no-resolve
   - IP-CIDR,45.112.112.0/21,no-resolve
   - IP-CIDR,45.112.128.0/22,no-resolve
   - IP-CIDR,45.112.152.0/21,no-resolve
@@ -10950,10 +12002,6 @@ payload:
   - IP-CIDR,45.129.228.0/22,no-resolve
   - IP-CIDR,45.146.112.0/22,no-resolve
   - IP-CIDR,45.158.180.0/22,no-resolve
-  - IP-CIDR,45.194.104.0/21,no-resolve
-  - IP-CIDR,45.202.128.0/19,no-resolve
-  - IP-CIDR,45.202.160.0/20,no-resolve
-  - IP-CIDR,45.202.184.0/21,no-resolve
   - IP-CIDR,45.248.118.0/23,no-resolve
   - IP-CIDR,45.248.200.0/22,no-resolve
   - IP-CIDR,45.248.68.0/22,no-resolve
@@ -11002,60 +12050,10 @@ payload:
   - IP-CIDR,45.75.0.0/17,no-resolve
   - IP-CIDR,45.78.192.0/18,no-resolve
   - IP-CIDR,46.149.192.0/20,no-resolve
-  - IP-CIDR,47.235.0.0/22,no-resolve
-  - IP-CIDR,47.236.0.0/15,no-resolve
-  - IP-CIDR,47.238.0.0/15,no-resolve
-  - IP-CIDR,47.240.0.0/16,no-resolve
-  - IP-CIDR,47.241.0.0/16,no-resolve
-  - IP-CIDR,47.242.0.0/15,no-resolve
-  - IP-CIDR,47.244.0.0/16,no-resolve
-  - IP-CIDR,47.245.0.0/18,no-resolve
-  - IP-CIDR,47.245.64.0/18,no-resolve
-  - IP-CIDR,47.246.104.0/22,no-resolve
-  - IP-CIDR,47.246.160.0/20,no-resolve
-  - IP-CIDR,47.246.72.0/21,no-resolve
-  - IP-CIDR,47.252.128.0/17,no-resolve
-  - IP-CIDR,47.52.0.0/16,no-resolve
-  - IP-CIDR,47.56.0.0/15,no-resolve
-  - IP-CIDR,47.74.0.0/18,no-resolve
-  - IP-CIDR,47.74.128.0/17,no-resolve
-  - IP-CIDR,47.75.0.0/16,no-resolve
-  - IP-CIDR,47.76.0.0/16,no-resolve
-  - IP-CIDR,47.77.112.0/23,no-resolve
-  - IP-CIDR,47.79.0.0/20,no-resolve
-  - IP-CIDR,47.79.128.0/18,no-resolve
-  - IP-CIDR,47.79.16.0/20,no-resolve
-  - IP-CIDR,47.79.192.0/18,no-resolve
-  - IP-CIDR,47.79.32.0/20,no-resolve
-  - IP-CIDR,47.79.48.0/20,no-resolve
-  - IP-CIDR,47.79.64.0/20,no-resolve
-  - IP-CIDR,47.79.80.0/20,no-resolve
-  - IP-CIDR,47.79.96.0/19,no-resolve
-  - IP-CIDR,47.80.0.0/18,no-resolve
-  - IP-CIDR,47.80.128.0/17,no-resolve
-  - IP-CIDR,47.81.64.0/18,no-resolve
-  - IP-CIDR,47.82.0.0/18,no-resolve
-  - IP-CIDR,47.82.128.0/17,no-resolve
-  - IP-CIDR,47.82.64.0/18,no-resolve
-  - IP-CIDR,47.83.0.0/16,no-resolve
-  - IP-CIDR,47.84.0.0/16,no-resolve
-  - IP-CIDR,47.86.0.0/16,no-resolve
-  - IP-CIDR,47.87.192.0/22,no-resolve
-  - IP-CIDR,47.87.196.0/22,no-resolve
-  - IP-CIDR,47.87.200.0/22,no-resolve
-  - IP-CIDR,47.87.224.0/22,no-resolve
-  - IP-CIDR,47.88.128.0/17,no-resolve
-  - IP-CIDR,47.89.0.0/18,no-resolve
-  - IP-CIDR,47.89.72.0/22,no-resolve
-  - IP-CIDR,47.89.88.0/22,no-resolve
-  - IP-CIDR,47.90.0.0/17,no-resolve
-  - IP-CIDR,47.91.0.0/19,no-resolve
-  - IP-CIDR,47.91.128.0/17,no-resolve
+  - IP-CIDR,46.250.160.0/19,no-resolve
   - IP-CIDR,49.0.16.0/21,no-resolve
   - IP-CIDR,49.0.176.0/21,no-resolve
-  - IP-CIDR,49.0.200.0/21,no-resolve
-  - IP-CIDR,49.0.208.0/20,no-resolve
-  - IP-CIDR,49.0.224.0/19,no-resolve
+  - IP-CIDR,49.0.192.0/18,no-resolve
   - IP-CIDR,49.1.0.0/16,no-resolve
   - IP-CIDR,49.128.112.0/20,no-resolve
   - IP-CIDR,49.128.128.0/19,no-resolve
@@ -11118,7 +12116,6 @@ payload:
   - IP-CIDR,49.56.0.0/13,no-resolve
   - IP-CIDR,49.8.0.0/14,no-resolve
   - IP-CIDR,49.96.0.0/12,no-resolve
-  - IP-CIDR,5.181.224.0/23,no-resolve
   - IP-CIDR,5.254.128.0/19,no-resolve
   - IP-CIDR,52.128.128.0/19,no-resolve
   - IP-CIDR,52.128.224.0/19,no-resolve
@@ -11386,6 +12383,7 @@ payload:
   - IP-CIDR,61.89.0.0/16,no-resolve
   - IP-CIDR,61.92.0.0/15,no-resolve
   - IP-CIDR,61.96.0.0/12,no-resolve
+  - IP-CIDR,62.245.0.0/19,no-resolve
   - IP-CIDR,63.140.0.0/20,no-resolve
   - IP-CIDR,63.216.0.0/13,no-resolve
   - IP-CIDR,64.120.110.0/23,no-resolve
@@ -11451,7 +12449,8 @@ payload:
   - IP-CIDR,8.128.8.0/21,no-resolve
   - IP-CIDR,8.148.32.0/19,no-resolve
   - IP-CIDR,8.150.128.0/17,no-resolve
-  - IP-CIDR,8.150.32.0/19,no-resolve
+  - IP-CIDR,8.150.40.0/21,no-resolve
+  - IP-CIDR,8.150.48.0/20,no-resolve
   - IP-CIDR,8.150.66.0/23,no-resolve
   - IP-CIDR,8.150.68.0/22,no-resolve
   - IP-CIDR,8.150.72.0/21,no-resolve
@@ -11460,59 +12459,20 @@ payload:
   - IP-CIDR,8.151.0.0/16,no-resolve
   - IP-CIDR,8.162.128.0/17,no-resolve
   - IP-CIDR,8.172.0.0/14,no-resolve
-  - IP-CIDR,8.176.0.0/12,no-resolve
-  - IP-CIDR,8.209.192.0/18,no-resolve
-  - IP-CIDR,8.209.32.0/22,no-resolve
-  - IP-CIDR,8.209.38.0/23,no-resolve
-  - IP-CIDR,8.210.0.0/17,no-resolve
-  - IP-CIDR,8.210.128.0/19,no-resolve
-  - IP-CIDR,8.210.160.0/21,no-resolve
-  - IP-CIDR,8.210.168.0/23,no-resolve
-  - IP-CIDR,8.210.170.0/24,no-resolve
-  - IP-CIDR,8.210.171.0/24,no-resolve
-  - IP-CIDR,8.210.172.0/22,no-resolve
-  - IP-CIDR,8.210.176.0/20,no-resolve
-  - IP-CIDR,8.210.192.0/18,no-resolve
-  - IP-CIDR,8.211.128.0/18,no-resolve
-  - IP-CIDR,8.212.0.0/17,no-resolve
-  - IP-CIDR,8.213.128.0/19,no-resolve
-  - IP-CIDR,8.213.168.0/22,no-resolve
-  - IP-CIDR,8.213.172.0/22,no-resolve
-  - IP-CIDR,8.214.0.0/16,no-resolve
-  - IP-CIDR,8.216.0.0/17,no-resolve
-  - IP-CIDR,8.216.128.0/17,no-resolve
-  - IP-CIDR,8.217.0.0/16,no-resolve
-  - IP-CIDR,8.218.0.0/16,no-resolve
-  - IP-CIDR,8.219.0.0/16,no-resolve
-  - IP-CIDR,8.220.0.0/18,no-resolve
-  - IP-CIDR,8.220.192.0/18,no-resolve
-  - IP-CIDR,8.221.128.0/17,no-resolve
-  - IP-CIDR,8.222.128.0/17,no-resolve
-  - IP-CIDR,8.222.64.0/18,no-resolve
-  - IP-CIDR,8.223.0.0/16,no-resolve
+  - IP-CIDR,8.176.160.0/19,no-resolve
+  - IP-CIDR,8.176.192.0/18,no-resolve
+  - IP-CIDR,8.177.0.0/16,no-resolve
+  - IP-CIDR,8.178.0.0/15,no-resolve
+  - IP-CIDR,8.180.0.0/14,no-resolve
+  - IP-CIDR,8.184.0.0/13,no-resolve
+  - IP-CIDR,8.208.0.0/12,no-resolve
   - IP-CIDR,80.208.192.0/20,no-resolve
-  - IP-CIDR,80.238.132.0/22,no-resolve
-  - IP-CIDR,80.238.140.0/22,no-resolve
-  - IP-CIDR,80.238.144.0/22,no-resolve
-  - IP-CIDR,80.238.160.0/22,no-resolve
-  - IP-CIDR,80.238.172.0/22,no-resolve
-  - IP-CIDR,80.238.176.0/22,no-resolve
-  - IP-CIDR,80.238.182.0/24,no-resolve
-  - IP-CIDR,80.238.188.0/23,no-resolve
-  - IP-CIDR,80.238.190.0/24,no-resolve
-  - IP-CIDR,80.238.191.0/24,no-resolve
+  - IP-CIDR,80.238.128.0/17,no-resolve
   - IP-CIDR,80.47.64.0/19,no-resolve
   - IP-CIDR,81.203.0.0/16,no-resolve
   - IP-CIDR,81.23.208.0/20,no-resolve
   - IP-CIDR,82.158.224.0/21,no-resolve
-  - IP-CIDR,83.101.10.0/23,no-resolve
-  - IP-CIDR,83.101.112.0/20,no-resolve
-  - IP-CIDR,83.101.12.0/22,no-resolve
-  - IP-CIDR,83.101.16.0/21,no-resolve
-  - IP-CIDR,83.101.40.0/21,no-resolve
-  - IP-CIDR,83.101.60.0/22,no-resolve
-  - IP-CIDR,83.101.90.0/23,no-resolve
-  - IP-CIDR,83.101.92.0/22,no-resolve
+  - IP-CIDR,83.101.0.0/17,no-resolve
   - IP-CIDR,83.229.120.0/21,no-resolve
   - IP-CIDR,83.229.40.0/21,no-resolve
   - IP-CIDR,85.113.86.0/23,no-resolve
@@ -11522,12 +12482,7 @@ payload:
   - IP-CIDR,85.155.108.0/22,no-resolve
   - IP-CIDR,86.106.124.0/22,no-resolve
   - IP-CIDR,87.101.96.0/20,no-resolve
-  - IP-CIDR,87.119.0.0/21,no-resolve
-  - IP-CIDR,87.119.13.0/24,no-resolve
-  - IP-CIDR,87.119.14.0/23,no-resolve
-  - IP-CIDR,87.119.16.0/20,no-resolve
-  - IP-CIDR,87.119.32.0/19,no-resolve
-  - IP-CIDR,87.119.8.0/22,no-resolve
+  - IP-CIDR,87.119.0.0/18,no-resolve
   - IP-CIDR,87.199.120.0/22,no-resolve
   - IP-CIDR,89.150.192.0/18,no-resolve
   - IP-CIDR,9.176.0.0/16,no-resolve
@@ -11540,9 +12495,7 @@ payload:
   - IP-CIDR,94.190.224.0/20,no-resolve
   - IP-CIDR,94.244.128.0/18,no-resolve
   - IP-CIDR,94.45.160.0/19,no-resolve
-  - IP-CIDR,94.74.120.0/21,no-resolve
-  - IP-CIDR,94.74.80.0/20,no-resolve
-  - IP-CIDR,94.74.96.0/20,no-resolve
+  - IP-CIDR,94.74.64.0/18,no-resolve
   - IP-CIDR,96.9.160.0/20,no-resolve
   - IP-CIDR,96.9.176.0/20,no-resolve
   - IP-CIDR6,2001:200::/32,no-resolve
@@ -12985,7 +13938,6 @@ payload:
   - IP-CIDR6,2402:52e0::/32,no-resolve
   - IP-CIDR6,2402:5400::/32,no-resolve
   - IP-CIDR6,2402:54a0::/32,no-resolve
-  - IP-CIDR6,2402:55a0::/32,no-resolve
   - IP-CIDR6,2402:56c0::/32,no-resolve
   - IP-CIDR6,2402:5800::/32,no-resolve
   - IP-CIDR6,2402:5900::/32,no-resolve
@@ -13853,7 +14805,7 @@ payload:
   - IP-CIDR6,2602:f63a::/40,no-resolve
   - IP-CIDR6,2602:f688::/32,no-resolve
   - IP-CIDR6,2602:f71f::/36,no-resolve
-  - IP-CIDR6,2602:f741::/36,no-resolve
+  - IP-CIDR6,2602:f741::/40,no-resolve
   - IP-CIDR6,2602:f74f::/36,no-resolve
   - IP-CIDR6,2602:f75d::/36,no-resolve
   - IP-CIDR6,2602:f780::/36,no-resolve
@@ -13871,6 +14823,7 @@ payload:
   - IP-CIDR6,2602:fec7::/40,no-resolve
   - IP-CIDR6,2602:fece::/40,no-resolve
   - IP-CIDR6,2602:ff22::/40,no-resolve
+  - IP-CIDR6,2607:eb40::/32,no-resolve
   - IP-CIDR6,2a00:fd80::/32,no-resolve
   - IP-CIDR6,2a01:900::/29,no-resolve
   - IP-CIDR6,2a01:9c0::/29,no-resolve

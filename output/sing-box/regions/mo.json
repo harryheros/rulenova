@@ -1,14 +1,5 @@
 {
   "version": 2,
-  "metadata": {
-    "label": "Macau",
-    "variant": "combined",
-    "suggested_policy": "MO",
-    "generated": "2026-12-21T14:38:47Z",
-    "domains": 63,
-    "cidrs": 42,
-    "source": "https://github.com/harryheros/rulenova"
-  },
   "rules": [
     {
       "domain_suffix": [
@@ -45,6 +36,7 @@
         "macau.com",
         "macaudaily.com",
         "macaudailytimes.com.mo",
+        "macaugoodhands.com",
         "macauhub.com",
         "macaumemory.mo",
         "macaupass.com",
